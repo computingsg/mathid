@@ -92,7 +92,7 @@ expect('explore', g, dict(A=19, B=14, C=12, AB=8, BC=5, CA=6, ABC=3, total=30))
 print('explore: union', g['union'], 'none', g['none'], '(story: 29 and 1)')
 ok &= g['union'] == 29 and g['none'] == 1
 A2, B2 = s['A'], s['B']
-print('explore two-circle: satay only', len(A2 - B2), 'both', len(A2 & B2), 'mee siam only', len(B2 - A2), 'neither', 30 - len(A2 | B2), '(story: 11, 8, 6, 5)')
+print('explore two-circle: sate only', len(A2 - B2), 'both', len(A2 & B2), 'mie ayam only', len(B2 - A2), 'neither', 30 - len(A2 | B2), '(story: 11, 8, 6, 5)')
 ok &= (len(A2 - B2), len(A2 & B2), len(B2 - A2), 30 - len(A2 | B2)) == (11, 8, 6, 5)
 
 # ---------- a: two groups, everyone in at least one ----------

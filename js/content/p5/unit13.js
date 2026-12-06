@@ -1,4 +1,4 @@
-// P5 Unit 13 · Challenge Zone — original mixed problems, Malaysian context.
+// P5 Unit 13 · Challenge Zone — original mixed problems, Indonesian context.
 import { T, INK, svg } from './draw.js';
 
 function stairs(n) {
@@ -21,7 +21,7 @@ const cz = {
   explore: {
     img: { src: 'img/p5/cz-explore.webp', alt: 'A girl in school uniform running up the steps to the lift lobby of a block of flats' },
     title: 'How to Tackle a Tough Problem',
-    setup: 'Aisyah climbs the <b>5</b> steps up to the lift lobby of her flat in Shah Alam. Each time she climbs <b>1</b> step or <b>2</b> steps. In how many different ways can she reach the top?',
+    setup: 'Sari climbs the <b>5</b> steps up to the lift lobby of her apartment in Yogyakarta. Each time she climbs <b>1</b> step or <b>2</b> steps. In how many different ways can she reach the top?',
     art: () => stairs(5),
     steps: [
       { who: 'leo', text: '<b>1. Understand.</b> "1, 2, 2" and "2, 2, 1" are different ways (the order matters). We need every possible order.' },
@@ -38,7 +38,7 @@ const cz = {
     { title: 'Check', text: 'Does the answer make sense? Test it in the story.' },
   ],
   practice: [
-    { id: 'a', level: 2, type: 'blanks', prompt: 'Aisyah\'s friend Jalong lives in an apartment block in Kuching with <b>8</b> steps to the lift lobby. Climbing 1 or 2 steps at a time, in how many ways can he reach the top?',
+    { id: 'a', level: 2, type: 'blanks', prompt: 'Sari\'s friend Lewis lives in an apartment block in Pontianak with <b>8</b> steps to the lift lobby. Climbing 1 or 2 steps at a time, in how many ways can he reach the top?',
       art: stairs(8), template: '{0} ways', blanks: [{ answer: 34 }],
       hint: 'Continue the pattern 1, 2, 3, 5, 8, …',
       solution: '1, 2, 3, 5, 8, 13, 21, <b>34</b> (each number is the sum of the two before).' },
@@ -70,12 +70,12 @@ const cz = {
       template: '{0} routes', blanks: [{ answer: 36 }],
       hint: 'Corner to centre is a 2 by 2 grid. Centre to corner is another.',
       solution: '6 routes to the centre × 6 routes on = <b>36</b>.' },
-    { id: 'i', level: 1, type: 'blanks', prompt: 'If each pupil gets <b>3</b> kuih, <b>8</b> are left. If each gets <b>5</b>, there are <b>4</b> too few. How many pupils and how many kuih?',
-      template: '{0} pupils, {1} kuih', blanks: [{ answer: 6, label: 'pupils' }, { answer: 26, label: 'kuih' }],
-      hint: 'Giving 2 more to each pupil needs 8 + 4 = 12 more kuih.',
-      solution: ['12 ÷ 2 = <b>6</b> pupils.', '6 × 3 + 8 = <b>26</b> kuih. Check: 6 × 5 = 30 = 26 + 4 ✓'] },
+    { id: 'i', level: 1, type: 'blanks', prompt: 'If each pupil gets <b>3</b> kue, <b>8</b> are left. If each gets <b>5</b>, there are <b>4</b> too few. How many pupils and how many kue?',
+      template: '{0} pupils, {1} kue', blanks: [{ answer: 6, label: 'pupils' }, { answer: 26, label: 'kue' }],
+      hint: 'Giving 2 more to each pupil needs 8 + 4 = 12 more kue.',
+      solution: ['12 ÷ 2 = <b>6</b> pupils.', '6 × 3 + 8 = <b>26</b> kue. Check: 6 × 5 = 30 = 26 + 4 ✓'] },
   ],
-  adult: '<b>About the Challenge Zone:</b> mixed problems ask your child to <b>choose</b> the strategy, which is the real skill behind KBAT questions in school assessments and enrichment competitions. Encourage the 4 steps: Understand, Plan, Do, Check (Pólya\'s problem-solving process, which KSSR Mathematics also uses).<br><b>Syllabus link:</b> mixed review of the Year 5 Enrichment (KBAT) topics; the questions on remainders of powers and on colouring a ring go beyond the KSSR Year 5 content.<br><b>Tip:</b> if your child is stuck, ask "Which topic does this remind you of?" rather than giving the method.',
+  adult: '<b>About the Challenge Zone:</b> mixed problems ask your child to <b>choose</b> the strategy, which is the real skill behind HOTS questions in school assessments and enrichment competitions. Encourage the 4 steps: Understand, Plan, Do, Check (Pólya\'s problem-solving process, which matches the bernalar kritis aim of Kurikulum Merdeka).<br><b>Kurikulum Merdeka link:</b> mixed review of the Grade 5 Enrichment (HOTS) topics; KPK/FPB and factor work is Fase C, but the questions on remainders of powers and on colouring a ring go beyond the Fase C content.<br><b>Tip:</b> if your child is stuck, ask "Which topic does this remind you of?" rather than giving the method.',
 };
 
 export default { p5CZ: cz };

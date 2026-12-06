@@ -84,8 +84,8 @@ function inp(i, blanks, size) {
   return `<input class="blank ${size}" data-i="${i}" inputmode="${mode}" autocomplete="off" aria-label="${b.label || t('answer {0}', +i + 1)}">`;
 }
 
-// Thinking-skill labels (KBAT and 21st-century skills), shown as a small chip on a question that sets `think`.
-// The English text is the key for t(), so the chip shows in BM in BM mode.
+// Thinking-skill labels (HOTS and 21st-century skills), shown as a small chip on a question that sets `think`.
+// The English text is the key for t(), so the chip shows in Indonesian in Indonesian mode.
 export const THINK = {
   error: ['🔍', 'Spot the error'], explain: ['💬', 'Explain your thinking'], compare: ['⚖️', 'Compare methods'],
   data: ['📊', 'Read the data'], team: ['🤝', 'Work it out together'], world: ['🌏', 'Around the world'],

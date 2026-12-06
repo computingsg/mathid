@@ -23,8 +23,8 @@ L=5; W=2*L/5; tiles=[(0,7,5,2),(5,7,5,2)]+[(2*k,2,2,5) for k in range(5)]+[(0,0,
 assert all(sorted((w,h))==[W,L] for _,_,w,h in tiles) and len(cells(tiles))==10*9*4
 chk('t08 e', 2*(10+9), 38)
 chk('t08 f', uper(cells([(0,8,8,3),(2.5,0,3,8)])), 38)
-chk('t08 g chloe', uper(cells([(0,0,6,6)]) - cells([(4,4,2,2)])), 24)
-chk('t08 g arjun', uper(cells([(0,0,6,6)]) - cells([(2,4,2,2)])), 28)
+chk('t08 g rina', uper(cells([(0,0,6,6)]) - cells([(4,4,2,2)])), 24)
+chk('t08 g made', uper(cells([(0,0,6,6)]) - cells([(2,4,2,2)])), 28)
 # h: long = 2 short, 2(long+short)=18
 for s in range(1,20):
     if 2*(2*s+s)==18: chk('t08 h', 2*(2*s + (s+2*s)), 30)

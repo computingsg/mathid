@@ -202,4 +202,22 @@ chk('CZ a-f', [2 + 4 + 6 + 8 + 10, 100 // 20 - 1, (25 - 5) // 4 + 3 * 2, 36 // 3
 chk('CZ g', find(lambda n: fwd(n, ['half', -3, 'half']) == 4), [22]); chk('CZ h', 2 * (6 * 250 // 3), 1000)
 tot = sorted({eval('1' + ''.join(s + str(n) for s, n in zip(signs, range(2, 7)))) for signs in product('+-', repeat=5)})
 chk('CZ i', min(t for t in tot if t >= 0), 1)
+# ---- Money in rupiah (Indonesian version). Answer boxes use the 'Rp{0},000' template, so the stored answer is the
+# number of thousands. Recompute each in whole rupiah from the prices in the story, then divide by 1000.
+K = 1000
+def rp(x):
+    assert x % K == 0, x
+    return x // K
+chk('t16 i (Rp, 3 pineapples)', rp(3 * (3 * 3 * K)), 27)
+chk('t21 e (Rp, water bottle)', rp(2 * (36 * K // 3)), 24)
+chk('t21 h (Rp, 2 pencil boxes)', rp(2 * 3 * (12 * K // 4)), 18)
+chk('t22 f (Rp, tissue + pen)', rp(4 * (4 * K // 2)), 8)
+chk('t22 h (Rp, Made savings)', rp(12 * K // 4), 3)
+chk('t23 d (Rp, Hendra)', rp(find(lambda n: n % 2 == 0 and n // 2 - 2 * K == 5 * K, 100 * K)[0]), 14)
+def back(n):
+    if n % 2: return None
+    n = n // 2 - 3 * K
+    if n < 0 or n % 2: return None
+    return n // 2
+chk('CZ g (Rp, pocket money)', rp([n for n in range(2, 100 * K, 2) if back(n) == 4 * K][0]), 22)
 print('ALL OK' if ok else 'PROBLEMS FOUND')

@@ -1,4 +1,4 @@
-// P5 Unit 12 · Think About the Worst Case — original content, Malaysian context.
+// P5 Unit 12 · Think About the Worst Case — original content, Indonesian context.
 import { T, INK, svg } from './draw.js';
 
 // boxes (drawers) with items listed inside
@@ -23,7 +23,7 @@ const t26 = {
   img: { src: 'img/p5/t26-banner.webp', alt: 'A boy reaching into a lucky dip box of coloured balls at a school carnival while friends cheer' },
   explore: {
     img: { src: 'img/p5/t26-explore.webp', alt: 'A sleepy boy in school uniform searching a drawer of white and black socks with a torch' },
-    setup: 'It is early morning and the light in Wei Ming\'s room is broken. His drawer has <b>5 white</b> and <b>5 black</b> school socks, all mixed up. How many socks must he take out to be <b>sure</b> of getting a matching pair?',
+    setup: 'It is early morning and the light in Hendra\'s room is broken. His drawer has <b>5 white</b> and <b>5 black</b> school socks, all mixed up. How many socks must he take out to be <b>sure</b> of getting a matching pair?',
     art: () => socks([[5, '#ffffff'], [5, '#333a48']]),
     steps: [
       { who: 'weiming', mood: 'think', text: 'If I\'m lucky, 2 socks is enough. But I need to be <b>sure</b>.' },
@@ -64,11 +64,11 @@ const t26 = {
       template: '{0} pots', blanks: [{ answer: 101 }],
       hint: 'Worst case: every class gets 5.',
       solution: '20 × 5 = 100 pots could be shared with nobody getting 6. So <b>101</b>.' },
-    { id: 'g', level: 2, type: 'blanks', prompt: 'Mr Lee shares <b>168</b> lollipops among his class at the end-of-year class party. However he shares them, some pupil will get at least <b>6</b>. At most how many pupils are in the class?',
+    { id: 'g', level: 2, type: 'blanks', prompt: 'Pak Joko shares <b>168</b> lollipops among his class at the end-of-year class party. However he shares them, some pupil will get at least <b>6</b>. At most how many pupils are in the class?',
       template: '{0} pupils', blanks: [{ answer: 33 }],
       hint: 'If there were enough pupils, everyone could get 5 or fewer. How many pupils does that need?',
       solution: ['If each pupil got at most 5, the class would need at least 168 ÷ 5 = 33.6, so 34 pupils.', 'So the class has at most <b>33</b> pupils.'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'From the numbers <b>1 to 20</b>, Aisyah wants to pick as many as possible so that <b>no two</b> of her numbers differ by <b>4</b>. What is the most she can pick?',
+    { id: 'h', level: 3, type: 'blanks', prompt: 'From the numbers <b>1 to 20</b>, Sari wants to pick as many as possible so that <b>no two</b> of her numbers differ by <b>4</b>. What is the most she can pick?',
       template: '{0} numbers', blanks: [{ answer: 12 }],
       hint: 'Make chains where neighbours differ by 4: 1, 5, 9, 13, 17. In each chain she can\'t pick two neighbours.',
       solution: ['Four chains: 1-5-9-13-17, 2-6-10-14-18, 3-7-11-15-19, 4-8-12-16-20.', 'In a chain of 5, she can pick at most 3 (1st, 3rd, 5th).', '4 × 3 = <b>12</b> numbers, e.g. 1, 9, 17, 2, 10, 18, 3, 11, 19, 4, 12, 20.'] },
@@ -77,26 +77,26 @@ const t26 = {
       hint: 'List the combinations first: red-red, red-yellow, … How many are there?',
       solution: ['Combinations: RR, YY, BB, RY, RB, YB: 6 kinds.', 'Worst case: 3 children for each kind: 18 children.', 'The 19th child makes 4 of one kind: <b>19</b>.'] },
   ],
-  adult: '<b>Syllabus link:</b> Enrichment (KBAT): beyond the KSSR Year 5 content. "Worst case" (extreme case) reasoning is a problem-solving heuristic, common in KBAT questions and mathematics olympiad papers.<br><b>Common mistakes:</b> answering with the lucky case; forgetting the "+1"; in uneven groups, not using up the small groups completely.<br><b>Tip:</b> act it out with real socks or coloured pencils in a bag.',
+  adult: '<b>Kurikulum Merdeka link:</b> Enrichment (HOTS): beyond the Fase C content. "Worst case" (extreme case) reasoning is a problem-solving heuristic, common in HOTS questions and mathematics olympiad papers.<br><b>Common mistakes:</b> answering with the lucky case; forgetting the "+1"; in uneven groups, not using up the small groups completely.<br><b>Tip:</b> act it out with real socks or coloured pencils in a bag.',
 };
 
 /* ===================== Maths Story 4: The Pigeonhole Principle at Recess ===================== */
 const s4 = {
   id: 'p5S4',
   title: 'Maths Story: The Pigeonhole Principle at Recess',
-  intro: 'At recess, Aunty Siti at the canteen puts <b>8</b> curry puffs (karipap) onto <b>3</b> plates. Dayang says: "However you do it, one plate will have at least 3!" Is she right?',
+  intro: 'At recess, Bu Siti at the school canteen (kantin) puts <b>8</b> pastel (fried pastries) onto <b>3</b> plates. Rina says: "However you do it, one plate will have at least 3!" Is she right?',
   skills: ['Pigeonhole principle', 'Sharing as evenly as possible', 'Rounding up'],
   img: { src: 'img/p5/s4-banner.webp', alt: 'A busy school canteen at recess with pupils queueing at four stalls' },
   explore: {
-    img: { src: 'img/p5/s4-explore.webp', alt: 'A canteen auntie putting curry puffs onto three plates while three pupils watch' },
-    setup: 'Aunty Siti has <b>8</b> curry puffs and <b>3</b> plates. Dayang claims that <b>however</b> they are placed, some plate gets at least 3. How can she be so sure?',
-    art: () => drawers(['● ● ●', '● ● ●', '● ●'], { w: 84, size: 20, label: 'Three plates with 3, 3 and 2 curry puffs' }),
+    img: { src: 'img/p5/s4-explore.webp', alt: 'A canteen lady (ibu kantin) putting fried pastries onto three plates while three pupils watch' },
+    setup: 'Bu Siti has <b>8</b> pastel and <b>3</b> plates. Rina claims that <b>however</b> they are placed, some plate gets at least 3. How can she be so sure?',
+    art: () => drawers(['● ● ●', '● ● ●', '● ●'], { w: 84, size: 20, label: 'Three plates with 3, 3 and 2 pastel' }),
     steps: [
-      { who: 'arjun', mood: 'think', text: 'Aunty could put 6 on one plate… then it definitely has at least 3.' },
+      { who: 'arjun', mood: 'think', text: 'Bu Siti could put 6 on one plate… then it definitely has at least 3.' },
       { who: 'chloe', text: 'Try to <b>beat</b> my claim: spread them out as evenly as you can. 2 on each plate uses 6. There are 2 left over…' },
-      { who: 'aisyah', text: 'Those 2 must go somewhere, so some plate gets a 3rd puff. Dayang wins!' },
+      { who: 'aisyah', text: 'Those 2 must go somewhere, so some plate gets a 3rd pastel. Rina wins!' },
       { who: 'leo', text: 'This is the <b>pigeonhole principle</b>. 8 ÷ 3 = 2 remainder 2, so some plate has at least 2 + 1 = <b>3</b>.' },
-      { who: 'leo', mood: 'think', text: 'The German mathematician Peter Dirichlet used this idea nearly 200 years ago. It sounds simple, but it can prove surprising things, like "two people in Malaysia have exactly the same number of hairs on their heads"!' },
+      { who: 'leo', mood: 'think', text: 'The German mathematician Peter Dirichlet used this idea nearly 200 years ago. It sounds simple, but it can prove surprising things, like "two people in Indonesia have exactly the same number of hairs on their heads"!' },
     ],
   },
   keys: [
@@ -139,7 +139,7 @@ const s4 = {
       hint: 'Cut the square into 4 small squares of side 1 cm. These are the boxes.',
       solution: ['4 small squares, 5 dots: some small square holds 2 dots.', 'Two dots in a 1 cm square are at most one diagonal apart (about 1.42 cm). So the <b>first</b> statement must be true.'] },
   ],
-  adult: '<b>About this story:</b> the pigeonhole principle ("drawer principle") was first used clearly by Peter Gustav Lejeune Dirichlet in the 1800s. This page retells the idea at a Malaysian school canteen.<br><b>Syllabus link:</b> Enrichment (KBAT): the pigeonhole principle is not in KSSR, but it only needs division with remainder (KSSR Years 2 to 4).<br><b>Common mistakes:</b> giving the quotient instead of quotient + 1 when there is a remainder; mixing up "at least" and "at most".',
+  adult: '<b>About this story:</b> the pigeonhole principle ("drawer principle") was first used clearly by Peter Gustav Lejeune Dirichlet in the 1800s. This page retells the idea at an Indonesian school canteen (kantin).<br><b>Kurikulum Merdeka link:</b> Enrichment (HOTS): the pigeonhole principle (prinsip sarang merpati) is not in the SD Capaian Pembelajaran, but it only needs division with remainder (Fase B).<br><b>Common mistakes:</b> giving the quotient instead of quotient + 1 when there is a remainder; mixing up "at least" and "at most".',
 };
 
 export default { p5t26: t26, p5S4: s4 };

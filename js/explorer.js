@@ -9,7 +9,8 @@ const F = 'font-family="Nunito, sans-serif" font-weight="800"';
 const txt = (x, y, s, { size = 14, fill = INK, anchor = 'middle' } = {}) =>
   `<text x="${x}" y="${y}" font-size="${size}" fill="${fill}" text-anchor="${anchor}" ${F}>${s}</text>`;
 const round = v => Math.round(v * 100) / 100;
-export const money = v => 'RM' + (Number.isInteger(round(v)) ? round(v) : round(v).toFixed(2));
+// Rupiah has no cents: whole rupiah, comma for thousands (Rp12,500).
+export const money = v => 'Rp' + Math.round(v).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ',');
 
 export function mountExplorer(root, ex) {
   const s = ex.slider;

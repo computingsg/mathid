@@ -14,12 +14,12 @@ chk('t22 a', [n // 4 for n in find(lambda n: n * 4 == 96)], [6]); chk('t22 b', [
 chk('t22 c', find(lambda n: (n * 4 - 6) / 2 == 15), [9]); chk('t22 d', [n * 5 - 9 for n in find(lambda n: n / 5 == 9)], [216])
 chk('t22 e', [n * 47 for n in find(lambda n: n * 41 == 246)], [282]); chk('t22 f', [n * 25 for n in find(lambda n: n * 52 - n * 25 == 81)], [75])
 chk('t22 g', [(n - 15) * 3 for n in find(lambda n: (n + 15) * 3 == 99)], [9]); chk('t22 h', [n // 9 for n in find(lambda n: n / 6 == 12)], [8])
-def chloe(n):
+def rina(n):
     if n % 2: return None
     r = n - (n // 2 + 2)
     if r % 2: return None
     return r - r // 2
-chk('t22 i', find(lambda n: chloe(n) == 6), [28])
+chk('t22 i', find(lambda n: rina(n) == 6), [28])
 def monkeys(n, k, parts):   # returns remaining or None
     for _ in range(k):
         if n % parts != 1: return None

@@ -1,6 +1,6 @@
-// P1 Unit 4 · Calculation Power — original content, Malaysian context.
+// P1 Unit 4 · Calculation Power — original content, Indonesian context.
 // Topics: how adding works (tens with tens, ones with ones; column addition); making tens;
-// Maths in Life: why the Canteen Day coupons have no RM3 coupon (the 1-2-5 pattern).
+// Maths in Life: why the Canteen Day coupons have no Rp3,000 coupon (the 1-2-5 pattern).
 import { svg, T, INK } from './draw.js';
 import { blocks } from './unit1.js';
 
@@ -37,13 +37,13 @@ export function tenFrames(counts, { label = '', colors = ['#ff6b5b', '#4aa8ff', 
   });
   return svg(`0 0 ${W} 64`, g, label || 'ten-frames', `style="max-width:${Math.min(W * 1.4, 420)}px"`);
 }
-// Canteen Day coupons (RM1, RM2, RM5, RM10) drawn as tickets in a row; items like 'RM5', 'RM2', 'RM1'
+// Canteen Day coupons (Rp1,000, Rp2,000, Rp5,000, Rp10,000) drawn as tickets in a row; items like 'Rp5,000', 'Rp2,000', 'Rp1,000'
 function money(items, { label = '' } = {}) {
   let g = '', x = 8;
   items.forEach(it => {
-    const col = { RM1: '#7ab8f5', RM2: '#b48ee8', RM5: '#7cc576', RM10: '#ff8a80' }[it] || '#ddd';
-    g += `<rect x="${x}" y="14" width="64" height="40" rx="5" fill="${col}" stroke="${INK}" stroke-width="1.6" stroke-dasharray="5 2"/>` + T(x + 32, 40, it, { size: 15 });
-    x += 72;
+    const col = { 'Rp1,000': '#7ab8f5', 'Rp2,000': '#b48ee8', 'Rp5,000': '#7cc576', 'Rp10,000': '#ff8a80' }[it] || '#ddd';
+    g += `<rect x="${x}" y="14" width="78" height="40" rx="5" fill="${col}" stroke="${INK}" stroke-width="1.6" stroke-dasharray="5 2"/>` + T(x + 39, 40, it, { size: 14 });
+    x += 86;
   });
   return svg(`0 0 ${x + 4} 66`, g, label || `coupons: ${items.join(', ')}`, `style="max-width:${Math.min((x + 4) * 1.1, 440)}px"`);
 }
@@ -56,8 +56,8 @@ const t09 = {
   skills: ['Split into tens and ones', 'Line up the places', 'Start from the ones'],
   img: { src: 'img/p1/t09-banner.webp', alt: 'In the school garden, pupils put plastic bottles into blue recycling bins beside the vegetable beds.' },
   explore: {
-    setup: 'Aisyah\'s class collects <b>35</b> plastic bottles for recycling on Monday and <b>22</b> on Tuesday. How many bottles is that altogether?',
-    img: { src: 'img/p1/t09-explore.webp', alt: 'Aisyah and Arjun carry bags of plastic bottles along a path towards a blue recycling bin.' },
+    setup: 'Sari\'s class collects <b>35</b> plastic bottles for recycling on Monday and <b>22</b> on Tuesday. How many bottles is that altogether?',
+    img: { src: 'img/p1/t09-explore.webp', alt: 'Sari and Made carry bags of plastic bottles along a path towards a blue recycling bin.' },
     art: () => blocks(0, 3, 5, { label: '35 as 3 tens and 5 ones' }) + blocks(0, 2, 2, { label: '22 as 2 tens and 2 ones' }),
     steps: [
       { who: 'aisyah', mood: 'think', text: '35 + 22… that is a big sum for me.' },
@@ -86,16 +86,16 @@ const t09 = {
       hint: '5 is a ones number. Where are the ones in 34?', solution: ['The 4 in 34 is in the ones place.', 'So the 5 goes <b>under the 4</b>: 34 + 5 = 39.'] },
     { id: 'e', level: 2, type: 'blanks', prompt: 'The ones make more than 10. Work it out.', art: colAdd([38, 25], { label: 'Column addition: 38 plus 25' }),
       template: '38 + 25 = {0}', blanks: [{ answer: 63 }], hint: 'Ones: 8 + 5 = 13. That is 1 ten and 3 ones.', solution: ['Ones: 8 + 5 = 13. Write 3, carry 1 ten.', 'Tens: 3 + 2 + 1 = 6. Answer: <b>63</b>.'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: 'Wei Ming reads <b>46</b> pages on Saturday and <b>27</b> pages on Sunday. How many pages does he read?',
+    { id: 'f', level: 2, type: 'blanks', prompt: 'Hendra reads <b>46</b> pages on Saturday and <b>27</b> pages on Sunday. How many pages does he read?',
       template: '{0} pages', blanks: [{ answer: 73 }], hint: 'Tens: 40 + 20. Ones: 6 + 7.', solution: ['Tens: 40 + 20 = 60. Ones: 6 + 7 = 13.', '60 + 13 = <b>73</b> pages.'] },
     { id: 'g', level: 3, type: 'blanks', prompt: 'A peek at bigger numbers. Add hundreds to hundreds, tens to tens, ones to ones.', art: colAdd([125, 243], { label: 'Column addition: 125 plus 243' }),
       template: '125 + 243 = {0}', blanks: [{ answer: 368 }], hint: '100 + 200, 20 + 40, 5 + 3.', solution: ['Hundreds: 3. Tens: 6. Ones: 8.', '125 + 243 = <b>368</b>.'] },
     { id: 'h', level: 3, type: 'blanks', prompt: 'Work it out. Watch the ones!', template: '168 + 215 = {0}', blanks: [{ answer: 383 }],
       hint: 'Ones: 8 + 5 = 13. Carry 1 ten.', solution: ['Ones: 13, write 3 carry 1. Tens: 6 + 1 + 1 = 8. Hundreds: 1 + 2 = 3.', 'Answer: <b>383</b>.'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'Dayang thinks of a number. She adds <b>25</b> and gets <b>61</b>. What is her number?',
+    { id: 'i', level: 3, type: 'blanks', prompt: 'Rina thinks of a number. She adds <b>25</b> and gets <b>61</b>. What is her number?',
       template: '{0}', blanks: [{ answer: 36 }], hint: 'What adds to 25 to make 61? Tens first, then ones.', solution: ['25 + 30 = 55, and 55 + 6 = 61.', 'So she added 36: her number is <b>36</b>. Check: 36 + 25 = 61 ✓.'] },
   ],
-  adult: '<b>KSSR link:</b> Within KSSR Mathematics Year 1 (Basic Operations: addition within 100, with and without regrouping). Three-digit sums (g, h) preview Year 2.<br><b>Common mistakes:</b> lining numbers up on the left instead of the right; forgetting to add the carried ten.<br><b>Tip:</b> use base-ten blocks or bundles of sticks and trade 10 ones for a ten whenever you can.',
+  adult: '<b>Kurikulum Merdeka link:</b> Fase A (Grades 1–2) adds within 20 with objects; adding 2-digit numbers with and without regrouping is Fase B (Grades 3–4: add and subtract to 1 000), as are the three-digit sums (g, h).<br><b>Common mistakes:</b> lining numbers up on the left instead of the right; forgetting to add the carried ten.<br><b>Tip:</b> use base-ten blocks or bundles of sticks and trade 10 ones for a ten whenever you can.',
 };
 
 // ---------- t10 · Making tens ----------
@@ -106,8 +106,8 @@ const t10 = {
   skills: ['Number bonds to 10', 'Pair numbers that make 10', 'Borrow to make a ten'],
   img: { src: 'img/p1/t10-banner.webp', alt: 'A busy school canteen: pupils queue at a food stall and eat at long tables.' },
   explore: {
-    setup: 'At recess, Arjun buys snacks. He pays <b>7</b> coins, <b>8</b> coins, <b>3</b> coins and <b>2</b> coins at four stalls. Each time, he says, "Thank you, Auntie!" Dayang says she can add up his coins in her head in one go. How?',
-    img: { src: 'img/p1/t10-explore.webp', alt: 'Arjun holds out his coins to a smiling canteen auntie at a fruit and snack stall, with Dayang beside him.' },
+    setup: 'At recess, Made buys snacks. He pays <b>7</b> coins, <b>8</b> coins, <b>3</b> coins and <b>2</b> coins at four stalls. Each time, he says, "Thank you, Bu!" Rina says she can add up his coins in her head in one go. How?',
+    img: { src: 'img/p1/t10-explore.webp', alt: 'Made holds out his coins to a smiling canteen lady (ibu kantin) at a fruit and snack stall, with Rina beside him.' },
     art: () => tenFrames([[7, 3], [8, 2]], { label: 'Two full ten-frames: 7 red and 3 blue make 10; 8 red and 2 blue make 10' }),
     steps: [
       { who: 'arjun', mood: 'think', text: '7 + 8 = 15, then 15 + 3 = 18, then 18 + 2 = 20. Phew!' },
@@ -140,55 +140,55 @@ const t10 = {
       hint: '28 + 10 = 38. Then take away 1.', solution: ['28 + 10 = 38.', '38 − 1 = <b>37</b>.'] },
     { id: 'h', level: 3, type: 'blanks', prompt: 'Pair up the numbers cleverly.', template: '2 + 4 + 6 + 8 + 12 + 14 + 16 + 18 = {0}', blanks: [{ answer: 80 }],
       hint: '2 + 18, 4 + 16, …', solution: ['2 + 18 = 20, 4 + 16 = 20, 6 + 14 = 20, 8 + 12 = 20.', '20 + 20 + 20 + 20 = <b>80</b>.'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'Aisyah has <b>17</b> marbles. Wei Ming gives her <b>9</b>, and Dayang gives her <b>3</b>. How many does she have now?',
+    { id: 'i', level: 3, type: 'blanks', prompt: 'Sari has <b>17</b> marbles. Hendra gives her <b>9</b>, and Rina gives her <b>3</b>. How many does she have now?',
       template: '{0} marbles', blanks: [{ answer: 29 }], hint: '17 + 3 = 20 first.', solution: ['17 + 3 = 20.', '20 + 9 = <b>29</b> marbles.'] },
   ],
-  adult: '<b>KSSR link:</b> Within KSSR Mathematics Year 1 (Basic Operations: number bonds and addition within 100, "make ten" strategy). Pairing long lists (e, h) is KBAT.<br><b>Common mistakes:</b> always adding left to right instead of looking for tens; borrowing 1 but forgetting to take it away from the other number.<br><b>Tip:</b> play "friends of ten" snap with playing cards (remove the picture cards).',
+  adult: '<b>Kurikulum Merdeka link:</b> Within Kurikulum Merdeka Fase A (Grades 1–2), Bilangan: number bonds and addition within 20 (the "make ten" strategy). Sums beyond 20 (d, e, f, g, h, i) reach into Fase B; pairing long lists (e, h) is HOTS.<br><b>Common mistakes:</b> always adding left to right instead of looking for tens; borrowing 1 but forgetting to take it away from the other number.<br><b>Tip:</b> play "friends of ten" snap with playing cards (remove the picture cards).',
 };
 
-// ---------- L1 · Maths in Life: Why is there no RM3 coupon? ----------
+// ---------- L1 · Maths in Life: Why is there no Rp3,000 coupon? ----------
 const L1 = {
   id: 'p1L1',
-  title: 'Maths in Life: Why Is There No RM3 Coupon?',
-  intro: 'On Canteen Day at school, every stall takes coupons worth <b>RM1</b>, <b>RM2</b> and <b>RM5</b>, but there is no RM3 or RM4 coupon. Why not? Because with <b>RM1, RM2 and RM5</b> you can already make <b>every</b> amount from RM1 to RM10 using just a few pieces. An RM3 coupon would not be needed! Our 10, 20 and 50 sen coins follow the same 1-2-5 idea.',
-  skills: ['Make amounts with RM1, RM2 and RM5', 'Use as few pieces as possible', 'Count the ways'],
-  img: { src: 'img/p1/l1-banner.webp', alt: 'A school bookshop with shelves of exercise books, pencil cases and paints, and a smiling shopkeeper at the till.' },
+  title: 'Maths in Life: Why Is There No Rp3,000 Coupon?',
+  intro: 'On Canteen Day at school, every stall takes coupons worth <b>Rp1,000</b>, <b>Rp2,000</b> and <b>Rp5,000</b>, but there is no Rp3,000 or Rp4,000 coupon. Why not? Because with <b>Rp1,000, Rp2,000 and Rp5,000</b> you can already make <b>every</b> amount from Rp1,000 to Rp10,000 using just a few pieces. An Rp3,000 coupon would not be needed! Our Rp100, Rp200 and Rp500 coins follow the same 1-2-5 idea.',
+  skills: ['Make amounts with Rp1,000, Rp2,000 and Rp5,000', 'Use as few pieces as possible', 'Count the ways'],
+  img: { src: 'img/p1/l1-banner.webp', alt: 'A school bookshop (koperasi sekolah) with shelves of exercise books, pencil cases and paints, and a smiling shopkeeper at the till.' },
   explore: {
-    setup: 'On Canteen Day, Dayang wants to buy a pencil case for <b>RM3</b> at the school bookshop stall. Every stall takes coupons worth RM1, RM2 and RM5. "Why isn\'t there an RM3 coupon?" she asks. Can she pay exactly RM3 with the coupons in her purse?',
-    art: () => money(['RM1', 'RM2', 'RM5']),
+    setup: 'On Canteen Day, Rina wants to buy a pencil for <b>Rp3,000</b> at the school bookshop stall. Every stall takes coupons worth Rp1,000, Rp2,000 and Rp5,000. "Why isn\'t there a Rp3,000 coupon?" she asks. Can she pay exactly Rp3,000 with the coupons in her purse?',
+    art: () => money(['Rp1,000', 'Rp2,000', 'Rp5,000']),
     steps: [
-      { who: 'chloe', mood: 'think', text: 'I have RM1, RM2 and RM5 coupons. No RM3.' },
-      { who: 'leo', mood: 'teach', text: 'What makes RM3? <b>RM2 + RM1</b> = RM3. Just two pieces!' },
-      { who: 'weiming', text: 'And RM4 is <b>RM2 + RM2</b>. RM6 is RM5 + RM1. RM7 is RM5 + RM2. RM8 is RM5 + RM2 + RM1.' },
-      { who: 'leo', mood: 'teach', text: 'With RM1, RM2 and RM5, every amount up to RM10 needs <b>3 pieces or fewer</b>. So an RM3 coupon would just be extra.' },
-      { who: 'chloe', mood: 'happy', text: 'So I pay with an RM2 coupon and an RM1 coupon. Mystery solved!' },
+      { who: 'chloe', mood: 'think', text: 'I have Rp1,000, Rp2,000 and Rp5,000 coupons. No Rp3,000.' },
+      { who: 'leo', mood: 'teach', text: 'What makes Rp3,000? <b>Rp2,000 + Rp1,000</b> = Rp3,000. Just two pieces!' },
+      { who: 'weiming', text: 'And Rp4,000 is <b>Rp2,000 + Rp2,000</b>. Rp6,000 is Rp5,000 + Rp1,000. Rp7,000 is Rp5,000 + Rp2,000. Rp8,000 is Rp5,000 + Rp2,000 + Rp1,000.' },
+      { who: 'leo', mood: 'teach', text: 'With Rp1,000, Rp2,000 and Rp5,000, every amount up to Rp10,000 needs <b>3 pieces or fewer</b>. So a Rp3,000 coupon would just be extra.' },
+      { who: 'chloe', mood: 'happy', text: 'So I pay with a Rp2,000 coupon and a Rp1,000 coupon. Mystery solved!' },
     ],
   },
   keys: [
-    { title: 'The 1-2-5 pattern', text: 'Coupons come in RM1, RM2 and RM5. Our 10, 20 and 50 sen coins use the same pattern.' },
-    { title: 'Make RM3', text: 'RM3 = RM2 + RM1. RM4 = RM2 + RM2.' },
+    { title: 'The 1-2-5 pattern', text: 'Coupons come in Rp1,000, Rp2,000 and Rp5,000. Our Rp100, Rp200 and Rp500 coins use the same pattern.' },
+    { title: 'Make Rp3,000', text: 'Rp3,000 = Rp2,000 + Rp1,000. Rp4,000 = Rp2,000 + Rp2,000.' },
     { title: 'Fewest pieces', text: 'Start with the biggest coupon that fits, then fill up.' },
     { title: 'Many ways', text: 'An amount can often be made in more than one way.' },
   ],
   practice: [
-    { id: 'a', level: 1, type: 'blanks', prompt: 'How much are these coupons worth?', art: money(['RM5', 'RM2', 'RM1']),
-      template: 'RM{0}', blanks: [{ answer: 8 }], hint: '5 + 2 + 1.', solution: ['RM5 + RM2 + RM1 = <b>RM8</b>.'] },
-    { id: 'b', level: 1, type: 'blanks', prompt: 'What is the <b>fewest</b> number of coupons (using RM1, RM2 and RM5) to make <b>RM7</b>?',
-      template: '{0} coupons', blanks: [{ answer: 2 }], hint: 'Start with an RM5 coupon.', solution: ['RM7 = RM5 + RM2.', 'That is <b>2</b> coupons.'] },
-    { id: 'c', level: 1, type: 'blanks', prompt: 'Wei Ming pays for an <b>RM4</b> book with an <b>RM5</b> note. He checks his change before he leaves the counter. How much change should he get?',
-      template: 'RM{0}', blanks: [{ answer: 1 }], hint: '5 − 4.', solution: ['RM5 − RM4 = <b>RM1</b>.'] },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'What is the <b>fewest</b> number of coupons (using RM1, RM2 and RM5) to make <b>RM9</b>?',
-      template: '{0} coupons', blanks: [{ answer: 3 }], hint: 'RM5 first, then RM4 more.', solution: ['RM9 = RM5 + RM2 + RM2.', 'That is <b>3</b> coupons.'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'How many different ways can you make <b>RM5</b> using only <b>RM1</b> coupons and <b>RM2</b> coupons?',
-      template: '{0} ways', blanks: [{ answer: 3 }], hint: 'Try 0, 1 or 2 coupons of RM2.', solution: ['No RM2: five RM1 coupons. One RM2: RM2 + three RM1. Two RM2: RM2 + RM2 + RM1.', 'That is <b>3</b> ways.'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: 'Aisyah has two <b>RM5</b> coupons and three <b>RM2</b> coupons. How much are her coupons worth?',
-      template: 'RM{0}', blanks: [{ answer: 16 }], hint: '5 + 5 = 10, then 2 + 2 + 2.', solution: ['RM5 + RM5 = RM10. RM2 + RM2 + RM2 = RM6.', 'RM10 + RM6 = <b>RM16</b>.'] },
-    { id: 'g', level: 3, type: 'blanks', prompt: 'Arjun has <b>one</b> RM1 coupon, <b>one</b> RM2 coupon and <b>one</b> RM5 coupon. Using one or more of them, how many <b>different amounts</b> can he pay exactly?',
-      template: '{0} amounts', blanks: [{ answer: 7 }], hint: 'List them: RM1, RM2, RM5, RM1 + RM2, …', solution: ['RM1, RM2, RM5, RM3 (RM1 + RM2), RM6 (RM1 + RM5), RM7 (RM2 + RM5), RM8 (all three).', 'That is <b>7</b> different amounts.'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'Using RM1, RM2 and RM5 coupons, what is the <b>fewest</b> number of coupons needed to make <b>RM18</b>?',
-      template: '{0} coupons', blanks: [{ answer: 5 }], hint: 'Use as many RM5 coupons as you can.', solution: ['RM5 + RM5 + RM5 = RM15, then RM3 more = RM2 + RM1.', 'That is 3 + 2 = <b>5</b> coupons.'] },
+    { id: 'a', level: 1, type: 'blanks', prompt: 'How much are these coupons worth?', art: money(['Rp5,000', 'Rp2,000', 'Rp1,000']),
+      template: 'Rp{0},000', blanks: [{ answer: 8 }], hint: '5 + 2 + 1.', solution: ['Rp5,000 + Rp2,000 + Rp1,000 = <b>Rp8,000</b>.'] },
+    { id: 'b', level: 1, type: 'blanks', prompt: 'What is the <b>fewest</b> number of coupons (using Rp1,000, Rp2,000 and Rp5,000) to make <b>Rp7,000</b>?',
+      template: '{0} coupons', blanks: [{ answer: 2 }], hint: 'Start with a Rp5,000 coupon.', solution: ['Rp7,000 = Rp5,000 + Rp2,000.', 'That is <b>2</b> coupons.'] },
+    { id: 'c', level: 1, type: 'blanks', prompt: 'Hendra pays for a <b>Rp4,000</b> exercise book with a <b>Rp5,000</b> note. He checks his change before he leaves the counter. How much change should he get?',
+      template: 'Rp{0},000', blanks: [{ answer: 1 }], hint: '5 − 4.', solution: ['Rp5,000 − Rp4,000 = <b>Rp1,000</b>.'] },
+    { id: 'd', level: 2, type: 'blanks', prompt: 'What is the <b>fewest</b> number of coupons (using Rp1,000, Rp2,000 and Rp5,000) to make <b>Rp9,000</b>?',
+      template: '{0} coupons', blanks: [{ answer: 3 }], hint: 'Rp5,000 first, then Rp4,000 more.', solution: ['Rp9,000 = Rp5,000 + Rp2,000 + Rp2,000.', 'That is <b>3</b> coupons.'] },
+    { id: 'e', level: 2, type: 'blanks', prompt: 'How many different ways can you make <b>Rp5,000</b> using only <b>Rp1,000</b> coupons and <b>Rp2,000</b> coupons?',
+      template: '{0} ways', blanks: [{ answer: 3 }], hint: 'Try 0, 1 or 2 coupons of Rp2,000.', solution: ['No Rp2,000: five Rp1,000 coupons. One Rp2,000: Rp2,000 + three Rp1,000. Two Rp2,000: Rp2,000 + Rp2,000 + Rp1,000.', 'That is <b>3</b> ways.'] },
+    { id: 'f', level: 2, type: 'blanks', prompt: 'Sari has two <b>Rp5,000</b> coupons and three <b>Rp2,000</b> coupons. How much are her coupons worth?',
+      template: 'Rp{0},000', blanks: [{ answer: 16 }], hint: '5 + 5 = 10, then 2 + 2 + 2.', solution: ['Rp5,000 + Rp5,000 = Rp10,000. Rp2,000 + Rp2,000 + Rp2,000 = Rp6,000.', 'Rp10,000 + Rp6,000 = <b>Rp16,000</b>.'] },
+    { id: 'g', level: 3, type: 'blanks', prompt: 'Made has <b>one</b> Rp1,000 coupon, <b>one</b> Rp2,000 coupon and <b>one</b> Rp5,000 coupon. Using one or more of them, how many <b>different amounts</b> can he pay exactly?',
+      template: '{0} amounts', blanks: [{ answer: 7 }], hint: 'List them: Rp1,000, Rp2,000, Rp5,000, Rp1,000 + Rp2,000, …', solution: ['Rp1,000, Rp2,000, Rp5,000, Rp3,000 (Rp1,000 + Rp2,000), Rp6,000 (Rp1,000 + Rp5,000), Rp7,000 (Rp2,000 + Rp5,000), Rp8,000 (all three).', 'That is <b>7</b> different amounts.'] },
+    { id: 'h', level: 3, type: 'blanks', prompt: 'Using Rp1,000, Rp2,000 and Rp5,000 coupons, what is the <b>fewest</b> number of coupons needed to make <b>Rp18,000</b>?',
+      template: '{0} coupons', blanks: [{ answer: 5 }], hint: 'Use as many Rp5,000 coupons as you can.', solution: ['Rp5,000 + Rp5,000 + Rp5,000 = Rp15,000, then Rp3,000 more = Rp2,000 + Rp1,000.', 'That is 3 + 2 = <b>5</b> coupons.'] },
   ],
-  adult: '<b>About this page:</b> the Canteen Day coupons (RM1, RM2, RM5) follow the 1-2-5 pattern used for money in many countries: any amount needs only a few pieces, so an RM3 or RM4 coupon would add little. Malaysian money uses the same idea in its 10, 20 and 50 sen coins and its RM10, RM20 and RM50 notes (alongside RM1, RM5 and RM100 notes and the 5 sen coin).<br><b>KSSR link:</b> Within KSSR Mathematics Year 1 (Money: recognising Malaysian notes and coins, making amounts in ringgit). Finding the fewest pieces and counting the ways (g, h) are KBAT.<br><b>Tip:</b> play "kedai runcit" with real or toy money and challenge your child to pay using the fewest pieces.',
+  adult: '<b>About this page:</b> the Canteen Day coupons (Rp1,000, Rp2,000, Rp5,000) follow the 1-2-5 pattern used for money in many countries: any amount needs only a few pieces, so a Rp3,000 or Rp4,000 coupon would add little. Indonesian money uses the same idea: Rp100, Rp200 and Rp500 coins; Rp1,000, Rp2,000 and Rp5,000 notes; Rp10,000, Rp20,000 and Rp50,000 notes (plus the Rp1,000 coin and the Rp100,000 note). The answer boxes count in thousands (Rp8,000 is typed as 8).<br><b>Kurikulum Merdeka link:</b> Money is not named in the Fase A CP; "money problems in thousands" (satuan ribuan) is Fase B (Grades 3–4). Here it supports Fase A addition and subtraction within 20 (Bilangan). Finding the fewest pieces and counting the ways (g, h) are HOTS.<br><b>Tip:</b> play "warung" with real or toy money and challenge your child to pay using the fewest pieces.',
 };
 
 export default { p1t09: t09, p1t10: t10, p1L1: L1 };

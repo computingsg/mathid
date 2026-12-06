@@ -8,43 +8,33 @@ const id = p => `${p}${++uid}`;
 export const svg = (vb, inner, label = '', extra = '') =>
   `<svg viewBox="${vb}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${label}" ${extra}>${label ? `<title>${label}</title>` : ''}${inner}</svg>`;
 
-/* ---------------- Rimau the Malayan tiger cub (mascot) — orange with stripes, Jalur Gemilang scarf ---------------- */
-const LN = { mane: '#e8801f', maneD: '#b85d12', face: '#f7a23a', fur: '#f7a23a', belly: '#fff6e8', nose: '#7a2a2a', cheek: '#ff9b9b', scarf: '#1f3c99', tie: '#e0282e', stripe: '#2b1d14' };
-function maneShape(r = 44, bumps = 12, depth = 7) {
-  let d = '';
-  for (let i = 0; i <= bumps * 2; i++) {
-    const a = -Math.PI / 2 + i * Math.PI / bumps;
-    const rr = i % 2 ? r : r - depth;
-    const x = (rr * Math.cos(a)).toFixed(1), y = (rr * Math.sin(a) * .95).toFixed(1);
-    if (i === 0) d += `M${x} ${y}`;
-    else { const am = a - Math.PI / bumps / 2, rm = r + depth * .35; d += ` Q${(rm * Math.cos(am)).toFixed(1)} ${(rm * Math.sin(am) * .95).toFixed(1)} ${x} ${y}`; }
-  }
-  return d + 'Z';
-}
+/* ---------------- Komo the young Komodo dragon (mascot) — olive-green scales, red-and-white (Merah Putih) scarf ---------------- */
+const LN = { fur: '#9c9a62', furD: '#6b6a3f', face: '#a6a46c', belly: '#efe6b4', nose: '#3c4a26', cheek: '#ff9b9b', scarf: '#e0282e', tie: '#ffffff', stripe: '#6b6a3f', tongue: '#f2c230' };
 function leoHead(mood = 'happy') {
+  // eye bumps sit on top of a broad, rounded lizard head; the snout is the lower, wider part
   const eyes = mood === 'happy'
-    ? `<path d="M-17 -2 q6 -7 12 0" fill="none" ${S}/><path d="M5 -2 q6 -7 12 0" fill="none" ${S}/>`
-    : `<circle cx="-11" cy="-3" r="5" fill="${INK}"/><circle cx="11" cy="-3" r="5" fill="${INK}"/><circle cx="-9.5" cy="-5" r="1.8" fill="#fff"/><circle cx="12.5" cy="-5" r="1.8" fill="#fff"/>`;
-  const brows = mood === 'think' ? `<path d="M-18 -14 l10 -3" ${S}/><path d="M8 -18 l10 4" ${S}/>` : '';
+    ? `<path d="M-25 -11 q5 -6 10 0" fill="none" ${S}/><path d="M15 -11 q5 -6 10 0" fill="none" ${S}/>`
+    : `<circle cx="-20" cy="-12" r="4" fill="${INK}"/><circle cx="20" cy="-12" r="4" fill="${INK}"/><circle cx="-18.8" cy="-13.5" r="1.5" fill="#fff"/><circle cx="21.2" cy="-13.5" r="1.5" fill="#fff"/>`;
+  const brows = mood === 'think' ? `<path d="M-22 -26 l10 -2" ${S}/><path d="M12 -29 l10 4" ${S}/>` : '';
   const mouth = mood === 'think'
-    ? `<path d="M0 11 v4 M-5 18 q5 -3 10 0" fill="none" ${S} stroke-width="2.6"/>`
-    : `<path d="M0 11 v3 M-8 14 q8 10 16 0z" fill="#e9696b" ${S} stroke-width="2.6"/>`;
-  return `<path d="${maneShape(40, 9, 5)}" fill="${LN.mane}" ${S}/>
-    <circle cx="-23" cy="-24" r="9" fill="${LN.face}" ${S}/><circle cx="23" cy="-24" r="9" fill="${LN.face}" ${S}/>
-    <circle cx="-23" cy="-24" r="4.5" fill="${LN.belly}"/><circle cx="23" cy="-24" r="4.5" fill="${LN.belly}"/>
-    <ellipse cx="0" cy="2" rx="31" ry="29" fill="${LN.face}" ${S}/>
-    <path d="M0 -27 v9 M-10 -25 l3 7 M10 -25 l-3 7 M-31 -2 h9 M-30 6 h8 M31 -2 h-9 M30 6 h-8" fill="none" stroke="${LN.stripe}" stroke-width="3.2" stroke-linecap="round"/>
+    ? `<path d="M-26 12 q26 6 52 0" fill="none" ${S} stroke-width="2.6"/>`
+    : `<path d="M-30 9 q30 16 60 0 q-30 5 -60 0z" fill="#e9696b" ${S} stroke-width="2.6"/><path d="M8 14 q8 2 12 -2 m-4 3 l5 4" fill="none" stroke="${LN.tongue}" stroke-width="2.4" stroke-linecap="round"/>`;
+  return `<circle cx="-20" cy="-13" r="10" fill="${LN.face}" ${S}/><circle cx="20" cy="-13" r="10" fill="${LN.face}" ${S}/>
+    <path d="M-40 4 q-2 -22 40 -22 q42 0 40 22 q0 22 -40 24 q-40 -2 -40 -24z" fill="${LN.face}" ${S}/>
+    <path d="M-20 -13 m-10 0 a10 10 0 0 1 20 0" fill="${LN.face}"/><path d="M20 -13 m-10 0 a10 10 0 0 1 20 0" fill="${LN.face}"/>
+    <path d="M-30 -2 q30 -10 60 0" fill="none" stroke="${LN.furD}" stroke-width="2" opacity=".6"/>
+    <ellipse cx="-20" cy="-12" rx="6.5" ry="6" fill="#fff" ${S} stroke-width="2"/><ellipse cx="20" cy="-12" rx="6.5" ry="6" fill="#fff" ${S} stroke-width="2"/>
     ${eyes}${brows}
-    <ellipse cx="0" cy="12" rx="17" ry="11" fill="${LN.belly}"/>
-    <path d="M-6 4 h12 l-6 7z" fill="${LN.nose}" stroke="${LN.nose}" stroke-width="2" stroke-linejoin="round"/>
+    <g fill="${LN.furD}" opacity=".55"><circle cx="-32" cy="2" r="2.4"/><circle cx="32" cy="2" r="2.4"/><circle cx="-4" cy="-11" r="2"/><circle cx="6" cy="-9" r="1.8"/><circle cx="-34" cy="10" r="1.8"/><circle cx="34" cy="10" r="1.8"/></g>
+    <circle cx="-7" cy="2" r="2" fill="${LN.nose}"/><circle cx="7" cy="2" r="2" fill="${LN.nose}"/>
     ${mouth}
-    <circle cx="-20" cy="9" r="5" fill="${LN.cheek}" opacity=".6"/><circle cx="20" cy="9" r="5" fill="${LN.cheek}" opacity=".6"/>
+    <circle cx="-30" cy="14" r="4.5" fill="${LN.cheek}" opacity=".5"/><circle cx="30" cy="14" r="4.5" fill="${LN.cheek}" opacity=".5"/>
 `;
 }
 export function leoFace(mood = 'happy') {
-  return svg('-50 -50 100 100', `<circle r="48" fill="${mood === 'happy' ? '#ffe3e3' : mood === 'think' ? '#fff1c7' : '#dcecff'}"/><g transform="translate(0 3) scale(.86)">${leoHead(mood)}</g>`, 'Rimau the tiger cub');
+  return svg('-50 -50 100 100', `<circle r="48" fill="${mood === 'happy' ? '#ffe3e3' : mood === 'think' ? '#fff1c7' : '#dcecff'}"/><g transform="translate(0 3) scale(.86)">${leoHead(mood)}</g>`, 'Komo the Komodo dragon');
 }
-// full-body Rimau. pose: 'wave' | 'point' | 'stand'
+// full-body Komo. pose: 'wave' | 'point' | 'stand'
 export function leo({ x = 0, y = 0, s = 1, mood = 'happy', pose = 'wave' } = {}) {
   const armR = pose === 'wave'
     ? `${limb("M26 40 q22 -12 26 -40", LN.fur, 13)}<circle cx="52" cy="-2" r="8" fill="${LN.fur}" ${S}/>`
@@ -52,17 +42,15 @@ export function leo({ x = 0, y = 0, s = 1, mood = 'happy', pose = 'wave' } = {})
       ? `${limb("M26 44 l36 -12", LN.fur, 13)}<circle cx="64" cy="31" r="7.5" fill="${LN.fur}" ${S}/>`
       : `${limb("M28 44 q10 14 6 30", LN.fur, 13)}`;
   return `<g transform="translate(${x} ${y}) scale(${s})">
-    <path d="M22 92 q34 6 40 -26" fill="none" stroke="${INK}" stroke-width="9" stroke-linecap="round"/><path d="M22 92 q34 6 40 -26" fill="none" stroke="${LN.fur}" stroke-width="4.5" stroke-linecap="round"/>
-    <path d="M62 66 q-10 -14 2 -22 q12 6 6 20 q-2 4 -8 2z" fill="${LN.stripe}" ${S} stroke-width="2.5"/>
+    <path d="M18 96 q40 8 52 -30 q2 -6 -2 -10" fill="none" stroke="${INK}" stroke-width="19" stroke-linecap="round"/><path d="M18 96 q40 8 52 -30 q2 -6 -2 -10" fill="none" stroke="${LN.fur}" stroke-width="13" stroke-linecap="round"/>
     <path d="M-30 30 q-6 60 10 72 h40 q16 -12 10 -72 z" fill="${LN.fur}" ${S}/>
-    <path d="M-15 52 q-2 34 6 44 h18 q8 -10 6 -44 q-15 -8 -30 0z" fill="#fde9e9"/>
-    <ellipse cx="-14" cy="104" rx="13" ry="7" fill="${LN.fur}" ${S}/><ellipse cx="14" cy="104" rx="13" ry="7" fill="${LN.fur}" ${S}/>
+    <path d="M-15 52 q-2 34 6 44 h18 q8 -10 6 -44 q-15 -8 -30 0z" fill="${LN.belly}"/><path d="M-12 64 h24 M-12 74 h24 M-11 84 h22" stroke="#d8cc8a" stroke-width="2"/>
+    <ellipse cx="-14" cy="104" rx="13" ry="7" fill="${LN.fur}" ${S}/><ellipse cx="14" cy="104" rx="13" ry="7" fill="${LN.fur}" ${S}/><path d="M-22 108 v4 M-14 109 v4 M-6 108 v4 M6 108 v4 M14 109 v4 M22 108 v4" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
     ${limb("M-27 44 q-14 14 -8 30", LN.fur, 13)}
     ${armR}
-    <path d="M-29 62 q8 3 12 0 M-29 76 q8 3 12 0 M29 62 q-8 3 -12 0 M29 76 q-8 3 -12 0" fill="none" stroke="${LN.stripe}" stroke-width="3" stroke-linecap="round"/>
-    <path d="M-28 30 q28 16 56 0 l2 12 q-30 16 -60 0z" fill="${LN.scarf}" ${S} stroke-width="2.5"/>
-    <path d="M6 40 l10 22 l8 -4 l-8 -20z" fill="${LN.tie}" ${S} stroke-width="2.5"/>
-    <g fill="#ffd200"><circle cx="-14" cy="38" r="2"/><circle cx="-2" cy="41" r="2"/><circle cx="12" cy="39" r="2"/><path d="M13 50 l1.2 2.4 2.6.3-1.9 1.8.5 2.6-2.4-1.3-2.4 1.3.5-2.6-1.9-1.8 2.6-.3z"/></g>
+    <g fill="${LN.furD}" opacity=".55"><circle cx="-24" cy="60" r="2.6"/><circle cx="-22" cy="76" r="2.2"/><circle cx="24" cy="62" r="2.6"/><circle cx="22" cy="80" r="2.2"/><circle cx="48" cy="96" r="2.4"/><circle cx="62" cy="80" r="2.2"/></g>
+    <path d="M-28 30 q28 16 56 0 l2 12 q-30 16 -60 0z" fill="${LN.tie}" ${S} stroke-width="2.5"/><path d="M-28 30 q28 16 56 0 l1 6 q-29 16 -58 0z" fill="${LN.scarf}"/>
+    <path d="M6 40 l10 22 l8 -4 l-8 -20z" fill="${LN.scarf}" ${S} stroke-width="2.5"/>
     <g>${leoHead(mood)}</g></g>`;
 }
 /* ---------------- Kids ---------------- */
@@ -168,7 +156,7 @@ export function heroScene() {
     <text x="230" y="150" font-size="34" fill="#ff6b5b">+</text><text x="330" y="150" font-size="30" fill="#7b61ff">×</text>
     <text x="20" y="110" font-size="30" fill="#0f9d94">½</text><text x="292" y="120" font-size="34" fill="#ffb000">?</text>
     <text x="455" y="150" font-size="26" fill="#4aa8ff">0.5</text>
-  </g>`, 'Pupils and Rimau the tiger cub in a Malaysian neighbourhood');
+  </g>`, 'Pupils and Komo the Komodo dragon in an Indonesian neighbourhood');
 }
 
 /* ---------------- Unit icons ---------------- */

@@ -1,4 +1,10 @@
 # Independent check of P2 Units 1-4 by recomputation and brute force.
+# Money is in rupiah (Indonesian edition: every RM amount x 1000). Money answers use the 'Rp{0},000' template,
+# so the stored answer is the number of thousands: K converts a computed rupiah amount to that stored value.
+K = 1000
+def thousands(rp):
+    assert rp % K == 0, rp
+    return rp // K
 from itertools import permutations
 ok = True
 def chk(name, got, want):
@@ -55,15 +61,15 @@ v = [2 + 3 * 4 - 1, (2 + 3) * 4 - 1, 2 + 3 * (4 - 1), (2 + 3) * (4 - 1)]
 chk('t05 i', v.index(max(v)), 1)
 # t06
 chk('t06 explore', [438 + 98, 226 + 305, 352 - 99], [536, 531, 253])
-chk('t06', [245 + 302, 167 + 99, 26 + 38 + 4, 453 - 98, 199 + 199, 17 + 25 + 13 + 5, 500 - 198 - 49, 9 + 99 + 999, 600 - 297 - 103],
+chk('t06', [245 + 302, 167 + 99, 26 + 38 + 4, 453 - 98, 199 + 199, 17 + 25 + 13 + 5, thousands(500_000 - 198_000 - 49_000), 9 + 99 + 999, 600 - 297 - 103],
     [547, 266, 68, 355, 398, 60, 253, 1107, 200])
 # t07
 chk('t07 explore', [14 * 3, 23 * 4], [42, 92])
-chk('t07', [[10 * 4, 2 * 4, 12 * 4], [30 * 5, 40 * 2], 13 * 3, 24 * 5, 16 - 10, 15 * 4, 123 * 3, 19 * 5, 12 * 5 * 4],
+chk('t07', [[10 * 4, 2 * 4, 12 * 4], [30 * 5, 40 * 2], 13 * 3, 24 * 5, 16 - 10, thousands(4 * 15_000), 123 * 3, 19 * 5, 12 * 5 * 4],
     [[40, 8, 48], [150, 80], 39, 120, 6, 60, 369, 95, 240])
 # t08
 chk('t08 explore', [48 // 2, 52 // 4], [24, 13])
-chk('t08', [[60 // 2, 4 // 2, 64 // 2], [80 // 4, 90 // 3], 36 // 3, 56 // 4, 12 * 5, 75 // 5, 248 // 2, 51 // 3, 23 * 4 // 2],
+chk('t08', [[60 // 2, 4 // 2, 64 // 2], [80 // 4, 90 // 3], 36 // 3, 56 // 4, 12 * 5, 75 // 5, 248 // 2, thousands(51_000 // 3), 23 * 4 // 2],
     [[30, 2, 32], [20, 30], 12, 14, 60, 15, 124, 17, 46])
 # S1: magic squares
 def magic(sq):
@@ -89,8 +95,13 @@ s = fill([8, 3, N, 1, N, 9, N, 7, 2]); chk('S1 e', [[x[2], x[4], x[6]] for x in 
 chk('S1 f', magic([2, 9, 4, 7, 5, 3, 6, 1, 8])[0], True)
 chk('S1 g', sum(range(1, 10)) // 3, 15); chk('S1 h', 15 + 30, 45)
 s = fill([2, N, N, N, 5, N, N, 3, N]); chk('S1 i unique', len(s), 1); chk('S1 i', s[0][2], 6)
-# L1
-chk('L1 explore', (35 + 45) - (30 + 40), 10)
-chk('L1', [9 - 6, 30 + 40, 35 + 45, (25 + 30) - (20 + 28), (8 - 5) + (9 - 10), 10 * 2 - 12, (50 - 40) + (60 - 45), 80 - 15, 2 * 20 + 10 - 3 * 15],
+# L1 (all prices in rupiah)
+tr = lambda *p: sum(p[i + 1] - p[i] for i in range(0, len(p), 2))  # buy, sell, buy, sell, ...
+chk('L1 explore', thousands(tr(30_000, 35_000, 40_000, 45_000)), 10)
+chk('L1 explore in-out', thousands((35_000 + 45_000) - (30_000 + 40_000)), 10)
+chk('L1', [thousands(x) for x in [tr(6_000, 9_000), 30_000 + 40_000, 35_000 + 45_000, tr(20_000, 25_000, 28_000, 30_000),
+                                   tr(5_000, 8_000, 10_000, 9_000), 10 * 2_000 - 12_000, tr(40_000, 50_000, 45_000, 60_000),
+                                   80_000 - 15_000, 2 * 20_000 + 10_000 - 3 * 15_000]],
     [3, 70, 80, 7, 2, 8, 25, 65, 5])
+chk('L1 e option 0 = earned Rp2,000', ['Earned Rp2,000', 'Earned Rp4,000', 'Lost Rp1,000', 'Lost Rp2,000'][0], f"Earned Rp{tr(5_000, 8_000, 10_000, 9_000):,}")
 print('ALL OK' if ok else 'PROBLEMS FOUND')

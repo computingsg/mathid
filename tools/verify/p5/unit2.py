@@ -80,7 +80,11 @@ chk('h', min(k for k in range(1, 100) if isqrt(72 * k) ** 2 == 72 * k), 2)
 from math import factorial
 f20 = str(factorial(20)); chk('i', len(f20) - len(f20.rstrip('0')), 4)
 print('--- p5t06 Divisibility')
-chk('explore', [n for n in range(10000, 100000) if str(n)[1:4] == '679' and n % 72 == 0], [36792]); chk('explore per packet', 36792 // 72, 511)
+# receipt Rp?67,9?0 (6 digits), multiple of 72, one packet < Rp10,000
+cands = [n for n in range(100000, 1000000) if str(n)[1:4] == '679' and str(n)[5] == '0' and n % 72 == 0]
+chk('explore suspects', cands, [367920, 867960]); chk('explore', [n for n in cands if n // 72 < 10000], [367920])
+chk('explore per packet', (367920 // 72, 867960 // 72), (5110, 12055))
+chk('explore 8-test', [d for d in range(10) if (900 + 10 * d) % 8 == 0], [2, 6])
 chk('a', [i for i, n in enumerate([4572, 3681, 9098, 7245, 6312]) if n % 9 == 0], [0, 1, 3])
 chk('b', [d for d in range(10) if int(f'37{d}4') % 9 == 0], [4])
 chk('c', [i for i, n in enumerate([5318, 7524, 2036, 9142, 6100]) if n % 4 == 0], [1, 2, 4])
@@ -94,13 +98,13 @@ chk('i', sum(1 for n in range(100, 1000) if n % 9 == 0 and (n // 10) % 13 == 0),
 print('--- p5t07 Decimal shortcuts')
 from fractions import Fraction as Fr
 F = Fr
-chk('explore', (8 * F('4.25') + 2 * F('4.25'), F('0.125') * 72, F('9.9') * F('7.4') + F('0.74'), F('6.25') * F('4.37') + F('62.5') * F('0.563')), (F('42.5'), 9, 74, F('62.5')))
+chk('explore', (8 * 4250 + 2 * 4250, F('0.125') * 72, F('9.9') * F('7.4') + F('0.74'), F('6.25') * F('4.37') + F('62.5') * F('0.563')), (42500, 9, 74, F('62.5')))
 chk('a', (F('0.25') * F('3.7') * 4, F('1.25') * F('2.3') * 8), (F('3.7'), 23))
-chk('b', F('4.6') * F('7.30') + F('4.6') * F('2.70'), 46)
+chk('b', F('4.6') * 7300 + F('4.6') * 2700, 46000)
 chk('c', F('0.125') * 72, 9)
 chk('d', F('1.25') * F('3.2') * F('2.5'), 10)
 chk('e', F('9.9') * F('7.4') + F('0.74'), 74)
-chk('f', 25 * F('3.99'), F('99.75'))
+chk('f', (25 * 3990, 25 * 4000 - 25 * 10), (99750, 99750))
 chk('g', F('6.25') * F('4.37') + F('62.5') * F('0.563'), F('62.5'))
 chk('h', sum(F(11 * k, 10) for k in range(1, 10)), F('49.5'))
 chk('i', F('4.8') * F('7.25') + F('0.48') * F('37.5') - F('2.4') * 2, 48)

@@ -1,4 +1,5 @@
-# Independent check of every P1 answer by recomputation and brute force (Units 1-10).
+# Independent check of every P1 (Grade 1, Indonesia) answer by recomputation and brute force (Units 1-10).
+# Money is in rupiah: answers typed in the 'Rp{0},000' boxes are thousands of rupiah.
 from itertools import permutations, product, combinations
 ok = True
 def chk(name, got, want):
@@ -15,6 +16,8 @@ chk('t01 g', 2 * 100 + 3 * 10 + 5, 235)
 chk('t01 h', [10 * t + o for t in range(1, 10) for o in D if t == 3 * o and t + o == 8], [62])
 chk('t01 i', len([10 * t + 7 for t in range(1, 10) if t > 7]), 2)
 chk('t02 explore', 100 + 0 * 10 + 4, 104)
+# t02 explore in rupiah: 1 x Rp100,000 + 0 x Rp10,000 + 4 x Rp1,000; the slip without the 0 reads Rp14,000
+chk('t02 explore (Rp)', (1 * 100000 + 0 * 10000 + 4 * 1000, 1 * 10000 + 4 * 1000), (104000, 14000))
 chk('t02 a,b,c,d,e,f', [60, 38, 100, 207, 9 * 10 + 4, 305], [60, 38, 100, 207, 94, 305])
 chk('t02 g', (max(10 * t + (5 - t) for t in range(6)), min(10 * t + (5 - t) for t in range(6))), (50, 5))
 chk('t02 h', len({10 * t + (3 - t) for t in range(4)}), 4)
@@ -36,7 +39,7 @@ chk('t03 e,f', [[n for n in range(1, 1000) if words(n) == w][0] for w in ['four 
 chk('t03 g', [i for i, n in enumerate([105, 300, 250, 119]) if ' and ' not in words(n)], [1])
 chk('t03 h', [n for n in range(1, 1000) if words(n) == 'five hundred and five'], [505])
 # ---- Unit 2
-chk('t04 explore', sorted({'Wei Ming': 8, 'Aisyah': 10, 'Arjun': 7}.items(), key=lambda kv: -kv[1])[0][0], 'Aisyah')
+chk('t04 explore', sorted({'Hendra': 8, 'Sari': 10, 'Made': 7}.items(), key=lambda kv: -kv[1])[0][0], 'Sari')
 chk('t04 a', ['red', 'blue', 'green'][[6, 9, 4].index(min(6, 9, 4))], 'green'); chk('t04 b', 9 - 6, 3)
 def order(pairs, people):  # pairs (bigger, smaller): return the full order if it is forced
     outs = [p for p in permutations(people) if all(p.index(a) < p.index(b) for a, b in pairs)]
@@ -52,18 +55,18 @@ chk('t05 d', [m * 3 for m in range(1, 10) if 2 * m == 4][0], 6)
 chk('t05 e', {o[-1] for o in order([('R', 'B'), ('G', 'R')], ['R', 'B', 'G'])}, {'B'})
 chk('t05 f', 2 * 3, 6); chk('t05 g', [p for p in range(1, 20) if p + 2 == 6], [4])
 chk('t05 h', ap['durian'] + ap['pine'], 9); chk('t05 i plate = cup + spoon > cup', True, True)
-chk('t06 explore', (min({'Arjun': 10, 'Wei Ming': 12}, key={'Arjun': 10, 'Wei Ming': 12}.get), max({'Chloe': 3, 'Aisyah': 4}, key={'Chloe': 3, 'Aisyah': 4}.get)), ('Arjun', 'Aisyah'))
-chk('t06 a,b,c', ['Chloe' if 4 < 6 else 'Aisyah', 'tortoise' if 6 > 2 else 'snail', 30 - 27], ['Chloe', 'tortoise', 3])
-t = {'Arjun': 11, 'Chloe': 9, 'Wei Ming': 12, 'Aisyah': 10}
-chk('t06 d', sorted(t, key=t.get)[1], 'Aisyah'); chk('t06 e', 3 * 4, 12); chk('t06 f', 'bus' if 10 < 40 else 'walk', 'bus')
-chk('t06 g', ('Chloe' if 4 / 2 < 9 / 3 else 'Arjun'), 'Chloe'); chk('t06 h', (20 // 2, 20 // 10 + 9), (10, 11))
+chk('t06 explore', (min({'Made': 10, 'Hendra': 12}, key={'Made': 10, 'Hendra': 12}.get), max({'Rina': 3, 'Sari': 4}, key={'Rina': 3, 'Sari': 4}.get)), ('Made', 'Sari'))
+chk('t06 a,b,c', ['Rina' if 4 < 6 else 'Sari', 'tortoise' if 6 > 2 else 'snail', 30 - 27], ['Rina', 'tortoise', 3])
+t = {'Made': 11, 'Rina': 9, 'Hendra': 12, 'Sari': 10}
+chk('t06 d', sorted(t, key=t.get)[1], 'Sari'); chk('t06 e', 3 * 4, 12); chk('t06 f', 'bus' if 10 < 40 else 'walk', 'bus')
+chk('t06 g', ('Rina' if 4 / 2 < 9 / 3 else 'Made'), 'Rina'); chk('t06 h', (20 // 2, 20 // 10 + 9), (10, 11))
 chk('S1 explore', 15 * 10, 150); chk('S1 a,c,d,e', [6 * 10, 8 * 10, 7 * 5, 9 * 10 + 4], [60, 80, 35, 94])
 chk('S1 g,h', [40 * 10, (21 - 15) * 10], [400, 60])
 # time-line puzzles: brute force the shortest schedule with simple rules
 chk('S2 explore', (1 + 8 + 2 + 1 + 1, 1 + max(8, 2 + 1) + 1), (13, 10))
 chk('S2 b', 2 + 1 + 3, 6); chk('S2 c', max(9, 2 + 3), 9); chk('S2 d', 1 + max(4, 1 + 1) + 1, 6)
 chk('S2 e', 3 * ((4 + 1) // 2), 6); chk('S2 f', max(5, 5) + 4, 9); chk('S2 h', 1 + max(10, 8) + 3, 14)
-# 3 pratas, pan of 2, 2 sides each of 1 minute: search minute-by-minute
+# 3 slices of roti bakar, griddle of 2, 2 sides each of 1 minute: search minute-by-minute
 def prata(n, cap):
     from functools import lru_cache
     @lru_cache(None)
@@ -115,10 +118,16 @@ def fewest(amount, denoms=(1, 2, 5)):
         for d in denoms:
             if d <= a: best[a] = min(best[a], best[a - d] + 1)
     return best[amount]
-chk('L1 explore', (fewest(3), max(fewest(a) for a in range(1, 11))), (2, 3))
-chk('L1 a', 5 + 2 + 1, 8); chk('L1 b', fewest(7), 2); chk('L1 c', 5 - 4, 1); chk('L1 d', fewest(9), 3)
-chk('L1 e', len([(a, b) for a in range(6) for b in range(3) if a + 2 * b == 5]), 3); chk('L1 f', 2 * 5 + 3 * 2, 16)
-chk('L1 g', len({sum(s) for k in range(1, 4) for s in combinations([1, 2, 5], k)}), 7); chk('L1 h', fewest(18), 5)
+# L1 in rupiah: coupons Rp1,000, Rp2,000, Rp5,000; 'Rp{0},000' answers are stored in thousands
+RP = (1000, 2000, 5000)
+def fewest_rp(amount):
+    assert amount % 1000 == 0
+    return fewest(amount // 1000, tuple(d // 1000 for d in RP))
+K = lambda rp: rp // 1000  # value typed in a 'Rp{0},000' box
+chk('L1 explore', (fewest_rp(3000), max(fewest_rp(a) for a in range(1000, 10001, 1000))), (2, 3))
+chk('L1 a (Rp8,000)', K(5000 + 2000 + 1000), 8); chk('L1 b', fewest_rp(7000), 2); chk('L1 c (Rp1,000)', K(5000 - 4000), 1); chk('L1 d', fewest_rp(9000), 3)
+chk('L1 e', len([(a, b) for a in range(6) for b in range(3) if a * 1000 + b * 2000 == 5000]), 3); chk('L1 f (Rp16,000)', K(2 * 5000 + 3 * 2000), 16)
+chk('L1 g', len({sum(s) for k in range(1, 4) for s in combinations(RP, k)}), 7); chk('L1 h', fewest_rp(18000), 5)
 # ---- Unit 5
 cube = dict(faces=6, edges=12, corners=8)
 chk('t11 b,c,d,h', [cube['faces'], cube['corners'], cube['edges'], cube['faces'], cube['edges'], cube['corners']], [6, 8, 12, 6, 12, 8])
@@ -201,12 +210,12 @@ def give(a, b): return [g for g in range(0, a + 1) if a - g == b + g]
 chk('t23 explore', give(12, 6), [3])
 chk('t23 a,b,c', [give(8, 4)[0], (10 + 6) // 2, give(9, 3)[0]], [2, 8, 3])
 chk('t23 d', [(c, w) for c in range(20) for w in range(20) if c - 2 == 7 and w + 2 == 7], [(9, 5)])
-chk('t23 e (any Chloe amount)', {give(c + 6, c)[0] for c in range(0, 30)}, {3})
+chk('t23 e (any Rina amount)', {give(c + 6, c)[0] for c in range(0, 30)}, {3})
 chk('t23 f', [g for g in range(10) if 9 - g == 5 + g == 7], [2])
 chk('t23 g', [d for d in range(20) if d - 4 == 4], [8])
 chk('t23 h', [m for m in range(20) if 12 - m == 8 and 4 + m == 8], [4])
 def sumdiff(s, d): return [(b, a) for a in range(0, s + 1) for b in range(0, s + 1) if a + b == s and b - a == d]
-chk('t24 explore (Chloe, Arjun)', sumdiff(10, 2), [(6, 4)])
+chk('t24 explore (Rina, Made)', sumdiff(10, 2), [(6, 4)])
 chk('t24 a-g', [sumdiff(8, 2), sumdiff(12, 4), sumdiff(15, 3), sumdiff(20, 6), sumdiff(12, 2), sumdiff(17, 5), sumdiff(30, 10)],
     [[(5, 3)], [(8, 4)], [(9, 6)], [(13, 7)], [(7, 5)], [(11, 6)], [(20, 10)]])
 chk('t24 h', [(a, c) for a in range(25) for c in range(25) if a + c == 24 and a - 2 == c + 2], [(14, 10)])

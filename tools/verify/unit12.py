@@ -99,12 +99,21 @@ scores = {sum(t) for t in product([1, 2, 3], repeat=3)}
 assert scores == set(range(3, 10))
 computed['t26/e'] = [len(scores), min_fullest(30, len(scores))]
 
-# f: smallest number of $2 notes in 12 ang baos so that EVERY packing has an ang bao with >= $10 (5 notes)
-assert 10 // 2 == 5
-f = next(n for n in range(1, 500) if not can_fill(n, 12, 4))
+# f: smallest number of Rp2,000 notes in 12 angpao so that EVERY packing has an angpao with >= Rp10,000 (5 notes)
+NOTE, TARGET = 2000, 10000          # rupiah (Indonesian context)
+need = -(-TARGET // NOTE)           # notes for Rp10,000
+assert need == 5 and TARGET % NOTE == 0
+f = next(n for n in range(1, 500) if not can_fill(n, 12, need - 1))
 # cross-check with a smaller full enumeration of the same idea: 3 ang baos, 5 notes needed -> 13
 assert next(n for n in range(1, 40) if all(max(x) >= 5 for x in distributions(n, 3))) == 13 == 3 * 4 + 1
-computed['t26/f'] = [5, f, f * 2]
+computed['t26/f'] = [need, f, f * NOTE]
+src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'js', 'content', 'unit12.js'), encoding='utf8').read()
+rp = lambda n: 'Rp' + f'{n:,}'
+for t in [f"{rp(TARGET)} = {need} notes of {rp(NOTE)}", f"only {need - 1} notes ({rp((need - 1) * NOTE)})", f"{f} × {rp(NOTE)} = <b>{rp(f * NOTE)}</b>", f"<b>{rp(TARGET)} or more</b>"]:
+    ok = t in src
+    print(('OK ' if ok else 'BAD') + ' text t26/f: ' + t)
+    if not ok: raise SystemExit('BAD money text')
+assert 'RM' not in src and 'ringgit' not in src
 
 # g: 8 orange, 6 lemon, 5 strawberry
 g_bag = {'O': 8, 'L': 6, 'S': 5}

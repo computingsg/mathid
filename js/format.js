@@ -30,6 +30,7 @@ export function parseNum(raw, idStyle = false) {
     .replace(/^(rp\.?|idr|rm)\s*/, '').replace(/\s*(rupiah)$/, '').replace(/[$]/g, '');
   if (idStyle) {
     if (/^-?\d{1,3}(\.\d{3})+(,\d+)?(\s|$|[a-z°²])/.test(s) && !/^-?0\./.test(s)) s = s.replace(/\./g, '');
+    else if (/^-?\d{1,3}(,\d{3})+(\s|$|[a-z°²])/.test(s) && !/^-?0,/.test(s)) return NaN; // 7,000 is English thousands, not 7
     if ((s.match(/,/g) || []).length === 1) s = s.replace(',', '.');
   }
   s = s.replace(/,/g, '').replace(/(\d) (?=\d{3}\b)/g, '$1').replace(/\s*(km\/h|km\/jam|km\/j|m\/s|m\/detik|cm²|m²|cm2|m2|hours?|hrs?|jam|seconds?|secs?|detik|pages?|halaman|cents?|¢|cm|m|km|kg|g|l|ml|liter|years?|tahun|min|mins|minutes|menit|s|h|°|degrees?|derajat)$/, '')

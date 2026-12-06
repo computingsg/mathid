@@ -1,4 +1,4 @@
-// P3 Unit 1 · Number Sense — original content, Malaysian context.
+// P3 Unit 1 · Number Sense — original content, Indonesian context.
 // Topics: meet decimals (place value, comparing); fractions (meet and compare); Maths in Life: binary numbers.
 import { frac } from '../../format.js';
 import { svg, T, INK } from './draw.js';
@@ -47,19 +47,19 @@ function bulbs(bits, { label = '', places = true } = {}) {
 const t01 = {
   id: 'p3t01',
   title: 'Meet Decimals',
-  intro: 'Prices like <b>RM2.50</b> and heights like <b>1.35 m</b> use a <b>decimal point</b>. The digits after the point are <b>tenths</b> and <b>hundredths</b>. To compare decimals, line them up in a place-value table and compare from the left.',
+  intro: 'Race times like <b>18.5 s</b> and heights like <b>1.35 m</b> use a <b>decimal point</b>. The digits after the point are <b>tenths</b> and <b>hundredths</b>. To compare decimals, line them up in a place-value table and compare from the left.',
   skills: ['Tenths and hundredths', 'Place-value table', 'Compare from the left'],
   img: { src: 'img/p3/t01-banner.webp', alt: 'Four pupils racing on a school running track while classmates cheer from the stands and a scoreboard stands beside the track' },
   explore: {
-    setup: 'At Sports Day (Sukan Tahunan), three friends check their 100 m times on the scoreboard: Wei Ming <b>18.59 s</b>, Aisyah <b>18.61 s</b> and Arjun <b>17.50 s</b>. The <b>shortest</b> time wins. Who won? (Whoever it is, the other two will cheer for them!)',
-    img: { src: 'img/p3/t01-explore.webp', alt: 'Aisyah, Arjun and Wei Ming at the finish line of a running track, looking up at a blank electronic scoreboard' },
+    setup: 'At the school sports day (lomba olahraga), three friends check their 100 m times on the scoreboard: Hendra <b>18.59 s</b>, Sari <b>18.61 s</b> and Made <b>17.50 s</b>. The <b>shortest</b> time wins. Who won? (Whoever it is, the other two will cheer for them!)',
+    img: { src: 'img/p3/t01-explore.webp', alt: 'Sari, Made and Hendra at the finish line of a running track, looking up at a blank electronic scoreboard' },
     steps: [
       { who: 'weiming', mood: 'think', text: '18.61 has more… Wait, is a bigger number better or worse in a race?' },
       { who: 'leo', mood: 'teach', text: 'In a race, a <b>smaller</b> time is faster. Let\'s put the three times in a place-value table so the points line up.',
         art: () => pvTable(['18.59', '18.61', '17.50'], { label: 'A place-value table with 18.59, 18.61 and 17.50 lined up under tens, ones, the decimal point, tenths and hundredths' }) },
       { who: 'aisyah', text: 'Compare from the left. The tens are all 1. The ones: 8, 8 and <b>7</b>. So 17.50 is the smallest!' },
-      { who: 'arjun', mood: 'happy', text: 'I won with <b>17.50 s</b>! What about Wei Ming and Aisyah? Their ones are both 8.' },
-      { who: 'leo', mood: 'think', text: 'Then look at the tenths: 5 and 6. 5 is smaller, so <b>18.59 &lt; 18.61</b>. Order: 17.50 &lt; 18.59 &lt; 18.61. Wei Ming came second.' },
+      { who: 'arjun', mood: 'happy', text: 'I won with <b>17.50 s</b>! What about Hendra and Sari? Their ones are both 8.' },
+      { who: 'leo', mood: 'think', text: 'Then look at the tenths: 5 and 6. 5 is smaller, so <b>18.59 &lt; 18.61</b>. Order: 17.50 &lt; 18.59 &lt; 18.61. Hendra came second.' },
       { who: 'chloe', text: 'And 17.50 is the same as 17.5. A zero at the very end of a decimal doesn\'t change its value.' },
     ],
   },
@@ -82,32 +82,32 @@ const t01 = {
       options: ['0.9', '0.85', '0.099', '0.8'], answer: [0],
       hint: 'Look at the tenths digit of each number.',
       solution: ['Tenths: 0.9 has 9, 0.85 has 8, 0.099 has 0, 0.8 has 8.', '<b>0.9</b> is the biggest. More digits does not mean bigger!'] },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'Ribbons for the class party: Siti\'s is <b>2.85 m</b>, Jun Jie\'s is <b>3.5 m</b> and Mei Ling\'s is <b>3.45 m</b>. Whose ribbon is the <b>longest</b>, and how many metres long is it?',
+    { id: 'd', level: 2, type: 'blanks', prompt: 'Ribbons for the class party: Siti\'s is <b>2.85 m</b>, Kevin\'s is <b>3.5 m</b> and Wulan\'s is <b>3.45 m</b>. Whose ribbon is the <b>longest</b>, and how many metres long is it?',
       template: '{0} m', blanks: [{ answer: 3.5 }],
       hint: 'Compare the whole metres first, then the tenths.',
-      solution: ['2.85 has 2 whole metres; 3.5 and 3.45 have 3.', 'Tenths: 3.5 has 5, 3.45 has 4. So Jun Jie\'s ribbon is longest: <b>3.5 m</b>.'] },
+      solution: ['2.85 has 2 whole metres; 3.5 and 3.45 have 3.', 'Tenths: 3.5 has 5, 3.45 has 4. So Kevin\'s ribbon is longest: <b>3.5 m</b>.'] },
     { id: 'e', level: 2, type: 'blanks', prompt: 'What is the <b>smallest</b> digit that can go in the box?<br>5.▢2 &gt; 5.46',
       template: '{0}', blanks: [{ answer: 5 }],
       hint: 'Try 4 first: is 5.42 bigger than 5.46?',
       solution: ['5.42 &lt; 5.46, so 4 is too small.', '5.52 &gt; 5.46, so the smallest digit is <b>5</b>.'] },
-    { id: 'f', level: 2, type: 'mcq', prompt: 'Put these prices in order from <b>cheapest</b> to <b>dearest</b>: RM4.09, RM4.90, RM4.19, RM4.1',
-      options: ['RM4.09, RM4.1, RM4.19, RM4.90', 'RM4.1, RM4.09, RM4.19, RM4.90', 'RM4.09, RM4.19, RM4.1, RM4.90', 'RM4.90, RM4.19, RM4.1, RM4.09'], answer: [0],
-      hint: 'RM4.1 is the same as RM4.10.',
-      solution: ['Write each with two decimal places: 4.09, 4.90, 4.19, 4.10.', 'Order: <b>RM4.09, RM4.1, RM4.19, RM4.90</b>'] },
+    { id: 'f', level: 2, type: 'mcq', prompt: 'Put these prices at the warung in order from <b>cheapest</b> to <b>dearest</b>: Rp4,090, Rp4,900, Rp4,190, Rp4,100',
+      options: ['Rp4,090, Rp4,100, Rp4,190, Rp4,900', 'Rp4,100, Rp4,090, Rp4,190, Rp4,900', 'Rp4,090, Rp4,190, Rp4,100, Rp4,900', 'Rp4,900, Rp4,190, Rp4,100, Rp4,090'], answer: [0],
+      hint: 'All four start with 4 thousand. Compare the hundreds next, then the tens.',
+      solution: ['All have 4 thousands. Hundreds: 0, 9, 1 and 1.', 'Rp4,100 and Rp4,190 both have 1 hundred; tens: 0 &lt; 9.', 'Order: <b>Rp4,090, Rp4,100, Rp4,190, Rp4,900</b>'] },
     { id: 'g', level: 2, type: 'blanks', prompt: 'Use each of the cards <b>3</b>, <b>7</b> and <b>1</b> once to make a decimal of the form ▢.▢▢.',
       template: 'Biggest: {0} &nbsp;&nbsp; Smallest: {1}', blanks: [{ answer: 7.31, label: 'biggest' }, { answer: 1.37, label: 'smallest' }],
       hint: 'Put the biggest digit in the place with the highest value.',
       solution: ['Biggest: 7 in the ones, then 3, then 1: <b>7.31</b>', 'Smallest: 1 in the ones, then 3, then 7: <b>1.37</b>'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'Four friends pick rambutans at a fruit orchard in Bentong: <b>3.8 kg</b>, <b>4.15 kg</b>, <b>3.94 kg</b> and <b>4.2 kg</b>. Juita picked the most. Jalong picked the least. Hafiz picked more than Nurul. How much did Hafiz pick?',
+    { id: 'h', level: 3, type: 'blanks', prompt: 'Four friends pick rambutans at a fruit orchard near Bogor: <b>3.8 kg</b>, <b>4.15 kg</b>, <b>3.94 kg</b> and <b>4.2 kg</b>. Juita picked the most. Lewis picked the least. Hafiz picked more than Nurul. How much did Hafiz pick?',
       template: '{0} kg', blanks: [{ answer: 4.15 }],
       hint: 'First put the four amounts in order from least to most.',
-      solution: ['Order: 3.8 &lt; 3.94 &lt; 4.15 &lt; 4.2', 'Juita has the most: 4.2. Jalong has the least: 3.8.', 'Hafiz and Nurul share 3.94 and 4.15. Hafiz has more, so Hafiz picked <b>4.15 kg</b>.'] },
+      solution: ['Order: 3.8 &lt; 3.94 &lt; 4.15 &lt; 4.2', 'Juita has the most: 4.2. Lewis has the least: 3.8.', 'Hafiz and Nurul share 3.94 and 4.15. Hafiz has more, so Hafiz picked <b>4.15 kg</b>.'] },
     { id: 'i', level: 3, type: 'blanks', prompt: 'A decimal looks like ▢.▢▢ and its three digits are all <b>different</b>. It is bigger than <b>8.9</b> but smaller than <b>9</b>. Its hundredths digit is <b>6 less</b> than its ones digit. What is the number?',
       template: '{0}', blanks: [{ answer: 8.92 }],
       hint: 'Between 8.9 and 9 means it looks like 8.9▢.',
       solution: ['It must be 8.9▢, so the ones digit is 8.', 'Hundredths digit: 8 − 6 = 2.', 'The number is <b>8.92</b> (digits 8, 9, 2 are all different ✓).'] },
   ],
-  adult: '<b>Syllabus link:</b> within KSSR Mathematics <b>Year 3</b> (Fractions, Decimals and Percentages: decimals, place value and comparing), following the first look at decimals in Year 2. It builds on place value (thousands, hundreds, tens, ones) and on money (RM and sen), which pupils already use.<br><b>Common mistakes:</b> thinking the decimal with more digits is bigger (0.85 &gt; 0.9); comparing digit by digit without lining up the points; forgetting that 3.50 = 3.5.<br><b>Tip:</b> use money! RM0.90 is 90 sen and RM0.85 is 85 sen, so it is easy to see which is more.',
+  adult: '<b>Syllabus link:</b> within Kurikulum Merdeka <b>Fase B</b> (Grades 3–4), Bilangan: tenths and hundredths as decimals. Comparing decimals with two decimal places goes a little beyond the Fase C goal (compare decimals with one decimal place), so questions with hundredths are a stretch for Grade 3. It builds on place value (thousands, hundreds, tens, ones) and on measuring in m and cm.<br><b>Common mistakes:</b> thinking the decimal with more digits is bigger (0.85 &gt; 0.9); comparing digit by digit without lining up the points; forgetting that 3.50 = 3.5.<br><b>Tip:</b> use a metre ruler! 0.90 m is 90 cm and 0.85 m is 85 cm, so it is easy to see which is more.',
 };
 
 // ---------- t02 · Fractions: meet and compare ----------
@@ -116,10 +116,10 @@ const t02 = {
   title: 'Fractions: Meet and Compare',
   intro: 'A fraction is part of a whole cut into <b>equal</b> parts. ' + F(3, 5) + ' means 3 of 5 equal parts. To compare fractions, check whether they have the <b>same bottom</b> (denominator) or the <b>same top</b> (numerator).',
   skills: ['Equal parts', 'Same denominator', 'Same numerator'],
-  img: { src: 'img/p3/t02-banner.webp', alt: 'Dayang and her mum in their flat kitchen with a green pandan chiffon cake and a tray of layered kuih lapis cut into squares' },
+  img: { src: 'img/p3/t02-banner.webp', alt: 'Rina and her mum in their kitchen with a green pandan chiffon cake and a tray of layered kue lapis cut into squares' },
   explore: {
-    setup: 'Dayang\'s mum bakes two same-sized pandan cakes for their neighbour Mrs Pillai\'s Deepavali open house. One is cut into <b>6</b> equal slices and the other into <b>8</b> equal slices. Dayang can take <b>one slice</b> from either cake. Which slice is bigger: ' + F(1, 6) + ' or ' + F(1, 8) + '?',
-    img: { src: 'img/p3/t02-explore.webp', alt: 'Dayang watching her mum cut two same-sized pandan cakes on cake stands, one into fewer, bigger slices and one into more, smaller slices' },
+    setup: 'Rina\'s mum bakes two same-sized pandan cakes for their neighbour Bu Maria\'s Christmas open house. One is cut into <b>6</b> equal slices and the other into <b>8</b> equal slices. Rina can take <b>one slice</b> from either cake. Which slice is bigger: ' + F(1, 6) + ' or ' + F(1, 8) + '?',
+    img: { src: 'img/p3/t02-explore.webp', alt: 'Rina watching her mum cut two same-sized pandan cakes on cake stands, one into fewer, bigger slices and one into more, smaller slices' },
     steps: [
       { who: 'chloe', mood: 'think', text: '8 is bigger than 6, so ' + F(1, 8) + ' must be bigger?' },
       { who: 'leo', mood: 'teach', text: 'Let\'s draw it! Two bars the same length. One cut into 6 equal parts, one into 8.',
@@ -158,16 +158,16 @@ const t02 = {
       template: '{0}', blanks: [{ answer: 10 }],
       hint: 'Same numerator. To be smaller, the pieces must be smaller, so the denominator must be bigger than 9.',
       solution: ['The denominator must be bigger than 9. The smallest is <b>10</b>.'] },
-    { id: 'f', level: 2, type: 'mcq', prompt: 'Three friends each run part of the 1 km track at the Stadium Negeri in Kuching. Jun Jie runs ' + F(7, 10) + ' km, Siti runs 0.9 km and Ravi runs ' + F(6, 10) + ' km. Who runs the <b>farthest</b>?',
-      options: ['Jun Jie', 'Siti', 'Ravi'], answer: [1],
+    { id: 'f', level: 2, type: 'mcq', prompt: 'Three friends each run part of the 1 km track at the stadium in Pontianak. Kevin runs ' + F(7, 10) + ' km, Siti runs 0.9 km and Ketut runs ' + F(6, 10) + ' km. Who runs the <b>farthest</b>?',
+      options: ['Kevin', 'Siti', 'Ketut'], answer: [1],
       hint: '0.9 km is 9 tenths of a kilometre.',
       solution: ['0.9 = ' + F(9, 10) + '.', F(9, 10) + ' &gt; ' + F(7, 10) + ' &gt; ' + F(6, 10) + ', so <b>Siti</b> runs the farthest.'] },
     { id: 'g', level: 2, type: 'mcq', prompt: 'Order from <b>smallest</b> to <b>biggest</b>: ' + F(3, 8) + ', ' + F(3, 5) + ', ' + F(1, 8) + ', ' + F(7, 8),
       options: [F(1, 8) + ', ' + F(3, 8) + ', ' + F(3, 5) + ', ' + F(7, 8), F(1, 8) + ', ' + F(3, 5) + ', ' + F(3, 8) + ', ' + F(7, 8), F(3, 8) + ', ' + F(1, 8) + ', ' + F(3, 5) + ', ' + F(7, 8), F(1, 8) + ', ' + F(3, 8) + ', ' + F(7, 8) + ', ' + F(3, 5)], answer: [0],
       hint: 'Compare the eighths first. Then compare ' + F(3, 5) + ' with ' + F(3, 8) + ' (same top) and with ' + F(7, 8) + ' (how far from 1?).',
       solution: ['Eighths: ' + F(1, 8) + ' &lt; ' + F(3, 8) + ' &lt; ' + F(7, 8), F(3, 5) + ' &gt; ' + F(3, 8) + ' (same top, fifths are bigger)', F(3, 5) + ' is ' + F(2, 5) + ' short of 1, but ' + F(7, 8) + ' is only ' + F(1, 8) + ' short, so ' + F(3, 5) + ' &lt; ' + F(7, 8), 'Order: <b>' + F(1, 8) + ', ' + F(3, 8) + ', ' + F(3, 5) + ', ' + F(7, 8) + '</b>'] },
-    { id: 'h', level: 3, type: 'mcq', prompt: 'Three same-sized bars of kaya toast. Mei Ling eats ' + F(5, 6) + ' of the first, Hafiz eats ' + F(7, 8) + ' of the second, and Sinden eats ' + F(4, 5) + ' of the third. Who eats the <b>most</b>?',
-      options: ['Mei Ling', 'Hafiz', 'Sinden'], answer: [1],
+    { id: 'h', level: 3, type: 'mcq', prompt: 'Three same-sized slices of roti bakar. Felicia eats ' + F(5, 6) + ' of the first, Hafiz eats ' + F(7, 8) + ' of the second, and Yohana eats ' + F(4, 5) + ' of the third. Who eats the <b>most</b>?',
+      options: ['Felicia', 'Hafiz', 'Yohana'], answer: [1],
       hint: 'Each one is exactly one piece short of a whole. Whose missing piece is the smallest?',
       solution: ['Missing pieces: ' + F(1, 6) + ', ' + F(1, 8) + ' and ' + F(1, 5) + '.', F(1, 8) + ' is the smallest missing piece, so <b>Hafiz</b> eats the most.'] },
     { id: 'i', level: 3, type: 'compare', prompt: 'Compare. Think about how far each fraction is from 1.',
@@ -175,18 +175,18 @@ const t02 = {
       hint: F(14, 15) + ' is ' + F(1, 15) + ' short of 1; ' + F(16, 17) + ' is ' + F(1, 17) + ' short. The smaller the gap, the bigger the fraction.',
       solution: ['Gaps: ' + F(1, 15) + ' &gt; ' + F(1, 17) + ', so ' + F(14, 15) + ' &lt; ' + F(16, 17), 'Gaps: ' + F(1, 10) + ' &gt; ' + F(1, 100) + ', so ' + F(9, 10) + ' &lt; ' + F(99, 100), 'Gaps: ' + F(1, 6) + ' &gt; ' + F(1, 7) + ', so ' + F(5, 6) + ' &lt; ' + F(6, 7)] },
   ],
-  adult: '<b>Syllabus link:</b> within KSSR Mathematics <b>Year 2–3</b> (Fractions: proper fractions, equivalent fractions and comparing fractions with denominators up to 10). Denominators above 10 (questions d, i), comparing with the same numerator and the "gap to 1" idea (questions h and i) go beyond, as Enrichment (KBAT).<br><b>Common mistakes:</b> thinking ' + F(1, 8) + ' &gt; ' + F(1, 6) + ' because 8 &gt; 6; forgetting that the parts must be equal.<br><b>Tip:</b> fold paper strips into halves, quarters and eighths, and lay them side by side.',
+  adult: '<b>Syllabus link:</b> within Kurikulum Merdeka <b>Fase B</b> (Grades 3–4), Bilangan: comparing fractions with numerator 1 or with the same denominator (halves and quarters come first, in Fase A). Comparing with the same numerator (other than 1), denominators above 10 (questions d, i) and the "gap to 1" idea (questions h and i) go beyond, as Enrichment (HOTS).<br><b>Common mistakes:</b> thinking ' + F(1, 8) + ' &gt; ' + F(1, 6) + ' because 8 &gt; 6; forgetting that the parts must be equal.<br><b>Tip:</b> fold paper strips into halves, quarters and eighths, and lay them side by side.',
 };
 
 // ---------- L1 · Binary ----------
 const L1 = {
   id: 'p3L1',
   title: 'Counting with Only 0 and 1',
-  intro: 'Computers, phones and even the MRT signals store everything using just two signals: <b>off (0)</b> and <b>on (1)</b>. Counting with only 0 and 1 is called <b>binary</b>. Instead of "full at ten", binary is <b>full at two</b>.',
+  intro: 'Computers, phones and even the KRL train signals store everything using just two signals: <b>off (0)</b> and <b>on (1)</b>. Counting with only 0 and 1 is called <b>binary</b>. Instead of "full at ten", binary is <b>full at two</b>.',
   skills: ['On and off', 'Place values 1, 2, 4, 8, 16', 'Change to and from binary'],
-  img: { src: 'img/p3/l1-banner.webp', alt: 'Children at Petrosains, the science discovery centre, looking at a row of light bulbs, some lit and some off, as a guide explains' },
+  img: { src: 'img/p3/l1-banner.webp', alt: 'Children at Taman Pintar, the science discovery centre in Yogyakarta, looking at a row of light bulbs, some lit and some off, as a guide explains' },
   explore: {
-    setup: 'At Petrosains in KLCC, Wei Ming sees a row of <b>4</b> light bulbs. A sign says: "Each bulb is worth a number: <b>8, 4, 2, 1</b>. Add the bulbs that are ON." Which number do the bulbs show?',
+    setup: 'At Taman Pintar in Yogyakarta, Hendra sees a row of <b>4</b> light bulbs. A sign says: "Each bulb is worth a number: <b>8, 4, 2, 1</b>. Add the bulbs that are ON." Which number do the bulbs show?',
     art: () => bulbs('1101', { label: 'Four bulbs worth 8, 4, 2 and 1: the 8, 4 and 1 bulbs are on, the 2 bulb is off' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'The 8, 4 and 1 bulbs are on. 8 + 4 + 1 = <b>13</b>!' },
@@ -241,7 +241,7 @@ const L1 = {
       hint: 'Card A is the 1 place, C is the 4 place and E is the 16 place.',
       solution: ['On A, C and E: the 1, 4 and 16 places are on.', '16 + 4 + 1 = <b>21</b>. (This is a famous binary mind-reading trick!)'] },
   ],
-  adult: '<b>Syllabus link:</b> binary is not in primary KSSR Mathematics: Enrichment (KBAT). It is a fun link to <b>computing</b> and to secondary Computer Science (Asas Sains Komputer: number systems). It strengthens Year 3 place value, doubling and division with remainders.<br><b>Where the idea comes from:</b> the German mathematician Gottfried Leibniz wrote about binary in 1703, and every digital computer uses it today.<br><b>Common mistakes:</b> reading the remainders from top to bottom instead of bottom to top; using place values 1, 2, 3, 4 instead of 1, 2, 4, 8.<br><b>Tip:</b> count on your fingers in binary: each finger up or down is a 1 or 0. Ten fingers can count to 1023!',
+  adult: '<b>Syllabus link:</b> binary is not in the Kurikulum Merdeka mathematics CP for SD: Enrichment (HOTS). It is a fun link to <b>computing</b> and to the Informatika subject (number systems come later, in SMP). It strengthens Fase B place value, doubling and division with remainders.<br><b>Where the idea comes from:</b> the German mathematician Gottfried Leibniz wrote about binary in 1703, and every digital computer uses it today.<br><b>Common mistakes:</b> reading the remainders from top to bottom instead of bottom to top; using place values 1, 2, 3, 4 instead of 1, 2, 4, 8.<br><b>Tip:</b> count on your fingers in binary: each finger up or down is a 1 or 0. Ten fingers can count to 1023!',
 };
 
 export default { p3t01: t01, p3t02: t02, p3L1: L1 };

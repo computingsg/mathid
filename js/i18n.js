@@ -38,7 +38,7 @@ const fill = (s, a) => (a.length ? s.replace(/\{(\d+)\}/g, (m, i) => (a[i] !== u
 export function t(s, ...a) { return fill(isId && ID[s] !== undefined ? ID[s] : s, a); }
 
 // SVG drawings from art.js carry English labels; swap the ones the shell shows.
-const ART = ['Rimau the tiger cub', 'Pupils and Rimau the tiger cub in a Malaysian neighbourhood'];
+const ART = ['Komo the Komodo dragon', 'Pupils and Komo the Komodo dragon in an Indonesian neighbourhood'];
 export function artLabel(html) {
   if (!isId) return html;
   for (const s of ART) html = html.split(`aria-label="${s}"`).join(`aria-label="${ID[s]}"`).split(`<title>${s}</title>`).join(`<title>${ID[s]}</title>`);
@@ -88,172 +88,172 @@ export async function translateTopic(id, topic, level) {
 // ---------- the Indonesian dictionary for the site shell ----------
 export const ID = {
   // top bar, footer, levels
-  'Skip to content': 'Langkau ke kandungan',
-  'MY Maths Thinkers home': 'Laman utama MY Maths Thinkers',
-  'Home': 'Laman Utama',
+  'Skip to content': 'Langsung ke isi',
+  'ID Maths Thinkers home': 'Beranda ID Maths Thinkers',
+  'Home': 'Beranda',
   'My Stars': 'Bintang Saya',
-  'For Adults': 'Untuk Dewasa',
+  'For Adults': 'Orang Tua & Guru',
   'Language': 'Bahasa',
-  'Year 1 to 6': 'Tahun 1 hingga 6',
-  'Year 1': 'Tahun 1', 'Year 2': 'Tahun 2', 'Year 3': 'Tahun 3', 'Year 4': 'Tahun 4', 'Year 5': 'Tahun 5', 'Year 6': 'Tahun 6',
-  'Year 1 to Year 6': 'Tahun 1 hingga Tahun 6',
-  'Free maths-thinking practice for Malaysian pupils from Year 1 to Year 6, built on KSSR. Questions and stories are set in Malaysia. Scene illustrations are AI-generated; Rimau and all maths diagrams are hand-drawn SVG.':
-    'Latihan pemikiran matematik percuma untuk murid Malaysia dari Tahun 1 hingga Tahun 6, berasaskan KSSR. Soalan dan cerita berlatarkan Malaysia. Ilustrasi pemandangan dijana oleh AI; Rimau dan semua rajah matematik dilukis dengan SVG.',
-  'Adapted from {0} by ComputingSG · Progress is saved on this device only.':
-    'Diadaptasi daripada {0} oleh ComputingSG · Kemajuan disimpan pada peranti ini sahaja.',
-  'Choose a year': 'Pilih tahun',
-  'All years': 'Semua tahun',
-  'Loading…': 'Sedang dimuatkan…',
+  'Grade 1 to 6': 'Kelas 1 sampai 6',
+  'Grade 1': 'Kelas 1', 'Grade 2': 'Kelas 2', 'Grade 3': 'Kelas 3', 'Grade 4': 'Kelas 4', 'Grade 5': 'Kelas 5', 'Grade 6': 'Kelas 6',
+  'Grade 1 to Grade 6': 'Kelas 1 sampai Kelas 6',
+  'Free maths-thinking practice for Indonesian pupils from Grade 1 to Grade 6, built on Kurikulum Merdeka. Questions and stories are set in Indonesia. Scene illustrations are AI-generated; Komo and all maths diagrams are hand-drawn SVG.':
+    'Latihan bernalar matematika gratis untuk murid SD di Indonesia, Kelas 1 sampai Kelas 6, berdasarkan Kurikulum Merdeka. Soal dan ceritanya berlatar di Indonesia. Ilustrasi pemandangan dibuat dengan AI; Komo dan semua diagram matematika digambar dengan SVG.',
+  'Adapted from {0} by ComputingSG, via {1} · Progress is saved on this device only.':
+    'Diadaptasi dari {0} karya ComputingSG, melalui {1} · Kemajuan hanya disimpan di perangkat ini.',
+  'Choose a grade': 'Pilih kelas',
+  'All grades': 'Semua kelas',
+  'Loading…': 'Memuat…',
   // lists
-  'Coming soon': 'Akan datang',
-  '{0} of 3 stars': '{0} daripada 3 bintang',
+  'Coming soon': 'Segera hadir',
+  '{0} of 3 stars': '{0} dari 3 bintang',
   'Unit {0}': 'Unit {0}',
-  'Part {0}': 'Bahagian {0}',
+  'Part {0}': 'Bagian {0}',
   'Topic {0}': 'Topik {0}',
   'Topic {0}: {1}': 'Topik {0}: {1}',
-  'Maths in Life': 'Matematik dalam Kehidupan',
-  'Maths Story': 'Kisah Matematik',
-  'Method': 'Kaedah',
-  'Investigation': 'Penyiasatan',
-  'Challenge': 'Cabaran',
+  'Maths in Life': 'Matematika dalam Kehidupan',
+  'Maths Story': 'Cerita Matematika',
+  'Method': 'Metode',
+  'Investigation': 'Penyelidikan',
+  'Challenge': 'Tantangan',
   // all-levels index
-  'MY Maths Thinkers · Year 1 to Year 6': 'MY Maths Thinkers · Tahun 1 hingga Tahun 6',
+  'ID Maths Thinkers · Grade 1 to Grade 6': 'ID Maths Thinkers · Pemikir Matematika · Kelas 1 sampai Kelas 6',
   'Choose where to ': 'Pilih tempat untuk ',
-  'start.': 'bermula.',
-  'Maths-thinking practice from <b>Year 1</b> to <b>Year 6</b>, set around Malaysia and built on KSSR. Pick any year, then jump straight to any topic: you do not have to begin at Topic 1.':
-    'Latihan pemikiran matematik dari <b>Tahun 1</b> hingga <b>Tahun 6</b>, berlatarkan kehidupan di Malaysia dan berasaskan KSSR. Pilih mana-mana tahun, kemudian terus ke mana-mana topik: kamu tidak perlu bermula dari Topik 1.',
-  'Year': 'Tahun',
+  'start.': 'mulai.',
+  'Maths-thinking practice from <b>Grade 1</b> to <b>Grade 6</b>, set around Indonesia and built on Kurikulum Merdeka. Pick any grade, then jump straight to any topic: you do not have to begin at Topic 1.':
+    'Latihan bernalar matematika dari <b>Kelas 1</b> sampai <b>Kelas 6</b>, berlatar kehidupan di Indonesia dan berdasarkan Kurikulum Merdeka. Pilih kelas mana saja, lalu langsung menuju topik mana pun: kamu tidak harus mulai dari Topik 1.',
+  'Grade': 'Kelas',
   'Topic': 'Topik',
-  'Start here →': 'Mula di sini →',
-  'For parents & teachers': 'Untuk ibu bapa & guru',
+  'Start here →': 'Mulai di sini →',
+  'For parents & teachers': 'Untuk orang tua & guru',
   '{0} pages': '{0} halaman',
   'Open': 'Buka',
   // level homes
-  'Start with Topic {0} →': 'Mula dengan Topik {0} →',
+  'Start with Topic {0} →': 'Mulai dari Topik {0} →',
   'Check your answers straight away, get hints, and see worked solutions.':
-    'Semak jawapan kamu serta-merta, dapatkan petunjuk dan lihat penyelesaian langkah demi langkah.',
-  'Rimau the tiger cub': 'Rimau si anak harimau',
-  'Pupils and Rimau the tiger cub in a Malaysian neighbourhood': 'Murid-murid dan Rimau si anak harimau di sebuah kawasan perumahan di Malaysia',
-  "Hello, I'm ": 'Hai, saya ',
-  'Rimau!': 'Rimau!',
-  "Let's think with ": 'Jom berfikir bersama ',
-  'Puzzle time with ': 'Masa teka-teki bersama ',
-  'Think like a ': 'Berfikir seperti ',
-  'maths detective!': 'detektif matematik!',
+    'Periksa jawabanmu langsung, dapatkan petunjuk, dan lihat pembahasan langkah demi langkah.',
+  'Komo the Komodo dragon': 'Komo si komodo',
+  'Pupils and Komo the Komodo dragon in an Indonesian neighbourhood': 'Murid-murid dan Komo si komodo di sebuah lingkungan permukiman di Indonesia',
+  "Hello, I'm ": 'Halo, aku ',
+  'Komo!': 'Komo!',
+  "Let's think with ": 'Ayo berpikir bersama ',
+  'Puzzle time with ': 'Waktunya teka-teki bersama ',
+  'Think like a ': 'Berpikirlah seperti ',
+  'maths detective!': 'detektif matematika!',
   'Level up your ': 'Tingkatkan ',
-  'maths thinking!': 'pemikiran matematik kamu!',
-  'Ready for the ': 'Sedia untuk ',
-  'big leagues?': 'cabaran besar?',
-  'Year 1 is here! Rimau the tiger cub brings tens and ones, balances and races, shapes and patterns, counting puzzles and more, all set around Malaysia.':
-    'Tahun 1 sudah tiba! Rimau si anak harimau membawa puluh dan sa, neraca dan perlumbaan, bentuk dan pola, teka-teki membilang dan banyak lagi, semuanya berlatarkan kehidupan di Malaysia.',
-  'Year 2 is here! Rimau the tiger cub brings odd and even numbers, magic squares, cube puzzles, tree-planting problems, bar models and more, all set around Malaysia.':
-    'Tahun 2 sudah tiba! Rimau si anak harimau membawa nombor ganjil dan genap, segi empat ajaib, teka-teki kubus, masalah menanam pokok, model bar dan banyak lagi, semuanya berlatarkan kehidupan di Malaysia.',
-  'Year 3 is here! Rimau the tiger cub brings clever ways to add and multiply, magic number shapes, catch-up races, counting tricks and more, all set around Malaysia.':
-    'Tahun 3 sudah tiba! Rimau si anak harimau membawa cara bijak untuk menambah dan mendarab, bentuk nombor ajaib, perlumbaan kejar-mengejar, helah membilang dan banyak lagi, semuanya berlatarkan kehidupan di Malaysia.',
-  'Join Rimau the tiger cub and friends for Year 4 puzzles set around Malaysia: the mamak stall, the LRT, the pasar malam and more.':
-    'Sertai Rimau si anak harimau dan kawan-kawan untuk teka-teki Tahun 4 di sekitar Malaysia: kedai mamak, LRT, pasar malam dan banyak lagi.',
-  'Year 5 is here! Rimau the tiger cub is back with new puzzles about factors, areas, journeys, clever counting and more, all set around Malaysia.':
-    'Tahun 5 sudah tiba! Rimau si anak harimau kembali dengan teka-teki baharu tentang faktor, luas, perjalanan, cara membilang yang bijak dan banyak lagi, semuanya berlatarkan kehidupan di Malaysia.',
-  'Year 6 is here! Rimau the tiger cub brings numbers below zero, clever circle shortcuts, arrangements, clock hands, teamwork problems and more, all set around Malaysia.':
-    'Tahun 6 sudah tiba! Rimau si anak harimau membawa nombor di bawah sifar, jalan pintas bulatan yang bijak, susunan, jarum jam, masalah kerja berpasukan dan banyak lagi, semuanya berlatarkan kehidupan di Malaysia.',
+  'maths thinking!': 'kemampuan bernalar matematikamu!',
+  'Ready for the ': 'Siap untuk ',
+  'big leagues?': 'tantangan besar?',
+  'Grade 1 is here! Komo the Komodo dragon brings tens and ones, balances and races, shapes and patterns, counting puzzles and more, all set around Indonesia.':
+    'Kelas 1 sudah hadir! Komo si komodo membawa puluhan dan satuan, timbangan dan lomba lari, bangun datar dan pola, teka-teki membilang, dan masih banyak lagi, semuanya berlatar di Indonesia.',
+  'Grade 2 is here! Komo the Komodo dragon brings odd and even numbers, magic squares, cube puzzles, tree-planting problems, bar models and more, all set around Indonesia.':
+    'Kelas 2 sudah hadir! Komo si komodo membawa bilangan ganjil dan genap, persegi ajaib, teka-teki kubus, soal menanam pohon, model batang, dan masih banyak lagi, semuanya berlatar di Indonesia.',
+  'Grade 3 is here! Komo the Komodo dragon brings clever ways to add and multiply, magic number shapes, catch-up races, counting tricks and more, all set around Indonesia.':
+    'Kelas 3 sudah hadir! Komo si komodo membawa cara cerdik menjumlah dan mengali, bangun bilangan ajaib, soal kejar-kejaran, trik membilang, dan masih banyak lagi, semuanya berlatar di Indonesia.',
+  'Join Komo the Komodo dragon and friends for Grade 4 puzzles set around Indonesia: the warung, the KRL train, the pasar malam and more.':
+    'Ayo bergabung dengan Komo si komodo dan teman-temannya untuk teka-teki Kelas 4 yang berlatar di Indonesia: warung, kereta KRL, pasar malam, dan masih banyak lagi.',
+  'Grade 5 is here! Komo the Komodo dragon is back with new puzzles about factors, areas, journeys, clever counting and more, all set around Indonesia.':
+    'Kelas 5 sudah hadir! Komo si komodo kembali dengan teka-teki baru tentang faktor, luas, perjalanan, cara membilang yang cerdik, dan masih banyak lagi, semuanya berlatar di Indonesia.',
+  'Grade 6 is here! Komo the Komodo dragon brings numbers below zero, clever circle shortcuts, arrangements, clock hands, teamwork problems and more, all set around Indonesia.':
+    'Kelas 6 sudah hadir! Komo si komodo membawa bilangan di bawah nol, jalan pintas lingkaran yang cerdik, susunan, jarum jam, soal kerja sama, dan masih banyak lagi, semuanya berlatar di Indonesia.',
   'Four pupils in school uniform playing hopscotch on a grid of coloured shapes in a park beside blocks of flats':
-    'Empat orang murid berpakaian seragam sekolah bermain ting-ting di atas petak bentuk berwarna di taman berhampiran blok rumah pangsa',
-  'Wei Ming, Aisyah, Arjun and Dayang solving maths puzzles together at a picnic table under a tree near blocks of flats':
-    'Wei Ming, Aisyah, Arjun dan Dayang menyelesaikan teka-teki matematik bersama-sama di meja kayu di bawah pokok berhampiran blok rumah pangsa',
+    'Empat murid berseragam sekolah bermain engklek di atas petak-petak bangun berwarna di taman dekat gedung rusun',
+  'Hendra, Sari, Made and Rina solving maths puzzles together at a picnic table under a tree near blocks of flats':
+    'Hendra, Sari, Made, dan Rina memecahkan teka-teki matematika bersama di meja piknik di bawah pohon dekat gedung rusun',
   'Four pupils in school uniform solving number puzzles at a round stone table on the ground floor of a block of flats':
-    'Empat orang murid berpakaian seragam sekolah menyelesaikan teka-teki nombor di meja batu bulat di tingkat bawah sebuah blok rumah pangsa',
+    'Empat murid berseragam sekolah memecahkan teka-teki bilangan di meja batu bundar di lantai dasar sebuah gedung rusun',
   'Four pupils in school uniform solving shape puzzles at a round table in a sunny rooftop garden among blocks of flats':
-    'Empat orang murid berpakaian seragam sekolah menyelesaikan teka-teki bentuk di meja bulat di taman atas bumbung yang cerah, dikelilingi blok rumah pangsa',
+    'Empat murid berseragam sekolah memecahkan teka-teki bangun di meja bundar di taman atap yang cerah, dikelilingi gedung-gedung rusun',
   // topic page
   "That page isn't ready yet": 'Halaman itu belum siap',
-  'Back to all years': 'Kembali ke semua tahun',
-  "Let's Explore": 'Jom Teroka',
+  'Back to all grades': 'Kembali ke semua kelas',
+  "Let's Explore": 'Ayo Jelajahi',
   'Remember': 'Ingat',
   'Practise': 'Latihan',
-  'Next step ▶': 'Langkah seterusnya ▶',
-  'Show all': 'Tunjuk semua',
-  'Step {0} of {1}': 'Langkah {0} daripada {1}',
+  'Next step ▶': 'Langkah berikutnya ▶',
+  'Show all': 'Tampilkan semua',
+  'Step {0} of {1}': 'Langkah {0} dari {1}',
   'All done ✓': 'Selesai ✓',
-  'Notes for parents & teachers': 'Nota untuk ibu bapa & guru',
+  'Notes for parents & teachers': 'Catatan untuk orang tua & guru',
   'Back to all topics': 'Kembali ke semua topik',
-  '{0} of {1} questions done': '{0} daripada {1} soalan selesai',
+  '{0} of {1} questions done': '{0} dari {1} soal selesai',
   'Get it right on your first try to earn the most stars. ★★★ = 90% or more.':
-    'Jawab dengan betul pada cubaan pertama untuk mendapat paling banyak bintang. ★★★ = 90% atau lebih.',
-  'Start again': 'Mula semula',
-  'Clear your answers for this topic?': 'Padam jawapan kamu untuk topik ini?',
+    'Jawab dengan benar pada percobaan pertama untuk mendapat bintang paling banyak. ★★★ = 90% atau lebih.',
+  'Start again': 'Ulangi dari awal',
+  'Clear your answers for this topic?': 'Hapus jawabanmu untuk topik ini?',
   // progress page
-  'My Stars · MY Maths Thinkers': 'Bintang Saya · MY Maths Thinkers',
-  'You have collected {0} star so far. Keep going!': 'Kamu sudah mengumpul {0} bintang setakat ini. Teruskan usaha!',
-  'You have collected {0} stars so far. Keep going!': 'Kamu sudah mengumpul {0} bintang setakat ini. Teruskan usaha!',
+  'My Stars · ID Maths Thinkers': 'Bintang Saya · ID Maths Thinkers',
+  'You have collected {0} star so far. Keep going!': 'Sejauh ini kamu sudah mengumpulkan {0} bintang. Terus semangat!',
+  'You have collected {0} stars so far. Keep going!': 'Sejauh ini kamu sudah mengumpulkan {0} bintang. Terus semangat!',
   'Done': 'Selesai',
   'Stars': 'Bintang',
-  'Clear all my progress': 'Padam semua kemajuan saya',
-  'Clear ALL progress on this device?': 'Padam SEMUA kemajuan pada peranti ini?',
+  'Clear all my progress': 'Hapus semua kemajuanku',
+  'Clear ALL progress on this device?': 'Hapus SEMUA kemajuan di perangkat ini?',
   // about page title
-  'For Parents & Teachers · MY Maths Thinkers': 'Untuk Ibu Bapa & Guru · MY Maths Thinkers',
+  'For Parents & Teachers · ID Maths Thinkers': 'Untuk Orang Tua & Guru · ID Maths Thinkers',
   // engine.js: questions
-  'Difficulty {0} of 3': 'Tahap kesukaran {0} daripada 3',
-  'answer {0}': 'jawapan {0}',
-  '<b>Choose all</b> that are correct.': '<b>Pilih semua</b> jawapan yang betul.',
-  'is less than': 'kurang daripada',
+  'Difficulty {0} of 3': 'Tingkat kesulitan {0} dari 3',
+  'answer {0}': 'jawaban {0}',
+  '<b>Choose all</b> that are correct.': '<b>Pilih semua</b> jawaban yang benar.',
+  'is less than': 'kurang dari',
   'is equal to': 'sama dengan',
-  'is greater than': 'lebih daripada',
-  'Write your working or proof here': 'Tulis jalan kerja atau bukti kamu di sini',
+  'is greater than': 'lebih dari',
+  'Write your working or proof here': 'Tulis cara pengerjaan atau buktimu di sini',
   'Write your argument here first. Then reveal the model answer and tick off what you covered.':
-    'Tulis hujah kamu di sini dahulu. Kemudian buka jawapan contoh dan tandakan perkara yang sudah kamu tulis.',
-  'For more than one answer, type them all, e.g. <code>3 or -5</code>.': 'Jika ada lebih daripada satu jawapan, taip semuanya, contohnya <code>3 or -5</code>.',
-  'Type a pair like <code>(2, -1)</code>.': 'Taip pasangan seperti <code>(2, -1)</code>.',
+    'Tulis alasanmu di sini dulu. Lalu buka contoh jawaban dan centang bagian yang sudah kamu tulis.',
+  'For more than one answer, type them all, e.g. <code>3 or -5</code>.': 'Jika jawabannya lebih dari satu, ketik semuanya, misalnya <code>3 or -5</code>.',
+  'Type a pair like <code>(2, -1)</code>.': 'Ketik pasangan seperti <code>(2, -1)</code>.',
   'Type an inequality like <code>m &lt; 2</code> or <code>-1 &lt;= x &lt; 3</code> (use &lt;= for ≤).':
-    'Taip ketaksamaan seperti <code>m &lt; 2</code> atau <code>-1 &lt;= x &lt; 3</code> (guna &lt;= untuk ≤).',
-  'Type an expression like <code>3x - 4</code> or <code>a^2 + 2ab</code>.': 'Taip ungkapan seperti <code>3x - 4</code> atau <code>a^2 + 2ab</code>.',
-  'Reveal model answer': 'Tunjukkan jawapan contoh',
-  'Check my answer': 'Semak jawapan saya',
+    'Ketik pertidaksamaan seperti <code>m &lt; 2</code> atau <code>-1 &lt;= x &lt; 3</code> (pakai &lt;= untuk ≤).',
+  'Type an expression like <code>3x - 4</code> or <code>a^2 + 2ab</code>.': 'Ketik bentuk aljabar seperti <code>3x - 4</code> atau <code>a^2 + 2ab</code>.',
+  'Reveal model answer': 'Tampilkan contoh jawaban',
+  'Check my answer': 'Periksa jawabanku',
   'Show me how': 'Tunjukkan caranya',
-  '↻ Try it again': '↻ Cuba sekali lagi',
-  'Finish first!': 'Lengkapkan dahulu!',
-  'Pick an answer, then press <b>Check</b>.': 'Pilih satu jawapan, kemudian tekan <b>Semak</b>.',
-  'Fill in every answer first.': 'Isi semua jawapan dahulu.',
-  'Nearly there!': 'Hampir berjaya!',
+  '↻ Try it again': '↻ Coba lagi',
+  'Finish first!': 'Selesaikan dulu!',
+  'Pick an answer, then press <b>Check</b>.': 'Pilih satu jawaban, lalu tekan <b>Periksa</b>.',
+  'Fill in every answer first.': 'Isi semua jawaban dulu.',
+  'Nearly there!': 'Hampir benar!',
   'Your fraction has the right value, but it is not in its <b>simplest form</b>. Divide the numerator and the denominator by a common factor, then check again.':
-    'Nilai pecahan kamu betul, tetapi pecahan itu belum dalam <b>bentuk termudah</b>. Bahagikan pengangka dan penyebut dengan faktor sepunya, kemudian semak sekali lagi.',
+    'Nilai pecahanmu sudah benar, tetapi belum dalam <b>bentuk paling sederhana</b>. Bagilah pembilang dan penyebutnya dengan faktor persekutuannya, lalu periksa lagi.',
   '<b>Hint:</b> {0}': '<b>Petunjuk:</b> {0}',
-  'Read the question again carefully.': 'Baca soalan sekali lagi dengan teliti.',
-  'Model answer': 'Jawapan contoh',
-  '<b>Check your own answer:</b>': '<b>Semak jawapan kamu sendiri:</b>',
-  'Hide solution': 'Sembunyikan penyelesaian',
-  'Show solution': 'Tunjukkan penyelesaian',
-  "Let's look at it together": 'Jom lihat bersama-sama',
+  'Read the question again carefully.': 'Baca lagi soalnya dengan teliti.',
+  'Model answer': 'Contoh jawaban',
+  '<b>Check your own answer:</b>': '<b>Periksa jawabanmu sendiri:</b>',
+  'Hide solution': 'Sembunyikan pembahasan',
+  'Show solution': 'Tampilkan pembahasan',
+  "Let's look at it together": 'Ayo kita lihat bersama',
   "Here's how to do it": 'Begini caranya',
-  'Read the steps, then press <b>Try it again</b> to have another go.': 'Baca langkah-langkahnya, kemudian tekan <b>Cuba sekali lagi</b> untuk mencuba semula.',
-  'Worked solution': 'Penyelesaian',
-  'Self-check': 'Semak sendiri',
-  'Not tried': 'Belum dicuba',
-  '✓ Self-checked': '✓ Sudah disemak sendiri',
-  '✓ First try!': '✓ Cubaan pertama!',
-  '✓ Solved': '✓ Selesai',
-  'Solution seen': 'Penyelesaian dilihat',
+  'Read the steps, then press <b>Try it again</b> to have another go.': 'Baca langkah-langkahnya, lalu tekan <b>Coba lagi</b> untuk mencoba sekali lagi.',
+  'Worked solution': 'Pembahasan',
+  'Self-check': 'Periksa sendiri',
+  'Not tried': 'Belum dicoba',
+  '✓ Self-checked': '✓ Sudah diperiksa sendiri',
+  '✓ First try!': '✓ Langsung benar!',
+  '✓ Solved': '✓ Terpecahkan',
+  'Solution seen': 'Pembahasan sudah dilihat',
   // engine.js: thinking-skill labels
-  'Spot the error': 'Cari kesilapan',
-  'Explain your thinking': 'Terangkan pemikiran kamu',
-  'Compare methods': 'Bandingkan kaedah',
-  'Read the data': 'Baca data',
-  'Work it out together': 'Selesaikan bersama-sama',
-  'Around the world': 'Di seluruh dunia',
-  'Invent your own': 'Cipta soalan sendiri',
-  'Does it make sense?': 'Adakah ia munasabah?',
+  'Spot the error': 'Temukan kesalahannya',
+  'Explain your thinking': 'Jelaskan pemikiranmu',
+  'Compare methods': 'Bandingkan cara',
+  'Read the data': 'Baca datanya',
+  'Work it out together': 'Kerjakan bersama',
+  'Around the world': 'Keliling dunia',
+  'Invent your own': 'Buat soalmu sendiri',
+  'Does it make sense?': 'Masuk akal tidak?',
   // explorer.js
-  'Explore': 'Teroka',
-  'Play with it': 'Cuba main-main',
-  'Both {0}': 'Kedua-duanya {0}',
+  'Explore': 'Jelajahi',
+  'Play with it': 'Coba mainkan',
+  'Both {0}': 'Keduanya {0}',
   'School': 'Sekolah',
-  'Graph': 'Graf',
-  'Track': 'Laluan',
-  'Progress bar': 'Bar kemajuan',
+  'Graph': 'Grafik',
+  'Track': 'Lintasan',
+  'Progress bar': 'Bilah kemajuan',
 };
 // Praise and gentle "try again" lines (engine.js picks one at random).
 export const PRAISE = isId
-  ? ['Syabas!', 'Tepat sekali!', 'Pemikiran yang hebat!', 'Pandai! Betul!', 'Bagus sekali!', 'Betul, kerja yang hebat!', 'Mantap! Jawapan kamu betul!']
-  : ['Well done!', 'Spot on!', 'Excellent thinking!', 'Shiok! You got it!', 'Brilliant!', 'Correct, great work!', 'Steady lah! Correct!'];
+  ? ['Hebat!', 'Tepat sekali!', 'Cara berpikir yang keren!', 'Pintar! Benar!', 'Luar biasa!', 'Benar, kerja bagus!', 'Mantap! Jawabanmu benar!']
+  : ['Well done!', 'Spot on!', 'Excellent thinking!', 'Mantap! You got it!', 'Brilliant!', 'Correct, great work!', 'Keren! Correct!'];
 export const TRY = isId
-  ? ['Belum tepat lagi…', 'Hampir! Cuba sekali lagi.', 'Hmm, semak semula.', 'Cubaan yang baik! Lihat petunjuk.']
+  ? ['Belum tepat…', 'Hampir! Coba sekali lagi.', 'Hmm, periksa lagi.', 'Usaha yang bagus! Lihat petunjuknya.']
   : ['Not quite yet…', 'Almost! Have another go.', 'Hmm, check again.', 'Good try! Look at the hint.'];

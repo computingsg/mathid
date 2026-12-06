@@ -1,5 +1,5 @@
-# Independent verification for Unit 6 part B (t18 matching quantities, t19 patterns, S2 Counting the NDP Contingent).
-# Answers are recomputed by brute-force search (prices in cents, masses in 100 g steps,
+# Independent verification for Unit 6 part B (t18 matching quantities, t19 patterns, S2 Counting the Independence Day Contingent).
+# Answers are recomputed by brute-force search (prices in whole rupiah, masses in 100 g steps,
 # remainder puzzles by searching 1..N) or by generating the terms of each sequence,
 # then compared with the answer keys stored in js/content/unit6b.js.
 import json, subprocess, os
@@ -13,23 +13,33 @@ def unique(cands, name):
     return cands[0]
 
 res = {}
-C = range(1, 3001)   # prices 1 cent .. $30.00
+RP = 30000   # every whole-rupiah price from Rp1 to Rp30,000 is tried
 
-# ---------------- t18 ----------------
+def solve2(a1, b1, t1, a2, b2, t2, name):
+    """All whole-rupiah (x, y) with a1*x + b1*y = t1 and a2*x + b2*y = t2 (x searched exhaustively)."""
+    out = []
+    for x in range(1, RP + 1):
+        r = t1 - a1 * x
+        if r > 0 and r % b1 == 0:
+            y = r // b1
+            if a2 * x + b2 * y == t2: out.append((x, y))
+    return unique(out, name)
+
+# ---------------- t18 (prices in whole rupiah: RM amounts x 1000) ----------------
 res['t18/a'] = list(unique([(t, c) for t in range(0, 40) for c in range(0, 40) if 3 * t + c == 31 and t + c == 15], 't18a'))
-pf = unique([(p, f) for p in C for f in C if 3 * p + f == 610 and 5 * p + f == 870], 't18b')
-res['t18/b'] = [pf[0] / 100, pf[1] / 100]
-k = unique([k for k in C if (7 + 4) * k - 7 * k == 340], 't18c')     # Siti pays 4 more pieces' worth
-res['t18/c'] = [k / 100, 7 * k / 100]
+res['t18/b'] = list(solve2(3, 1, 6100, 5, 1, 8700, 't18b'))                     # 3 pens + file, 5 pens + file
+k = unique([k for k in range(1, RP + 1) if (7 + 4) * k - 7 * k == 3400], 't18c')  # Siti pays 4 more pieces' worth
+res['t18/c'] = [k, 7 * k]
 bc = unique([(b, c) for b in range(1, 100) for c in range(1, 100) if 8 * b + c == 39 and 5 * b + c == 27], 't18d')  # 100 g units
 res['t18/d'] = [bc[0] / 10, bc[1] / 10]
-rl = unique([(r, l) for r in C for l in C if r + 2 * l == 770 and 3 * r + l == 1510], 't18e')
-res['t18/e'] = [rl[0] / 100, rl[1] / 100]
-res['t18/f'] = list(unique([(c, k, m) for c in range(1, 60) for k in range(1, 60) for m in range(1, 60) if c + k == 15 and k + m == 17 and c + m == 22], 't18f'))
-lt = unique([(l, t) for l in C for t in C if 2 * l + 3 * t == 1510 and 3 * l + 2 * t == 1840], 't18g')
-res['t18/g'] = [lt[0] / 100, lt[1] / 100]
-ga = unique([(g, a) for g in C for a in C if 5 * g + 8 * a == 630 and 4 * g + a == 7 * a + g], 't18h')
-res['t18/h'] = [ga[0] / 100, ga[1] / 100]
+res['t18/e'] = list(solve2(1, 2, 7700, 3, 1, 15100, 't18e'))                    # nasi kucing, es jeruk
+res['t18/f'] = list(unique([(c, kk, m) for c in range(1000, 60001, 1000) for kk in range(1000, 60001, 1000) for m in range(1000, 60001, 1000)
+                            if c + kk == 15000 and kk + m == 17000 and c + m == 22000], 't18f'))
+f_any = [(c, 15000 - c, 22000 - c) for c in range(1, 15000) if (15000 - c) + (22000 - c) == 17000]   # any whole-rupiah prices
+assert f_any == [tuple(res['t18/f'])], f_any
+res['t18/g'] = list(solve2(2, 3, 15100, 3, 2, 18400, 't18g'))                   # soto, tea
+ga = unique([(g, a) for g in range(1, 2001) for a in range(1, 2001) if 5 * g + 8 * a == 6300 and 4 * g + a == 7 * a + g], 't18h')
+res['t18/h'] = list(ga)
 
 # ---------------- t19: generate the terms ----------------
 def seq(first, d, n): return [first + i * d for i in range(n)]
@@ -38,7 +48,7 @@ def const_diff(s):
     v = [int(x) for x in s.split(', ')]; return len({b - a for a, b in zip(v, v[1:])}) == 1
 res['t19/a'] = {'mcq': [i for i, o in enumerate(opts) if const_diff(o)]}
 b = seq(7, 4, 20); res['t19/b'] = [b[1] - b[0], b[19]]
-res['t19/c'] = [seq(5, 3, 12)[-1]]
+res['t19/c'] = [seq(5000, 3000, 12)[-1]]            # rupiah
 wp = [18 + 12 * i for i in range(9)]           # tenths of a km
 res['t19/d'] = [wp[8] / 10]
 lots = list(range(4, 155, 6)); assert lots[-1] == 154
@@ -47,8 +57,8 @@ odd = list(range(1, 60, 2)); res['t19/f'] = [len(odd), sum(odd)]
 cans = list(range(4, 16)); res['t19/g'] = [len(cans), sum(cans)]
 rings = unique([(n, d) for n in range(2, 60) for d in range(1, 60) if seq(20, d, n)[-1] == 56 and sum(seq(20, d, n)) == 380], 't19h')
 res['t19/h'] = list(rings)
-dd = unique([d for d in range(1, 60) if sum(seq(6, d, 9)) == 198], 't19i')
-res['t19/i'] = [dd, seq(6, dd, 9)[-1]]
+dd = unique([d for d in range(1, 60001) if sum(seq(6000, d, 9)) == 198000], 't19i')   # rupiah
+res['t19/i'] = [dd, seq(6000, dd, 9)[-1]]
 
 # ---------------- S2: brute-force remainder searches ----------------
 N = 100000
@@ -79,9 +89,11 @@ print(f'{len(stored)} questions, {bad} mismatches, {len(missing)} unverified {so
 
 # ---------------- explore numbers ----------------
 ex = []
-ex.append(('t18 Aisyah/Arjun -> puff, soya (cents)', unique([(p, s) for p in C for s in C if 2 * p + s == 370 and 2 * p + 3 * s == 550], 'x1'), (140, 90)))
-ex.append(('t18 Wei Ming/Chloe -> puff, soya (cents)', unique([(p, s) for p in C for s in C if p + 2 * s == 320 and 3 * p + 4 * s == 780], 'x2'), (140, 90)))
-ex.append(('t18 banner pens: 2p+b=460, 5p+b=820', unique([(p, b) for p in C for b in C if 2 * p + b == 460 and 5 * p + b == 820], 'x3')[0] * 3, 360))
+ex.append(('t18 Sari/Made -> puff, soya (Rp)', solve2(2, 1, 3700, 2, 3, 5500, 'x1'), (1400, 900)))
+ex.append(('t18 Hendra/Rina -> puff, soya (Rp)', solve2(1, 2, 3200, 3, 4, 7800, 'x2'), (1400, 900)))
+ex.append(('t18 banner pens: 2p+b=4600, 5p+b=8200', solve2(2, 1, 4600, 5, 1, 8200, 'x3')[0] * 3, 3600))
+ex.append(('t18 key: 4 pencils cost Rp2,000', 2000 // 4, 500))
+ex.append(('t19/c bars weeks 1-4 (thousands)', seq(5, 3, 4), [5, 8, 11, 14]))
 h = seq(12, 2, 15)
 ex.append(('t19 hall row 15, total, rows to 50', (h[-1], sum(h), next(n for n in range(1, 99) if seq(12, 2, n)[-1] == 50)), (40, 390, 20)))
 # S2 story: rows of 3 -> 2 left, rows of 5 -> 3 left, rows of 7 -> 4 left, between 150 and 200 cadets
@@ -106,3 +118,37 @@ ex.append(('S2/i fits list', [n for n in range(1, 250) if fits(n, [(3, 1), (4, 1
 for name, got, exp in ex:
     print(f"{name:42s} {'OK' if got == exp else 'MISMATCH'} {got}")
 print(f"{len(ex)} explore/solution checks, {sum(got != exp for _, got, exp in ex)} mismatches")
+
+# ---------------- every rupiah calculation written in the text ----------------
+# Finds each chain like "Rp8,700 − Rp6,100 = Rp2,600" in every prompt, hint, solution, step, key and label,
+# evaluates every side, and checks that the sides agree (so no amount was left un-converted or mis-typed).
+import re
+js2 = "import('./tools/i18n/walk.mjs').then(async w=>{const m=await import('./js/content/unit6b.js');const o=[];for(const[t,v]of Object.entries(m.default)){for(const[p,s]of w.walk(v,'',[]))o.push([t+'|'+p,s]);for(const q of v.practice)if(typeof q.art==='string')o.push([t+'/'+q.id+'|art',q.art]);for(const k of ['art'])if(typeof v[k]==='function')o.push([t+'|'+k,v[k]()]);if(v.explore){if(v.explore.art)o.push([t+'|explore.art',v.explore.art()]);for(const st of v.explore.steps)if(st.art)o.push([t+'|step.art',st.art()]);}}console.log(JSON.stringify(o))})"
+strings = json.loads(subprocess.check_output(['node', '--input-type=module', '-e', js2], cwd=ROOT))
+NUM = r'(?:Rp)?\d{1,3}(?:,\d{3})+|(?:Rp)?\d+(?:\.\d+)?'
+CHAIN = re.compile(r'(?:(?:' + NUM + r')|[\s+−×÷()=])+')
+def ev(part):
+    e = part.strip().replace('Rp', '').replace('−', '-').replace('×', '*').replace('÷', '/')
+    e = re.sub(r'(\d),(?=\d{3})', r'\1', e)
+    if not re.fullmatch(r'[\d\s+\-*/().]+', e) or not re.search(r'\d', e): return None
+    try: return eval(e)
+    except Exception: return None
+calc_ok = calc_bad = 0
+leftover = []
+for key, s in strings:
+    text = re.sub(r'<[^>]*>', ' ', s).replace('&nbsp;', ' ')
+    if re.search(r'\bRM|\bsen\b|ringgit|cents?\b', text): leftover.append(key)
+    for m in CHAIN.finditer(text):
+        chunk = m.group(0)
+        if '=' not in chunk or 'Rp' not in chunk: continue
+        parts = chunk.split('=')
+        if m.start() > 0 and text[m.start() - 1].isalpha() and re.fullmatch(r'\s*\d+\s*', parts[0]): parts = parts[1:]   # "week 9 = …": the 9 is a label
+        sides = [ev(x) for x in parts]
+        sides = [x for x in sides if x is not None]
+        if len(sides) < 2: continue
+        if all(abs(x - sides[0]) < 1e-9 for x in sides): calc_ok += 1
+        else:
+            calc_bad += 1; print(f'BAD calculation in {key}: {chunk.strip()}  -> {sides}')
+print(f'{calc_ok} rupiah calculations in the text checked, {calc_bad} BAD')
+for k in leftover: print('BAD leftover ringgit/sen wording in', k)
+print(f'{len(leftover)} strings with leftover ringgit wording')

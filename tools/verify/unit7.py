@@ -15,16 +15,22 @@ def unique(cands, name):
     return cands[0]
 
 def half(x):
-    """exact half; None if it is not a whole number (cannot split items/dollars in half)"""
+    """exact half; None if it is not a whole number (cannot split items or rupiah in half)"""
     return x // 2 if x % 2 == 0 else None
+
+# Money is in rupiah (Indonesian context): amounts are the old ringgit values x 1000, searched over every whole rupiah.
+# Each amount below is read from the stored text of js/content/unit7.js, so the text and this check stay in step.
+def rp(n):
+    return 'Rp' + f'{n:,}'
+
 
 res = {}
 
 # ---------- explore ----------
-def arjun(m):            # spend half, then $2 -> $4 left
+def made(m):             # spend half, then Rp2,000 -> Rp4,000 left
     h = half(m)
-    return None if h is None else h - 2
-assert unique([m for m in range(1, 1000) if arjun(m) == 4], 'arjun') == 12
+    return None if h is None else h - 2000
+assert unique([m for m in range(1, 100001) if made(m) == 4000], 'made') == 12000
 
 def double_swap(w, c):   # W doubles C, then C doubles W
     if c > w: return None
@@ -34,13 +40,13 @@ def double_swap(w, c):   # W doubles C, then C doubles W
     return w, c
 ex = unique([(w, 40 - w) for w in range(0, 41) if double_swap(w, 40 - w) == (20, 20)], 'stickers')
 assert ex == (25, 15), ex
-print('explore: Arjun $12, Wei Ming 25, Chloe 15  OK')
+print('explore: Made Rp12,000, Hendra 25, Rina 15  OK')
 
-# ---------- a: spend half, then $6, $15 left ----------
+# ---------- a: spend half, then Rp6,000, Rp15,000 left ----------
 def qa(m):
     h = half(m)
-    return None if h is None else h - 6
-res['t20/a'] = [unique([m for m in range(1, 2000) if qa(m) == 15], 'a')]
+    return None if h is None else h - 6000
+res['t20/a'] = [unique([m for m in range(1, 200001) if qa(m) == 15000], 'a')]
 
 # ---------- b: x3, -7, /4 gives 5 ----------
 res['t20/b'] = [unique([x for x in range(-100, 1000) if Fr(3 * x - 7, 4) == 5], 'b')]
@@ -123,6 +129,25 @@ def qi(a, b, cc):
 c = [(a, b, 180 - a - b) for a in range(181) for b in range(181 - a)
      if (r := qi(a, b, 180 - a - b)) and r[0] == 2 * r[1] and r[2] == 3 * r[1]]
 res['t20/i'] = list(unique(c, 'i'))
+
+# ---------- rupiah amounts printed in the text ----------
+src = open(os.path.join(ROOT, 'js/content/unit7.js'), encoding='utf8').read()
+need = {  # every money sentence and label, recomputed from the story numbers
+    'explore': [f"{rp(4000)} + {rp(2000)} = {rp(6000)}, and {rp(6000)} × 2 = <b>{rp(12000)}</b>",
+                f"half of {rp(12000)} is {rp(6000)}, and {rp(6000)} − {rp(2000)} = {rp(4000)}",
+                f"half is {rp(10000 // 2)}, and {rp(5000)} − {rp(2000)} = {rp(5000 - 2000)}",
+                f"nodes: ['{rp(12000)}', '{rp(6000)}', '{rp(4000)}']"],
+    'banner': [f"spend {rp(5000)}", f"undo: + {rp(5000)}, then × 2 = {rp((9000 + 5000) * 2)}", f"'{rp(9000)}'"],
+    't20/a': [f"{rp(15000)} + {rp(6000)} = {rp(21000)}", f"{rp(21000)} × 2 = {rp(42000)}",
+              f"half of {rp(42000)} is {rp(21000)}, and {rp(21000)} − {rp(6000)} = {rp(15000)}", f"<b>{rp(res['t20/a'][0])}</b> at first"],
+}
+for k, items in need.items():
+    for t in items:
+        ok = t in src
+        print(f"{k} text: {t[:60]!r}  {'OK' if ok else 'BAD'}")
+        if not ok: raise SystemExit('BAD money text')
+import re
+assert not re.search(r'RM\d|ringgit|\bsen\b', src), 'leftover ringgit'
 
 # ---------- compare ----------
 bad = 0

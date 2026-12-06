@@ -86,7 +86,7 @@ def bridge(times):
             st = (nl, 1 - side); nd = d + cost
             if nd < dist.get(st, 1e9): dist[st] = nd; heapq.heappush(pq, (nd, nl, 1 - side))
 
-# t09 explore check (not a question): Chloe's breakfast
+# t09 explore check (not a question): Rina's breakfast
 ex = one_worker({'fill':1, 'cups':2, 'milo':1, 'kaya':3, 'pour':1}, {'boil': (8, 'fill')}, {'pour': ['boil', 'milo', 'cups']})
 print('explore t09 breakfast least time =', ex, '(text says 10); one at a time =', 1+8+2+1+3+1)
 assert ex == 10
@@ -150,37 +150,37 @@ def uniq(sols, label):
     return sols[0]
 
 # explore: exactly one liar
-SUS = ['Hafiz', 'Mei Ling', 'Ravi', 'Siti']
+SUS = ['Hafiz', 'Wulan', 'Asep', 'Siti']
 def stmts(c):
     h = c == 'Siti'
-    return [h, c != 'Mei Ling', h, c != 'Siti']
-uniq([c for c in SUS if stmts(c).count(False) == 1], 'explore kueh lapis')
+    return [h, c != 'Wulan', h, c != 'Siti']
+uniq([c for c in SUS if stmts(c).count(False) == 1], 'explore kue lapis')
 
 # a
-P3 = ['Ahmad', 'Xin Yi', 'Priya']; F3 = ['chicken rice', 'laksa', 'satay']
-s = uniq([d for d in (dict(zip(P3, p)) for p in permutations(F3)) if d['Ahmad'] != 'satay' and d['Priya'] == 'laksa'], 't11/a')
-check('t11', 'a', ['Chicken rice', 'Laksa', 'Satay'].index(s['Xin Yi'].capitalize()))
+P3 = ['Ahmad', 'Felicia', 'Dewi']; F3 = ['nasi goreng', 'bakso', 'sate']
+s = uniq([d for d in (dict(zip(P3, p)) for p in permutations(F3)) if d['Ahmad'] != 'sate' and d['Dewi'] == 'bakso'], 't11/a')
+check('t11', 'a', ['Nasi goreng', 'Bakso', 'Sate'].index(s['Felicia'].capitalize()))
 # b: exactly one truth
 def bsay(c):
     k = c == 'Nurul'
     return [k, not k, c != 'Daniel']
-s = uniq([c for c in ['Kumar', 'Nurul', 'Daniel'] if bsay(c).count(True) == 1], 't11/b')
-check('t11', 'b', ['Kumar', 'Nurul', 'Daniel'].index(s))
+s = uniq([c for c in ['Ketut', 'Nurul', 'Daniel'] if bsay(c).count(True) == 1], 't11/b')
+check('t11', 'b', ['Ketut', 'Nurul', 'Daniel'].index(s))
 # c
-Q = ['Siti', 'Jun Jie', 'Daniel', 'Ravi', 'Nurul']
+Q = ['Siti', 'Kevin', 'Daniel', 'Asep', 'Nurul']
 sols = []
 for p in permutations(Q):
     pos = {n: i for i, n in enumerate(p)}
-    if pos['Siti'] == 0 and pos['Daniel'] == pos['Jun Jie'] + 1 and pos['Nurul'] == pos['Ravi'] + 1 and pos['Ravi'] != 1: sols.append(p)
+    if pos['Siti'] == 0 and pos['Daniel'] == pos['Kevin'] + 1 and pos['Nurul'] == pos['Asep'] + 1 and pos['Asep'] != 1: sols.append(p)
 s = uniq(sols, 't11/c')
-check('t11', 'c', ['Jun Jie', 'Daniel', 'Ravi', 'Nurul'].index(s[2]))
+check('t11', 'c', ['Kevin', 'Daniel', 'Asep', 'Nurul'].index(s[2]))
 # d
-P4 = ['Farah', 'Jun Jie', 'Kumar', 'Daniel']; F4 = ['kueh lapis', 'pineapple tarts', 'curry puffs', 'murukku']
-sweet = {'kueh lapis', 'pineapple tarts'}
+P4 = ['Farah', 'Kevin', 'Ketut', 'Daniel']; F4 = ['kue lapis', 'nastar', 'pastel', 'kerupuk']
+sweet = {'kue lapis', 'nastar'}
 sols = [d for d in (dict(zip(P4, p)) for p in permutations(F4))
-        if d['Farah'] in sweet and d['Daniel'] not in sweet and d['Daniel'] != 'curry puffs' and d['Jun Jie'] not in ('pineapple tarts', 'curry puffs')]
+        if d['Farah'] in sweet and d['Daniel'] not in sweet and d['Daniel'] != 'pastel' and d['Kevin'] not in ('nastar', 'pastel')]
 s = uniq(sols, 't11/d')
-check('t11', 'd', P4.index([k for k, v in s.items() if v == 'curry puffs'][0]))
+check('t11', 'd', P4.index([k for k, v in s.items() if v == 'pastel'][0]))
 # e: code with distinct digits
 def fb(g, c):
     r = sum(a == b for a, b in zip(g, c)); return (r, len(set(g) & set(c)) - r)

@@ -1,0 +1,9 @@
+# Grade 4, Unit 8: Kurikulum Merdeka fit
+
+Source: Capaian Pembelajaran Matematika, BSKAP 032/H/KR/2024 (unchanged for maths in 046/H/KR/2025). Grade 4 = Fase B.
+
+| topic id | English title | Kurikulum Merdeka fase, grade and element | fit | note |
+|---|---|---|---|---|
+| t21 | Chickens and Rabbits | Enrichment (HOTS); builds on Fase B (Grades 3–4) Bilangan: four operations, × and ÷ to 100, money in thousands of rupiah | Enrichment | The supposition (pengandaian) method for chickens-and-rabbits problems is not in the SD CP; §6 lists it under "not in SD". The arithmetic inside each question is Fase B; question g (Rp200 paid, Rp1,000 fined, Rp54,000 received) uses numbers to 60 000, Fase C range. |
+| t22 | Trying Out Specific Numbers | Enrichment (HOTS); builds on Fase B Bilangan: multiples, fractions of a quantity, equivalent fractions | Enrichment | Supposing a convenient total is a heuristic, not CP content. Work-rate and meeting problems (c, d, h, i) are not in SD (work rates and speed are SMP). Question a adds 1/3 + 1/4: adding unlike fractions is Fase C (Grades 5–6); supposing Rp12,000 lets Grade 4 do it with whole numbers. Question f uses an average (rata-rata as a formal statistic is SMP). Question g (raise then lower by 1/5) is fraction-of-a-quantity reasoning closest to Fase C. |
+| S3 | Two Numbers, One Place (Maths Story) | Fase C (Grades 5–6), Geometri: positions on a grid map; Fase B (Grades 3–4), Pengukuran: area by counting whole squares; Fase C, Pengukuran: perimeter and area of composite shapes | Partly | Coordinates / positions on a grid map are Fase C in Kurikulum Merdeka, so for Grade 4 this page is a preview (taught later in Indonesia). Area of a rectangle by counting squares (f) is Fase B; perimeter (f) and the lawn-minus-pond area (i) are Fase C. Shortest grid paths (e, h) and counting floors with both ends included (g) are HOTS stretch questions. |
