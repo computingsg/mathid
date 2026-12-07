@@ -504,6 +504,7 @@ const L2 = {
   title: 'Beautiful Tessellations',
   intro: 'Look down at the floor of a warung kopi, an apartment lobby or an old house. The tiles fit together perfectly, with no gaps! What is the secret? It\'s all about angles.',
   skills: ['Tiling patterns', 'Angles at a point', 'Real life'],
+  img: { src: 'img/p4/l2-banner.webp', alt: 'The veranda of an old Javanese house in Kotagede, Yogyakarta, with a floor of colourful patterned tegel tiles and carved teak pillars' },
   art: L2banner,
   explore: {
     setup: 'Sari visits her grandmother\'s old house in Kotagede, Yogyakarta, which has beautiful patterned <b>tegel</b> floor tiles. On the way home, she notices that the ground-floor lobby of her apartment block has <b>hexagon</b> tiles.',

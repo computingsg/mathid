@@ -478,7 +478,7 @@ const t07 = {
   skills: ['Friendly pairs', 'Distributive law', 'Rounding and adjusting'],
   img: { src: 'img/p5/t07-banner.webp', alt: 'A boy racing a calculator in mental sums at a school maths fair while classmates cheer' },
   explore: {
-    img: { src: 'img/p5/t07-explore.webp', alt: 'Two pupils buying food and drinks at a busy food court' },
+    img: { src: 'img/p5/t07-explore.webp', alt: 'Sari and Rina watch a stall owner pour glasses of es jeruk for Mpok Ijah and Om Liem at a busy food court' },
     setup: 'At the food court, Mpok Ijah buys <b>8</b> glasses of es jeruk (iced orange juice) at <b>Rp4,250</b> each for her family, and Om Liem buys <b>2</b> more at the same price for his. Rina and Sari try to find the total in their heads.',
     steps: [
       { who: 'chloe', mood: 'think', text: '8 × 4,250 = … and then 2 × 4,250 = … and then add them. That\'s a lot of steps!' },

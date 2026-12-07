@@ -323,7 +323,7 @@ const L2 = {
   title: 'Maths in Life: Why Are Wheels Round?',
   intro: 'Every point on the edge of a circle is the <b>same distance</b> from its centre. So when a round wheel rolls, its centre (where the axle is) stays at the <b>same height</b>, and the ride is smooth. A square wheel\'s centre would bump up and down at every corner!',
   skills: ['The centre of a circle', 'Same distance all round', 'Shapes that roll'],
-  img: { src: 'img/p1/l2-banner.webp', alt: 'Children ride bikes and scooters along a riverside cycling path where otters swim and kingfishers perch.' },
+  img: { src: 'img/p1/l2-banner.webp', alt: 'Children ride bikes and scooters along a riverside path under frangipani trees, past a wooden footbridge and a kingfisher on the railing.' },
   explore: {
     setup: 'Made draws a bicycle with <b>square</b> wheels for fun. "Why not?" he asks. "A square has 4 equal sides!" Why are real wheels round?',
     img: { src: 'img/p1/l2-explore.webp', alt: 'Made holds up his drawing of a bicycle with square wheels and Rina laughs beside him. A real bicycle with round wheels stands nearby.' },
@@ -369,7 +369,7 @@ const L3 = {
   title: 'Maths in Life: The Strong Triangle',
   intro: 'Make a square frame from 4 sticks and push a corner: it <b>leans over</b>. Make a triangle from 3 sticks and push: it <b>stays firm</b>. Once its 3 sides are fixed, a triangle cannot change shape. That is why bridges, cranes and roofs are full of triangles.',
   skills: ['Triangles stay firm', 'A brace makes triangles', 'Count triangles in frames'],
-  img: { src: 'img/p1/l3-banner.webp', alt: 'A steel arch bridge criss-crossed with triangles spans a river, with a crane and colourful shophouses beyond.' },
+  img: { src: 'img/p1/l3-banner.webp', alt: 'A red steel bridge criss-crossed with triangles spans a wide river where wooden boats sail, with a crane and a mosque on the far bank.' },
   explore: {
     setup: 'Hendra and Sari build frames with ice-cream sticks and split pins. Hendra\'s square frame wobbles and leans over. Sari\'s triangle frame stays firm. How can Hendra fix his square?',
     img: { src: 'img/p1/l3-explore.webp', alt: 'Hendra frowns at his wobbly square frame of ice-cream sticks while Sari smiles and holds up a firm triangle frame.' },

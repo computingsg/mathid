@@ -407,6 +407,7 @@ const S3 = {
   explore: {
     title: 'The Story: The Wrong Door',
     setup: 'Made\'s cousin <b>Kadek</b> comes to the family\'s Galungan gathering at their new flat for the first time. Made texts her his address: Block B, unit <b>B-05-12</b>. A few minutes later, she calls him… from <b>Level 12</b>!',
+    img: { src: 'img/p4/s3-explore.webp', alt: 'Kadek, in a white kebaya and batik sarong for Galungan, holds a basket of cakes and talks on her phone in a flat corridor, looking puzzled; penjor poles curve over the street below' },
     art: corridorScene,
     steps: [
       { who: 'arjun', mood: 'think', text: 'Kadek remembered the numbers 5 and 12, but she went to <b>B-12-05</b> and rang a stranger\'s doorbell! The ibu there was very kind and sent her down to Level 5.' },

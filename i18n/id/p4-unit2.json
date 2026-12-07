@@ -67,6 +67,7 @@
  "t06|skills.0": "Nilai tempat",
  "t06|skills.1": "Teka-teki angka",
  "t06|skills.2": "Bernalar",
+ "t06|img.alt": "Hari keluarga di sebuah kompleks perumahan, dengan stan permainan, bendera segitiga, balon, dan gerobak es cendol",
  "t06|explore.setup": "Pada hari keluarga di kompleks perumahan mereka, Made membuka stan \"Sulap Matematika\". Ia meminta Rina memilih <b>tiga kartu angka yang berbeda</b>.",
  "t06|explore.img.alt": "Made memperlihatkan kartu di stan Sulap Matematika, sementara Rina menonton dengan takjub",
  "t06|explore.steps.0.text": "Rina memilih <b>4, 7, dan 2</b>. Buat sebuah bilangan, lalu pindahkan angka pertama ke belakang, dua kali: <b>472, 724, 247</b>. Jumlahkan, dan aku akan memberi tahu jawabannya sebelum kamu selesai!",

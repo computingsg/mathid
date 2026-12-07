@@ -188,6 +188,7 @@ const t06 = {
   title: 'Place Value Puzzles',
   intro: 'A 7 can be worth 7, 70, 700 or even 7000. It all depends on where it sits! Use place value to crack number tricks and digit puzzles.',
   skills: ['Place value', 'Digit puzzles', 'Reasoning'],
+  img: { src: 'img/p4/t06-banner.webp', alt: 'A family fun day in a housing estate (kompleks perumahan), with game booths, bunting, balloons and an es cendol cart' },
   art: t06art,
   explore: {
     setup: 'At the family fun day in their kompleks perumahan (housing estate), Made runs a "Maths Magic" booth. He asks Rina to choose <b>three different digit cards</b>.',

@@ -145,16 +145,18 @@ function renderIndex() {
 
 // Level home heroes. img: an AI scene (P1 and P2 scenes showed the old lion mascot, so they use the SVG scene instead).
 const HEROES = {
-  p1: { h: ["Hello, I'm ", 'Komo!'], p: 'Grade 1 is here! Komo the Komodo dragon brings tens and ones, balances and races, shapes and patterns, counting puzzles and more, all set around Indonesia.' },
-  p2: { h: ["Let's think with ", 'Komo!'], p: 'Grade 2 is here! Komo the Komodo dragon brings odd and even numbers, magic squares, cube puzzles, tree-planting problems, bar models and more, all set around Indonesia.' },
+  p1: { h: ["Hello, I'm ", 'Komo!'], p: 'Grade 1 is here! Komo the Komodo dragon brings tens and ones, balances and races, shapes and patterns, counting puzzles and more, all set around Indonesia.',
+    img: { src: 'img/p1/hero.webp', h: 675, alt: 'Sari, Hendra, Made and Rina play congklak on the wooden veranda of a joglo house in Yogyakarta' } },
+  p2: { h: ["Let's think with ", 'Komo!'], p: 'Grade 2 is here! Komo the Komodo dragon brings odd and even numbers, magic squares, cube puzzles, tree-planting problems, bar models and more, all set around Indonesia.',
+    img: { src: 'img/p2/hero.webp', h: 675, alt: 'Sari, Hendra, Made and Rina measure a string line and lay out shape blocks on the lawn at Prambanan temple' } },
   p3: { h: ['Puzzle time with ', 'Komo!'], p: 'Grade 3 is here! Komo the Komodo dragon brings clever ways to add and multiply, magic number shapes, catch-up races, counting tricks and more, all set around Indonesia.',
-    img: { src: 'img/p3/hero.webp', h: 676, alt: 'Four pupils in school uniform playing hopscotch on a grid of coloured shapes in a park beside blocks of flats' } },
+    img: { src: 'img/p3/hero.webp', h: 675, alt: 'Sari, Hendra, Made and Rina sort colourful bicycles with clipboards on the old town square of Kota Tua, Jakarta' } },
   p4: { h: ['Think like a ', 'maths detective!'], p: 'Join Komo the Komodo dragon and friends for Grade 4 puzzles set around Indonesia: the warung, the KRL train, the pasar malam and more.',
-    img: { src: 'img/p4/hero.webp', h: 675, alt: 'Hendra, Sari, Made and Rina solving maths puzzles together at a picnic table under a tree near blocks of flats' } },
+    img: { src: 'img/p4/hero.webp', h: 675, alt: 'Sari, Hendra, Made and Rina solve a puzzle on a picnic mat at Merdeka Square, with Monas behind them' } },
   p5: { h: ['Level up your ', 'maths thinking!'], p: 'Grade 5 is here! Komo the Komodo dragon is back with new puzzles about factors, areas, journeys, clever counting and more, all set around Indonesia.',
-    img: { src: 'img/p5/hero.webp', h: 676, alt: 'Four pupils in school uniform solving number puzzles at a round stone table on the ground floor of a block of flats' } },
+    img: { src: 'img/p5/hero.webp', h: 675, alt: 'Sari, Hendra, Made and Rina draw a grid plan on a jetty by Lake Toba, with Batak houses and hills behind' } },
   p6: { h: ['Ready for the ', 'big leagues?'], p: 'Grade 6 is here! Komo the Komodo dragon brings numbers below zero, clever circle shortcuts, arrangements, clock hands, teamwork problems and more, all set around Indonesia.',
-    img: { src: 'img/p6/hero.webp', h: 676, alt: 'Four pupils in school uniform solving shape puzzles at a round table in a sunny rooftop garden among blocks of flats' } },
+    img: { src: 'img/p6/hero.webp', h: 675, alt: 'Sari, Hendra, Made and Rina plan a boat route on a sea chart on a pier in Labuan Bajo, with phinisi boats in the bay' } },
 };
 function renderHome() {
   const L = current, H = HEROES[L.key];

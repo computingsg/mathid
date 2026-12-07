@@ -68,7 +68,7 @@
  "p3L4|skills.0": "Sudut ganjil dan genap",
  "p3L4|skills.1": "Gambar satu goresan",
  "p3L4|skills.2": "Ulangi jalan terpendek",
- "p3L4|img.alt": "Seorang petugas pos berseragam biru memasukkan surat ke deretan kotak surat di depan ruko berwarna-warni, dengan bis surat merah di tepi jalan",
+ "p3L4|img.alt": "Pak pos berseragam oranye di atas sepeda motor menyerahkan surat kepada seorang nenek di depan pagarnya, dengan kotak pos oranye di sudut jalan",
  "p3L4|explore.setup": "Pak Slamet, petugas pos, berangkat dari kantor pos. Ia harus berjalan melewati kelima jalan pada peta (panjang dalam ratusan meter) dan kembali ke kantor pos. Berapa jarak total terpendeknya?",
  "p3L4|explore.steps.0.text": "Kalau ia berjalan mengelilingi bagian luar, ia melewatkan jalan diagonal dari A ke C.",
  "p3L4|explore.steps.1.text": "Hitung jalan di setiap sudut: kantor pos 2, B 2, tetapi <b>A punya 3</b> dan <b>C punya 3</b>. Sudut ganjil adalah tempat kamu terjebak.",

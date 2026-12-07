@@ -91,7 +91,7 @@
  "p6t16|skills.1": "Laju = 1 ÷ waktu",
  "p6t16|skills.2": "Ubah \"bergantian\" menjadi \"bersama\"",
  "p6t16|explore.setup": "Pada hari gotong royong, dua tim relawan melukis mural besar di dinding lantai dasar rusun mereka. <b>Kalau bekerja bersama</b>, mereka akan selesai dalam <b>12 hari</b>. Ternyata Tim Biru melukis sendiri selama <b>8 hari</b>, lalu Tim Merah melanjutkan dan menyelesaikannya sendiri dalam <b>18 hari</b>. Berapa lama Tim Merah jika bekerja sendiri?",
- "p6t16|explore.img.alt": "Relawan berkaus biru sudah selesai melukis separuh kiri mural di lantai dasar sebuah rusun, sementara relawan berkaus merah masih melukis separuh kanannya.",
+ "p6t16|explore.img.alt": "Para relawan berkaus biru sudah selesai melukis separuh kiri mural hutan hujan di lantai dasar sebuah rusun, sementara para relawan berkaus merah masih melukis separuh kanannya.",
  "p6t16|explore.steps.0.text": "Kita tidak tahu kecepatan masing-masing tim. Dari mana kita mulai?",
  "p6t16|explore.steps.1.text": "Anggap seluruh mural sebagai <b>1</b>. Bersama-sama mereka menyelesaikan 1/12 mural setiap hari. Sekarang pecah 18 hari Tim Merah menjadi 8 + 10, dan bayangkan 8 hari Tim Biru dan 8 hari pertama Tim Merah terjadi <b>pada waktu yang sama</b>.",
  "p6t16|explore.steps.2.text": "8 hari Biru + 8 hari Merah = 8 hari bersama = 8 × 1/12 = <b>2/3</b> mural.",

@@ -156,14 +156,18 @@ export const ID = {
     'Kelas 5 sudah hadir! Komo si komodo kembali dengan teka-teki baru tentang faktor, luas, perjalanan, cara membilang yang cerdik, dan masih banyak lagi, semuanya berlatar di Indonesia.',
   'Grade 6 is here! Komo the Komodo dragon brings numbers below zero, clever circle shortcuts, arrangements, clock hands, teamwork problems and more, all set around Indonesia.':
     'Kelas 6 sudah hadir! Komo si komodo membawa bilangan di bawah nol, jalan pintas lingkaran yang cerdik, susunan, jarum jam, soal kerja sama, dan masih banyak lagi, semuanya berlatar di Indonesia.',
-  'Four pupils in school uniform playing hopscotch on a grid of coloured shapes in a park beside blocks of flats':
-    'Empat murid berseragam sekolah bermain engklek di atas petak-petak bangun berwarna di taman dekat gedung rusun',
-  'Hendra, Sari, Made and Rina solving maths puzzles together at a picnic table under a tree near blocks of flats':
-    'Hendra, Sari, Made, dan Rina memecahkan teka-teki matematika bersama di meja piknik di bawah pohon dekat gedung rusun',
-  'Four pupils in school uniform solving number puzzles at a round stone table on the ground floor of a block of flats':
-    'Empat murid berseragam sekolah memecahkan teka-teki bilangan di meja batu bundar di lantai dasar sebuah gedung rusun',
-  'Four pupils in school uniform solving shape puzzles at a round table in a sunny rooftop garden among blocks of flats':
-    'Empat murid berseragam sekolah memecahkan teka-teki bangun di meja bundar di taman atap yang cerah, dikelilingi gedung-gedung rusun',
+  'Sari, Hendra, Made and Rina play congklak on the wooden veranda of a joglo house in Yogyakarta':
+    'Sari, Hendra, Made, dan Rina bermain congklak di beranda kayu sebuah rumah joglo di Yogyakarta',
+  'Sari, Hendra, Made and Rina measure a string line and lay out shape blocks on the lawn at Prambanan temple':
+    'Sari, Hendra, Made, dan Rina mengukur bentangan tali dan menata balok bangun di halaman rumput Candi Prambanan',
+  'Sari, Hendra, Made and Rina sort colourful bicycles with clipboards on the old town square of Kota Tua, Jakarta':
+    'Sari, Hendra, Made, dan Rina membawa papan klip dan mengelompokkan sepeda warna-warni di alun-alun Kota Tua, Jakarta',
+  'Sari, Hendra, Made and Rina solve a puzzle on a picnic mat at Merdeka Square, with Monas behind them':
+    'Sari, Hendra, Made, dan Rina memecahkan teka-teki di atas tikar piknik di Lapangan Merdeka, dengan Monas di belakang mereka',
+  'Sari, Hendra, Made and Rina draw a grid plan on a jetty by Lake Toba, with Batak houses and hills behind':
+    'Sari, Hendra, Made, dan Rina menggambar denah berpetak di dermaga tepi Danau Toba, dengan rumah adat Batak dan perbukitan di belakangnya',
+  'Sari, Hendra, Made and Rina plan a boat route on a sea chart on a pier in Labuan Bajo, with phinisi boats in the bay':
+    'Sari, Hendra, Made, dan Rina merencanakan rute perahu di peta laut di atas dermaga Labuan Bajo, dengan kapal pinisi di teluk',
   // topic page
   "That page isn't ready yet": 'Halaman itu belum siap',
   'Back to all grades': 'Kembali ke semua kelas',

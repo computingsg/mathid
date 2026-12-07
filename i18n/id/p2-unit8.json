@@ -170,7 +170,7 @@
  "p2S3|skills.2": "Rencanakan rute",
  "p2S3|img.alt": "Sebuah kota tua di tepi danau, dengan dua pulau taman yang dihubungkan ke tepian dan satu sama lain oleh tujuh jembatan batu, serta orang-orang berjalan-jalan dan berperahu.",
  "p2S3|explore.setup": "Saat berjalan-jalan bersama keluarga di Kebun Raya Bogor, Made melihat peta salah satu bagian taman. Ada empat tempat, Utara, Selatan, Pulau, dan Timur, yang dihubungkan oleh <b>7</b> jembatan, persis seperti Königsberg dulu. Bisakah ia melewati setiap jembatan tepat sekali?",
- "p2S3|explore.img.alt": "Saat berjalan-jalan bersama keluarga, Made menunjuk papan peta taman yang menunjukkan danau dengan jembatan-jembatan, sementara ayahnya menunjuk ke seberang danau sungguhan, ke sebuah pulau dan jembatan-jembatan kayunya.",
+ "p2S3|explore.img.alt": "Saat jalan-jalan keluarga di Kebun Raya Bogor, Made menunjuk papan peta taman, sementara ayahnya menunjuk ke seberang danau teratai, ke sebuah pulau dan jembatan kayu merahnya.",
  "p2S3|explore.steps.0.text": "Aku sudah mencoba tiga kali dan selalu ada jembatan yang terlewat!",
  "p2S3|explore.steps.1.text": "Hitung jembatan di setiap tempat. Pulau punya <b>5</b>. Utara punya <b>3</b>, Selatan punya <b>3</b>, dan Timur punya <b>3</b>.",
  "p2S3|explore.steps.2.text": "Semuanya ganjil!",

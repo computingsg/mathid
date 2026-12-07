@@ -235,7 +235,7 @@ const t13 = {
   title: 'Division Digit Puzzles',
   intro: 'A long division has lost some of its digits. Every row is a clue: the products, the bring-downs and the remainders. Can you rebuild it?',
   skills: ['Long division', 'Remainders', 'Working backwards'],
-  img: { src: 'img/p4/t13-banner.webp', alt: 'Children with umbrellas at a bus stop as a bus arrives in the rain' },
+  img: { src: 'img/p4/t13-banner.webp', alt: 'Pupils with umbrellas at a TransJakarta bus shelter as a bus arrives in the rain' },
   art: () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" fill="#eaf6ff"/>
     <rect x="18" y="14" width="214" height="194" rx="12" fill="#c98b55" stroke="${A.ink}" stroke-width="3"/>
     <rect x="28" y="24" width="194" height="174" rx="6" fill="#2f6f5e"/>

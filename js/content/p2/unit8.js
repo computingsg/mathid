@@ -215,7 +215,7 @@ const S3 = {
   img: { src: 'img/p2/s3-banner.webp', alt: 'An old town by a lake, with two garden islands joined to the shores and to each other by seven stone bridges, and people strolling and boating.' },
   explore: {
     setup: 'On a family walk at Kebun Raya Bogor, Made looks at a map of one part of the park. There are four places, North, South, the Isle and East, joined by <b>7</b> bridges, just like old Königsberg. Can he cross every bridge exactly once?',
-    img: { src: 'img/p2/s3-explore.webp', alt: 'On a family walk, Made points at a park map board showing a lake with bridges, while his father points across the real lake to an island and its wooden bridges.' },
+    img: { src: 'img/p2/s3-explore.webp', alt: 'On a family walk at Kebun Raya Bogor, Made points at a park map board while his father points across a lotus lake to an island and its red wooden bridge.' },
     art: () => bridges(KB, [['N', 'I', 14], ['N', 'I', -14], ['S', 'I', 14], ['S', 'I', -14], ['I', 'E', 0], ['N', 'E', 0], ['S', 'E', 0]], { label: 'A map with four places: North, South, Isle and East. North and the Isle are joined by 2 bridges, South and the Isle by 2 bridges, and East is joined to the Isle, North and South by 1 bridge each.' }),
     steps: [
       { who: 'arjun', mood: 'think', text: 'I tried three times and always missed a bridge!' },
