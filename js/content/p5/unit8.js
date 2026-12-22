@@ -33,8 +33,8 @@ const t20 = {
   skills: ['Distance = speed × time', 'Writing an equation', 'Two-part journeys'],
   img: { src: 'img/p5/t20-banner.webp', alt: 'An excursion bus of waving pupils driving along a winding road towards a farm' },
   explore: {
-    img: { src: 'img/p5/t20-explore.webp', alt: 'A boy cycling past his grandmother\'s block as she waves from the balcony, then walking his bicycle home' },
-    setup: 'Hendra cycles to Oma\'s apartment at <b>12 km/h</b> to bring her some groceries. When he is ready to leave, his tyre is flat, but he does not fuss: he walks his bicycle home along the same route at <b>4 km/h</b>. The whole trip takes <b>2 hours</b>. How far is Oma\'s apartment?',
+    img: { src: 'img/p5/t20-explore-id.webp', alt: 'A boy cycling to his grandmother\'s house as she waves from the veranda, then walking his bicycle home' },
+    setup: 'Hendra cycles to Oma\'s house at <b>12 km/h</b> to bring her some groceries. When he is ready to leave, his tyre is flat, but he does not fuss: he walks his bicycle home along the same route at <b>4 km/h</b>. The whole trip takes <b>2 hours</b>. How far is Oma\'s house?',
     steps: [
       { who: 'chloe', mood: 'think', text: 'We know the speeds and the total time, but not the distance or each part\'s time.' },
       { who: 'leo', text: 'Call the distance <b>d km</b>. Time = distance ÷ speed. Going takes <b>d ÷ 12</b> hours and coming back takes <b>d ÷ 4</b> hours.' },
@@ -97,7 +97,7 @@ const t21 = {
   title: 'Heads and Legs with Equations',
   intro: 'Chickens and rabbits, cars and motorcycles, right and wrong answers: two kinds of things mixed together. Name one unknown, write the total, and the equation does the rest.',
   skills: ['Supposition', 'One unknown', 'Checking both totals'],
-  img: { src: 'img/p5/t21-banner.webp', alt: 'A carpark beside blocks of flats with cars and a row of motorcycles' },
+  img: { src: 'img/p5/t21-banner-id.webp', alt: 'A car park beside an Indonesian market with a few cars and neat rows of motorcycles' },
   explore: {
     img: { src: 'img/p5/t21-explore.webp', alt: 'Three pupils leaning on a fence to count the chickens and rabbits in a farm pen' },
     setup: 'At a farm in Lembang, West Java, a pen holds chickens and rabbits. Sari counts <b>20 heads</b>. Made counts <b>56 legs</b>. How many of each animal are there?',
@@ -120,7 +120,7 @@ const t21 = {
       template: '{0} chickens, {1} rabbits', blanks: [{ answer: 6, label: 'chickens' }, { answer: 9, label: 'rabbits' }],
       hint: 'If all 15 were chickens: 30 legs. How many legs short?',
       solution: ['All chickens: 30 legs. Short by 48 − 30 = 18.', 'Each rabbit adds 2: 18 ÷ 2 = 9 rabbits, 15 − 9 = 6 chickens.', 'Check: 9 × 4 + 6 × 2 = 36 + 12 = 48 legs ✓'] },
-    { id: 'b', level: 1, type: 'blanks', prompt: 'In the carpark of an apartment block there are <b>30</b> cars and motorcycles with <b>100</b> wheels altogether. How many of each?',
+    { id: 'b', level: 1, type: 'blanks', prompt: 'In the car park of a market there are <b>30</b> cars and motorcycles with <b>100</b> wheels altogether. How many of each?',
       template: '{0} cars, {1} motorcycles', blanks: [{ answer: 20, label: 'cars' }, { answer: 10, label: 'motorcycles' }],
       hint: 'Call the number of cars c: 4 × c + 2 × (30 − c) = 100.',
       solution: ['4c + 60 − 2c = 100, so 2c = 40.', 'c = <b>20</b> cars and 30 − 20 = <b>10</b> motorcycles.'] },

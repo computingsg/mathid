@@ -190,7 +190,7 @@ const t20 = {
     ${pill(180, 196, 'undo: + Rp5,000, then × 2 = Rp28,000', { fill: '#fff', color: CORAL_D, stroke: CORAL, size: 13.5 })}`, '#e9f8f1'),
   'A story in three pictures: a purse with an unknown amount, a market basket bought with half the money, and Rp9,000 left; a rewind arrow goes back from the end to the start'),
   explore: {
-    setup: 'Saturday lunch at the food court (pujasera) below Made\'s block of flats in Denpasar. Made is counting the money in his wallet, while Hendra and Rina swap 17 August (Independence Day) stickers at the next table.',
+    setup: 'Saturday lunch at the food court (pujasera) near Made\'s house in Denpasar. Made is counting the money in his wallet, while Hendra and Rina swap 17 August (Independence Day) stickers at the next table.',
     img: { src: 'img/p4/t20-explore.webp', alt: 'Made counting his money while Hendra and Rina swap stickers at the food court' },
     art: () => svg('0 0 340 300', panel(340, 300, `
       <rect width="340" height="22" fill="#cfd8e6"/>${[0, 1, 2, 3, 4, 5, 6, 7].map(i => `<path d="M${i * 44 + 10} 0 v22" stroke="#b3bfd2" stroke-width="3"/>`).join('')}

@@ -45,7 +45,7 @@ const t09 = {
     { title: 'Look for hidden lengths', text: 'A 45° angle in a right-angled triangle means the two shorter sides are equal. Opposite sides of a rectangle are equal.' },
   ],
   practice: [
-    { id: 'a', level: 1, type: 'blanks', prompt: 'The floor plan of Felicia\'s apartment living and dining area is shown below. All corners are right angles. What is its area?',
+    { id: 'a', level: 1, type: 'blanks', prompt: 'The floor plan of the living and dining area in Felicia\'s house is shown below. All corners are right angles. What is its area?',
       art: fig({ scale: 22, label: 'L-shaped floor plan' }).poly([[0, 0], [10, 0], [10, 5], [6, 5], [6, 8], [0, 8]], { fill: SKY }).len([10, 0], [0, 0], '10 m').len([0, 0], [0, 8], '8 m', { off: 16 }).len([10, 5], [10, 0], '5 m', { off: 14 }).len([6, 5], [10, 5], '4 m', { off: 14 }).render(),
       template: '{0} m²', blanks: [{ answer: 68 }],
       hint: 'Fill it up into a 10 m by 8 m rectangle, then take away the missing corner. How long are the sides of the missing corner?',
@@ -267,7 +267,7 @@ const L1 = {
   title: 'Maths in Life: Packing with the Least Material',
   intro: 'Delivery riders, shops and families all wrap parcels. Stack the boxes the smart way and you save paper, tape and money, and help the environment too!',
   skills: ['Surface area', 'Comparing arrangements', 'Real-life saving'],
-  img: { src: 'img/p5/l1-banner.webp', alt: 'A delivery rider stacking parcels on a trolley at the lift lobby of a block of flats with two children helping' },
+  img: { src: 'img/p5/l1-banner-id.webp', alt: 'A delivery rider stacking parcels on a trolley outside a red-roofed house with two children helping' },
   explore: {
     img: { src: 'img/p5/l1-explore.webp', alt: 'A boy and his mother wrapping three stacked gift boxes in brown paper' },
     setup: 'Made is sending three identical gift boxes to his cousins in Kupang. Each box is <b>8 cm × 5 cm × 2 cm</b>. He will stack them into one block and wrap it in brown paper. Which way uses the <b>least</b> paper?',

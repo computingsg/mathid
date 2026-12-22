@@ -23,11 +23,11 @@ problems that the CP does not name. **Beyond SD** = needs maths that Indonesia t
 |---|---|---|---|---|---|---|
 | Grade 1 (`#/p1`) | A | 32 | 10 | 10 | 10 | 2 |
 | Grade 2 (`#/p2`) | A | 33 | 0 | 12 | 20 | 1 |
-| Grade 3 (`#/p3`) | B | 34 | 7 | 10 | 10 | 7 |
+| Grade 3 (`#/p3`) | B | 35 | 8 | 10 | 10 | 7 |
 | Grade 4 (`#/p4`) | B | 32 | 1 | 11 | 13 | 7 |
-| Grade 5 (`#/p5`) | C | 34 | 3 | 10 | 20 | 1 |
-| Grade 6 (`#/p6`) | C | 29 | 0 | 5 | 5 | 19 |
-| **Total** | | **194** | **21** | **58** | **78** | **37** |
+| Grade 5 (`#/p5`) | C | 35 | 4 | 10 | 20 | 1 |
+| Grade 6 (`#/p6`) | C | 30 | 0 | 6 | 5 | 19 |
+| **Total** | | **197** | **23** | **59** | **78** | **37** |
 
 So about 4 in 10 topics sit at least partly inside the CP for their grade, about 4 in 10 are HOTS enrichment, and about
 2 in 10 (mostly Grade 6) go beyond SD. That is by design for a problem-solving site, but it means **the site is a

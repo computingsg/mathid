@@ -34,7 +34,7 @@ const t01 = {
   img: { src: 'img/p2/t01-banner-id.webp', alt: 'Pupils in red-and-white uniforms walk to school in pairs along a path between rice fields, with a volcano in the distance.' },
   explore: {
     setup: 'Hendra is setting the table for dinner. He finds <b>11</b> chopsticks in the drawer. Can he give every person a <b>pair</b>?',
-    img: { src: 'img/p2/t01-explore.webp', alt: 'In his family\'s flat in Medan, Hendra sets chopsticks beside four bowls on a round table while his mother brings steamed fish and his grandmother brings a pot of soup.' },
+    img: { src: 'img/p2/t01-explore.webp', alt: 'In his family\'s home in Medan, Hendra sets chopsticks beside four bowls on a round table while his mother brings steamed fish and his grandmother brings a pot of soup.' },
     art: () => sticks(11, { label: '11 chopsticks: 5 pairs with 1 chopstick left over' }),
     steps: [
       { who: 'weiming', mood: 'think', text: '11 is a lot of chopsticks. Surely that\'s enough?' },

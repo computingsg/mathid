@@ -5,7 +5,7 @@
  "p3t08|skills.1": "Hati-hati dengan coakan",
  "p3t08|skills.2": "Ubah panjang ke satu satuan",
  "p3t08|img.alt": "Warga dan dua murid memasang pagar anyaman bambu rendah di sekeliling kebun sayur, dengan bilah panjang di salah satu tepinya.",
- "p3t08|explore.setup": "Pengurus Rukun Tetangga (RT) mengadakan gotong royong untuk memagari petak kebun berbentuk tangga di samping rusun tempat Hendra tinggal di Surabaya. Panjang petak di bagian bawah <b>9 m</b> dan tingginya di sebelah kiri <b>6 m</b>, dengan tiga anak tangga yang sama. Berapa panjang pagar untuk mengelilinginya?",
+ "p3t08|explore.setup": "Pengurus Rukun Tetangga (RT) mengadakan gotong royong untuk memagari petak kebun berbentuk tangga di samping balai RW di kampung Hendra di Medan. Panjang petak di bagian bawah <b>9 m</b> dan tingginya di sebelah kiri <b>6 m</b>, dengan tiga anak tangga yang sama. Berapa panjang pagar untuk mengelilinginya?",
  "p3t08|explore.steps.0.text": "Ada 8 sisi dan aku hanya tahu 2. Apakah aku harus mengukur setiap anak tangga?",
  "p3t08|explore.steps.1.text": "Tidak perlu! Geser setiap bagian anak tangga yang <b>mendatar</b> ke <b>atas</b>, dan setiap bagian yang <b>tegak</b> ke <b>kanan</b>. Bersama-sama, semuanya tepat mengisi garis putus-putus.",
  "p3t08|explore.steps.2.text": "Jadi keliling tangga itu sama dengan keliling persegi panjang <b>9 m kali 6 m</b>!",

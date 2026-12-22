@@ -293,7 +293,7 @@ const t20 = {
 const t21 = {
   id: 'p3t21',
   title: 'Gaps and Intervals',
-  intro: 'Trees along a path, posts in a fence, floors in a block: count the <b>gaps</b>, not just the things. In a line with things at <b>both ends</b>, there is <b>one more thing than gaps</b>. In a <b>ring</b>, things and gaps are equal.',
+  intro: 'Trees along a path, posts in a fence, floors in a tall building: count the <b>gaps</b>, not just the things. In a line with things at <b>both ends</b>, there is <b>one more thing than gaps</b>. In a <b>ring</b>, things and gaps are equal.',
   skills: ['Things = gaps + 1 (both ends)', 'Things = gaps (a ring)', 'Floors and clock chimes'],
   img: { src: 'img/p3/t21-banner-id.webp', alt: 'Tall penjor stand at even distances along a Balinese village street at Galungan as two children look up at them.' },
   explore: {
@@ -324,7 +324,7 @@ const t21 = {
     { id: 'c', level: 1, type: 'blanks', prompt: 'Flower pots are placed all the way round a circular pond <b>48 m</b> round, every <b>4 m</b>. How many pots are there?',
       template: '{0} pots', blanks: [{ answer: 12 }],
       hint: 'In a ring, things = gaps.', solution: ['48 ÷ 4 = 12 gaps = <b>12</b> pots.'] },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'Hendra climbs from <b>level 1</b> to <b>level 4</b> of his apartment block in Medan in <b>36 seconds</b>. At the same speed, how long does he take from level 1 to <b>level 10</b>?',
+    { id: 'd', level: 2, type: 'blanks', prompt: 'Hendra climbs from <b>level 1</b> to <b>level 4</b> of an office building in Medan in <b>36 seconds</b>. At the same speed, how long does he take from level 1 to <b>level 10</b>?',
       template: '{0} seconds', blanks: [{ answer: 108 }],
       hint: 'Level 1 to 4 is 3 flights of stairs.', solution: ['3 flights take 36 s, so 1 flight takes 12 s.', 'Level 1 to 10 is 9 flights: 9 × 12 = <b>108 seconds</b>'] },
     { id: 'e', level: 2, type: 'blanks', prompt: 'A clock strikes <b>5</b> times at 5 o\'clock, taking <b>8 seconds</b> from the first strike to the last. How long does it take to strike <b>12</b> times at 12 o\'clock?',

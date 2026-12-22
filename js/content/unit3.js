@@ -502,12 +502,12 @@ function L2banner() {
 const L2 = {
   id: 'L2',
   title: 'Beautiful Tessellations',
-  intro: 'Look down at the floor of a warung kopi, an apartment lobby or an old house. The tiles fit together perfectly, with no gaps! What is the secret? It\'s all about angles.',
+  intro: 'Look down at the floor of a warung kopi, a paved path in the park or an old house. The tiles fit together perfectly, with no gaps! What is the secret? It\'s all about angles.',
   skills: ['Tiling patterns', 'Angles at a point', 'Real life'],
   img: { src: 'img/p4/l2-banner.webp', alt: 'The veranda of an old Javanese house in Kotagede, Yogyakarta, with a floor of colourful patterned tegel tiles and carved teak pillars' },
   art: L2banner,
   explore: {
-    setup: 'Sari visits her grandmother\'s old house in Kotagede, Yogyakarta, which has beautiful patterned <b>tegel</b> floor tiles. On the way home, she notices that the ground-floor lobby of her apartment block has <b>hexagon</b> tiles.',
+    setup: 'Sari visits her grandmother\'s old house in Kotagede, Yogyakarta, which has beautiful patterned <b>tegel</b> floor tiles. On the way home, she notices that the path through the city park is laid with <b>hexagon</b> paving blocks.',
     img: { src: 'img/p4/l2-explore.webp', alt: 'Sari admiring the patterned tegel floor tiles in her grandmother\'s old house' },
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#eef4ff"/>
       <rect x="0" y="0" width="340" height="40" rx="20" fill="#d4dbe8"/><rect x="0" y="28" width="340" height="14" fill="#c2cadb" ${S}/>
@@ -554,7 +554,7 @@ const L2 = {
       template: 'Triangles: {0}<br>Squares: {1}<br>Hexagons: {2}', blanks: [{ answer: 6, size: 'sm' }, { answer: 4, size: 'sm' }, { answer: 3, size: 'sm' }],
       hint: 'Count the tiles touching the red dot, or use 360° ÷ the size of one corner.',
       solution: ['Triangles: 360° ÷ 60° = <b>6</b>', 'Squares: 360° ÷ 90° = <b>4</b>', 'Hexagons: 360° ÷ 120° = <b>3</b>'] },
-    { id: 'c', level: 1, type: 'blanks', prompt: 'Three identical regular hexagon tiles meet at a point on an apartment lobby floor. Find ∠<i>h</i>, the size of one corner of a hexagon.',
+    { id: 'c', level: 1, type: 'blanks', prompt: 'Three identical regular hexagon paving blocks meet at a point on a park path. Find ∠<i>h</i>, the size of one corner of a hexagon.',
       art: svg('0 0 220 200', vertexFig([110, 98], 50, [6, 6, 6], 90, { labels: [it('h'), '', ''], labR: 40, size: 18 }).inner, 'Three regular hexagons meeting at a point', 'style="max-width:220px"'),
       template: '∠<i>h</i> = {0}°', blanks: [{ answer: 120 }],
       hint: 'The 3 equal angles at the point make a full turn.',
@@ -611,7 +611,7 @@ const L2 = {
       hint: 'Lines from the centre to the 6 corners split the hexagon into 6 big triangles. How many small triangles are in each big one?',
       solution: ['Lines from the centre to the 6 corners cut the hexagon into 6 big equilateral triangles.', 'Each big triangle has sides of 2 small sides, so it holds 4 small triangles (3 pointing one way, 1 the other).', '6 × 4 = <b>24</b> small triangles.'] },
   ],
-  adult: 'This "Maths in Life" page connects shapes, angles and art. It uses the fact that angles at a point add up to 360° (taught in SMP, Grade 7, not in the SD Capaian Pembelajaran), so it is <b>enrichment</b> (HOTS) that also links to Kurikulum Merdeka Fase B (Grades 3–4), Geometri: properties of quadrilaterals, triangles and polygons and composing shapes, and Pengukuran: area with whole standard units (question 7). Ask your child to spot tessellations around Indonesia: apartment lobbies, warung floors, old tegel kunci tiles in Kotagede, Semarang\'s Kota Lama or Lasem, batik kawung patterns, woven bamboo walls (anyaman bambu), and MRT or KRL station walls. A fun project: cut a shape out of one side of a square and stick it on the opposite side, then trace it again and again to make an Escher-style pattern.',
+  adult: 'This "Maths in Life" page connects shapes, angles and art. It uses the fact that angles at a point add up to 360° (taught in SMP, Grade 7, not in the SD Capaian Pembelajaran), so it is <b>enrichment</b> (HOTS) that also links to Kurikulum Merdeka Fase B (Grades 3–4), Geometri: properties of quadrilaterals, triangles and polygons and composing shapes, and Pengukuran: area with whole standard units (question 7). Ask your child to spot tessellations around Indonesia: hexagon paving blocks, warung floors, old tegel kunci tiles in Kotagede, Semarang\'s Kota Lama or Lasem, batik kawung patterns, woven bamboo walls (anyaman bambu), and MRT or KRL station walls. A fun project: cut a shape out of one side of a square and stick it on the opposite side, then trace it again and again to make an Escher-style pattern.',
 };
 
 export default { t07, t08, L2 };

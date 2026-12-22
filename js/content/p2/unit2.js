@@ -64,8 +64,8 @@ const t02 = {
   practice: [
     { id: 'a', level: 1, type: 'mcq', prompt: 'Which length is about right for the <b>height of a school bus</b>?',
       options: ['3 cm', '30 cm', '3 m', '30 m'], answer: 2,
-      hint: 'A bus is taller than a grown-up, but not as tall as a block of flats.',
-      solution: ['3 cm and 30 cm are far too short.', '30 m is as tall as a 10-storey block. A bus is about <b>3 m</b> tall.'] },
+      hint: 'A bus is taller than a grown-up, but not as tall as a tall coconut palm.',
+      solution: ['3 cm and 30 cm are far too short.', '30 m is as tall as the very tallest coconut palms. A bus is about <b>3 m</b> tall.'] },
     { id: 'b', level: 1, type: 'blanks', prompt: 'Fill in the blanks.',
       template: '4 m = {0} cm &nbsp;&nbsp; 600 cm = {1} m', blanks: [{ answer: 400, label: '4 m in cm' }, { answer: 6, label: '600 cm in m' }],
       hint: '1 m = 100 cm.', solution: ['4 × 100 cm = <b>400 cm</b>.', '600 cm = 6 hundreds of cm = <b>6 m</b>.'] },

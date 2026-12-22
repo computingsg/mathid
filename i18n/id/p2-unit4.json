@@ -148,7 +148,7 @@
  "p2S1|skills.2": "Periksa setiap garis",
  "p2S1|img.alt": "Jalan berderet ruko pada malam Festival Kue Bulan, dihiasi lampion dan sebuah lampion ikan besar yang bercahaya; keluarga-keluarga berjalan melewati lapak kue bulan sambil membawa lampion kelinci dan naga.",
  "p2S1|explore.setup": "Saat Festival Kue Bulan (Pertengahan Musim Gugur) di Medan, kakek Hendra menggantung lampion bergambar teka-teki angka. \"Isi petak ini dengan 1 sampai 9 sehingga setiap baris, kolom, dan diagonal berjumlah sama.\" Beberapa bilangan sudah ada. Berapakah A, B, dan C?",
- "p2S1|explore.img.alt": "Di selasar gedung rusun pada malam hari, kakek Hendra menunjuk ke atas, ke sebuah lampion kertas bundar bergambar petak 3 kali 3, dengan kue bulan dan teh di meja kecil dan bulan purnama di langit.",
+ "p2S1|explore.img.alt": "Di teras rumah beratap merah pada malam hari, Hendra dan kakeknya menatap sebuah lampion kertas bundar bergambar petak 3 kali 3, dengan kue bulan dan teh di meja kecil dan bulan purnama di langit.",
  "p2S1|explore.steps.0.text": "Pertama, aku harus tahu jumlah ajaibnya.",
  "p2S1|explore.steps.1.text": "Cari satu garis yang lengkap. Diagonal 8, 5, 2 berjumlah <b>15</b>. Jadi setiap garis harus berjumlah 15.",
  "p2S1|explore.steps.2.text": "Baris atas: 8 + A + 6 = 15, jadi A = <b>1</b>.",

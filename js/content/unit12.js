@@ -293,8 +293,8 @@ const t26 = {
   img: { src: 'img/p4/t26-banner-id.webp', alt: 'Pigeons flutter round a wooden pigeon house (pagupon) on a pole in a Javanese village yard.' },
   art: bannerArt,
   explore: {
-    setup: 'On the 9th floor of a block of flats (rusun) in Surabaya, Made and Sari are waiting for the lift. Pillars split the corridor railing into <b>3 sections</b>, A, B and C, and pigeons like to rest there. (Remember: feeding pigeons is not allowed!)',
-    img: { src: 'img/p4/t26-explore.webp', alt: 'Made and Sari waiting for the lift on a high floor while pigeons perch on the railing' },
+    setup: 'At a railway station in Surabaya, Made and Sari are waiting on the footbridge for their train. Posts split the railing into <b>3 sections</b>, A, B and C, and pigeons like to rest there. (Remember: feeding pigeons is not allowed!)',
+    img: { src: 'img/p4/t26-explore-id.webp', alt: 'Made and Sari waiting for their train on a station footbridge while pigeons perch on the railing' },
     art: exploreArt,
     steps: [
       { who: 'arjun', mood: 'think', text: 'Look, <b>4</b> pigeons have landed on the railing, and two of them are squeezed into section C. Was that just bad luck for them?' },

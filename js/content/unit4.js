@@ -92,9 +92,11 @@ function bucket(x, y, c = '#4aa8ff') { return `<path d="M${x} ${y} h34 l-5 34 h-
 
 /* ---------- t10 helpers ---------- */
 function block(x, y, c = '#ffe3b3', s = 1) {
-  return `<g transform="translate(${x} ${y}) scale(${s})"><rect x="-15" y="-46" width="30" height="46" rx="3" fill="${c}" ${S} stroke-width="2.4"/>
-    ${[0, 1, 2].map(r => `<rect x="-10" y="${-40 + r * 12}" width="7" height="6" fill="#8fc8ff"/><rect x="3" y="${-40 + r * 12}" width="7" height="6" fill="#8fc8ff"/>`).join('')}
-    <rect x="-17" y="-50" width="34" height="7" rx="2" fill="#fff" ${S} stroke-width="2"/></g>`;
+  return `<g transform="translate(${x} ${y}) scale(${s})">
+    <rect x="-17" y="-28" width="34" height="28" fill="${c}" ${S} stroke-width="2.6"/>
+    <path d="M-24 -27 L0 -48 L24 -27z" fill="#d9694a" ${S} stroke-width="2.6" stroke-linejoin="round"/>
+    <rect x="-12" y="-17" width="10" height="17" fill="#8a5a34" ${S} stroke-width="1.8"/>
+    <rect x="3" y="-19" width="9" height="9" fill="#cfe8ff" ${S} stroke-width="1.8"/></g>`;
 }
 function busStop(x, y, s = 1) {
   return `<g transform="translate(${x} ${y}) scale(${s})"><line x1="0" y1="0" x2="0" y2="-52" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>
@@ -266,12 +268,12 @@ const t10 = {
   art: () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" fill="#e9f7ff"/>
     ${A.cloud(20, 18, .8)}${A.cloud(250, 12, .65)}
     <path d="M0 130 h360 v70 q0 20 -20 20 h-320 q-20 0 -20 -20z" fill="#9edcaa"/>
-    ${A.hdb(26, 52, 58, 88, '#ffe3b3', 5)}${A.hdb(150, 40, 60, 100, '#cdeee0', 6)}${A.hdb(282, 60, 56, 80, '#ffd2cc', 5)}
+    ${block(55, 146, '#ffe3b3', 1.5)}${block(168, 146, '#cdeee0', 1.5)}${block(310, 146, '#ffd2cc', 1.5)}
     <rect x="10" y="150" width="340" height="28" rx="14" fill="#c9cfdc" ${S}/><line x1="24" y1="164" x2="336" y2="164" stroke="#fff" stroke-width="3" stroke-dasharray="14 10"/>
     ${busStop(206, 150, 1)}
     <circle cx="55" cy="164" r="6" fill="${INK}"/><circle cx="180" cy="164" r="6" fill="${INK}"/><circle cx="310" cy="164" r="6" fill="${INK}"/>
     <text x="236" y="98" ${HF} font-size="30" fill="#ff6b5b">?</text>
-    <text x="180" y="206" text-anchor="middle" ${HF} font-size="18" fill="${INK}">Where is the best spot?</text>`, 'Three blocks of flats along a road and a bus stop with a question mark'),
+    <text x="180" y="206" text-anchor="middle" ${HF} font-size="18" fill="${INK}">Where is the best spot?</text>`, 'Three kampung alleys along a road and a bus stop with a question mark'),
   explore: {
     setup: 'Made, Rina and Hendra live along the same straight road, Jalan Melati. They want to meet at one spot and then walk to the community library together. Where should they meet so that their <b>total</b> walking distance is the least?',
     img: { src: 'img/p4/t10-explore-id.webp', alt: 'Made, Rina and Hendra walk along Jalan Melati towards the community library, carrying books.' },
@@ -295,25 +297,25 @@ const t10 = {
       { who: 'aisyah', text: 'Now I join them! I live at the 900 m mark. With 4 people there are <b>two</b> middle people: Rina and Hendra.',
         art: () => road([{ p: 0, name: 'Made' }, { p: 200, name: 'Rina' }, { p: 700, name: 'Hendra' }, { p: 900, name: 'Sari' }], 900, { W: 430, range: [200, 700], label: 'Four friends; the best meeting spots are between Rina and Hendra' }) },
       { who: 'leo', text: 'Pair up from the outside. Made and Sari always walk 900 m together; Rina and Hendra always walk 500 m together. So <b>any</b> spot in the green part gives the least total: 900 + 500 = <b>1400 m</b>.' },
-      { who: 'arjun', mood: 'think', text: 'And if 3 people live in the same block, I count it as 3 points. Find the <b>middle person</b>, not the middle of the road!' },
+      { who: 'arjun', mood: 'think', text: 'And if 3 people live in the same house, I count it as 3 points. Find the <b>middle person</b>, not the middle of the road!' },
     ],
   },
   keys: [
     { title: 'Odd number of points', text: 'Meet <b>at the middle point</b>. With 5 homes in a row, meet at the 3rd one.' },
     { title: 'Even number of points', text: 'Any spot <b>between the two middle points</b> (including them) gives the same least total.' },
     { title: 'Pair up from the outside', text: 'The two end people always walk the distance between them, as long as the meeting point is between them. Then pair the next two, and so on.' },
-    { title: 'Count people, not places', text: 'A block with 20 people counts as 20 points. Find the middle <b>person</b>, so the meeting point moves towards the bigger crowd.' },
+    { title: 'Count people, not places', text: 'An alley (gang) with 20 people counts as 20 points. Find the middle <b>person</b>, so the meeting point moves towards the bigger crowd.' },
   ],
   practice: [
-    { id: 'a', level: 1, type: 'mcq', prompt: 'Three blocks of flats stand along a straight road. The numbers show how far each block is from the start of the road. Where should a new bus stop go so that the <b>total</b> distance from the three blocks to the bus stop is the least?',
-      art: road([{ p: 0, name: 'Blk 12' }, { p: 300, name: 'Blk 15' }, { p: 800, name: 'Blk 20' }], 800, { label: 'Blk 12 at 0 m, Blk 15 at 300 m, Blk 20 at 800 m', maxw: 520 }),
-      options: ['At Blk 12', 'At Blk 15', 'At the 400 m mark (halfway between Blk 12 and Blk 20)', 'At Blk 20'], answer: 1,
-      hint: 'There are 3 blocks. Which one is in the middle?',
-      solution: ['With 3 points, the best place is the middle point.', 'Check: at Blk 15 the total is 300 + 0 + 500 = 800 m. At the 400 m mark it is 400 + 100 + 400 = 900 m.', 'The bus stop should be at <b>Blk 15</b>.'] },
-    { id: 'b', level: 1, type: 'blanks', prompt: 'Using the same three blocks (0 m, 300 m and 800 m), the bus stop is built at the best place. What is the least total distance from the three blocks to the bus stop?',
+    { id: 'a', level: 1, type: 'mcq', prompt: 'Three kampung alleys (gang) open onto a straight road. The numbers show how far each alley is from the start of the road. Where should a new bus stop go so that the <b>total</b> distance from the three alleys to the bus stop is the least?',
+      art: road([{ p: 0, name: 'Gang 12' }, { p: 300, name: 'Gang 15' }, { p: 800, name: 'Gang 20' }], 800, { label: 'Gang 12 at 0 m, Gang 15 at 300 m, Gang 20 at 800 m', maxw: 520 }),
+      options: ['At Gang 12', 'At Gang 15', 'At the 400 m mark (halfway between Gang 12 and Gang 20)', 'At Gang 20'], answer: 1,
+      hint: 'There are 3 alleys. Which one is in the middle?',
+      solution: ['With 3 points, the best place is the middle point.', 'Check: at Gang 15 the total is 300 + 0 + 500 = 800 m. At the 400 m mark it is 400 + 100 + 400 = 900 m.', 'The bus stop should be at <b>Gang 15</b>.'] },
+    { id: 'b', level: 1, type: 'blanks', prompt: 'Using the same three alleys (0 m, 300 m and 800 m), the bus stop is built at the best place. What is the least total distance from the three alleys to the bus stop?',
       template: '{0} m', blanks: [{ answer: 800 }],
-      hint: 'Put the bus stop at Blk 15 and add the three distances.',
-      solution: ['Blk 12 to Blk 15: 300 m.', 'Blk 15 to the bus stop: 0 m.', 'Blk 20 to Blk 15: 800 − 300 = 500 m.', 'Total = 300 + 0 + 500 = <b>800 m</b>. It is the same as the distance between the two end blocks!'] },
+      hint: 'Put the bus stop at Gang 15 and add the three distances.',
+      solution: ['Gang 12 to Gang 15: 300 m.', 'Gang 15 to the bus stop: 0 m.', 'Gang 20 to Gang 15: 800 − 300 = 500 m.', 'Total = 300 + 0 + 500 = <b>800 m</b>. It is the same as the distance between the two end alleys!'] },
     { id: 'c', level: 1, type: 'mcq', prompt: 'Five friends live along a straight jogging path in the park. They want to meet at one place so that their <b>total</b> walking distance is the least. Where should they meet?',
       art: road([{ p: 0, name: 'Hafiz' }, { p: 100, name: 'Dewi' }, { p: 250, name: 'Ketut' }, { p: 600, name: 'Wulan' }, { p: 900, name: 'Lewis' }], 900, { icon: 'dot', label: 'Hafiz 0 m, Dewi 100 m, Ketut 250 m, Wulan 600 m, Lewis 900 m', maxw: 560 }),
       options: ['At Dewi\'s home', 'At Ketut\'s home', 'At the 370 m mark (the average of their positions)', 'At the 450 m mark (halfway between Hafiz and Lewis)'], answer: 1,
@@ -323,28 +325,28 @@ const t10 = {
       template: '{0} m', blanks: [{ answer: 1400 }],
       hint: 'Pair up from the outside: Hafiz with Lewis, Dewi with Wulan.',
       solution: ['Hafiz and Lewis walk 900 − 0 = 900 m altogether.', 'Dewi and Wulan walk 600 − 100 = 500 m altogether.', 'Ketut walks 0 m.', 'Total = 900 + 500 + 0 = <b>1400 m</b>.'] },
-    { id: 'e', level: 2, type: 'mcq', prompt: 'Four blocks are along a straight road. A new playground will be built on the road so that the total distance from the four blocks is the least. Which of these places are <b>best</b>?',
-      art: road([{ p: 0, name: 'Blk 401' }, { p: 200, name: 'Blk 405' }, { p: 500, name: 'Blk 409' }, { p: 1000, name: 'Blk 413' }], 1000, { label: 'Blk 401 at 0 m, Blk 405 at 200 m, Blk 409 at 500 m, Blk 413 at 1000 m', maxw: 560 }),
-      options: ['At Blk 405 (200 m)', 'At the 350 m mark', 'At Blk 409 (500 m)', 'At the 100 m mark', 'At the 750 m mark'], answer: [0, 1, 2],
-      hint: 'With 4 blocks there are two middle blocks. What happens to the total anywhere between them?',
-      solution: ['The two middle blocks are Blk 405 (200 m) and Blk 409 (500 m).', 'Anywhere from 200 m to 500 m: the end blocks walk 1000 m together and the middle blocks walk 300 m together. Total = 1300 m.', 'At the 100 m mark: 100 + 100 + 400 + 900 = 1500 m. At the 750 m mark: 750 + 550 + 250 + 250 = 1800 m. Both are more.', 'Best: <b>Blk 405, the 350 m mark and Blk 409</b>.'] },
-    { id: 'f', level: 2, type: 'mcq', prompt: 'Pupils from four blocks along a straight road take the same school bus. The purple labels show how many pupils live in each block. Where should the bus pick them up so that the total walking distance of <b>all the pupils</b> is the least?',
-      art: road([{ p: 0, name: 'Blk A', n: '15' }, { p: 300, name: 'Blk B', n: '10' }, { p: 600, name: 'Blk C', n: '12' }, { p: 1000, name: 'Blk D', n: '20' }], 1000, { label: 'Blk A 15 pupils at 0 m, Blk B 10 at 300 m, Blk C 12 at 600 m, Blk D 20 at 1000 m', maxw: 560 }),
-      options: ['Blk A', 'Blk B', 'Blk C', 'Blk D'], answer: 2,
+    { id: 'e', level: 2, type: 'mcq', prompt: 'Four alleys (gang) open onto a straight road. A new playground will be built on the road so that the total distance from the four alleys is the least. Which of these places are <b>best</b>?',
+      art: road([{ p: 0, name: 'Gang 1' }, { p: 200, name: 'Gang 5' }, { p: 500, name: 'Gang 9' }, { p: 1000, name: 'Gang 13' }], 1000, { label: 'Gang 1 at 0 m, Gang 5 at 200 m, Gang 9 at 500 m, Gang 13 at 1000 m', maxw: 560 }),
+      options: ['At Gang 5 (200 m)', 'At the 350 m mark', 'At Gang 9 (500 m)', 'At the 100 m mark', 'At the 750 m mark'], answer: [0, 1, 2],
+      hint: 'With 4 alleys there are two middle alleys. What happens to the total anywhere between them?',
+      solution: ['The two middle alleys are Gang 5 (200 m) and Gang 9 (500 m).', 'Anywhere from 200 m to 500 m: the end alleys are 1000 m away together and the middle alleys are 300 m away together. Total = 1300 m.', 'At the 100 m mark: 100 + 100 + 400 + 900 = 1500 m. At the 750 m mark: 750 + 550 + 250 + 250 = 1800 m. Both are more.', 'Best: <b>Gang 5, the 350 m mark and Gang 9</b>.'] },
+    { id: 'f', level: 2, type: 'mcq', prompt: 'Pupils from four alleys (gang) along a straight road take the same school bus. The purple labels show how many pupils live in each alley. Where should the bus pick them up so that the total walking distance of <b>all the pupils</b> is the least?',
+      art: road([{ p: 0, name: 'Gang A', n: '15' }, { p: 300, name: 'Gang B', n: '10' }, { p: 600, name: 'Gang C', n: '12' }, { p: 1000, name: 'Gang D', n: '20' }], 1000, { label: 'Gang A 15 pupils at 0 m, Gang B 10 at 300 m, Gang C 12 at 600 m, Gang D 20 at 1000 m', maxw: 560 }),
+      options: ['Gang A', 'Gang B', 'Gang C', 'Gang D'], answer: 2,
       hint: 'There are 57 pupils. Line them all up along the road. Where does the middle pupil (the 29th) live?',
-      solution: ['Total pupils = 15 + 10 + 12 + 20 = 57. The middle pupil is the 29th (28 on each side).', 'Counting from the left: Blk A has pupils 1–15, Blk B has 16–25, Blk C has 26–37, Blk D has 38–57.', 'The 29th pupil lives in Blk C, so the bus should stop at <b>Blk C</b>.', 'Blk D has the most pupils, but it is not the best choice. Count people, not blocks!'] },
-    { id: 'g', level: 3, type: 'blanks', prompt: 'In the last question, the bus stops at Blk C. Every pupil walks along the road to the bus. What is the total walking distance of all 57 pupils? Give your answer in <b>kilometres</b>.',
-      art: road([{ p: 0, name: 'Blk A', n: '15' }, { p: 300, name: 'Blk B', n: '10' }, { p: 600, name: 'Blk C', n: '12' }, { p: 1000, name: 'Blk D', n: '20' }], 1000, { stop: 600, label: 'The bus stops at Blk C', maxw: 560 }),
+      solution: ['Total pupils = 15 + 10 + 12 + 20 = 57. The middle pupil is the 29th (28 on each side).', 'Counting from the left: Gang A has pupils 1–15, Gang B has 16–25, Gang C has 26–37, Gang D has 38–57.', 'The 29th pupil lives in Gang C, so the bus should stop at <b>Gang C</b>.', 'Gang D has the most pupils, but it is not the best choice. Count people, not alleys!'] },
+    { id: 'g', level: 3, type: 'blanks', prompt: 'In the last question, the bus stops at Gang C. Every pupil walks along the road to the bus. What is the total walking distance of all 57 pupils? Give your answer in <b>kilometres</b>.',
+      art: road([{ p: 0, name: 'Gang A', n: '15' }, { p: 300, name: 'Gang B', n: '10' }, { p: 600, name: 'Gang C', n: '12' }, { p: 1000, name: 'Gang D', n: '20' }], 1000, { stop: 600, label: 'The bus stops at Gang C', maxw: 560 }),
       template: '{0} km', blanks: [{ answer: 20 }],
-      hint: 'Each pupil in Blk A walks 600 m. Multiply by the number of pupils in each block, add, then change metres to kilometres.',
-      solution: ['Blk A: 15 pupils × 600 m = 9000 m', 'Blk B: 10 pupils × 300 m = 3000 m', 'Blk C: 12 pupils × 0 m = 0 m', 'Blk D: 20 pupils × 400 m = 8000 m', 'Total = 9000 + 3000 + 8000 = 20 000 m = <b>20 km</b>.'] },
+      hint: 'Each pupil in Gang A walks 600 m. Multiply by the number of pupils in each alley, add, then change metres to kilometres.',
+      solution: ['Gang A: 15 pupils × 600 m = 9000 m', 'Gang B: 10 pupils × 300 m = 3000 m', 'Gang C: 12 pupils × 0 m = 0 m', 'Gang D: 20 pupils × 400 m = 8000 m', 'Total = 9000 + 3000 + 8000 = 20 000 m = <b>20 km</b>.'] },
     { id: 'h', level: 3, type: 'blanks', prompt: 'For a beach clean-up day at Parangtritis Beach, 12 volunteers stand at Posts 1 to 12 along a straight path. Neighbouring posts are <b>100 m</b> apart. Afterwards, they all walk along the path to one meeting point. What is the <b>least</b> total distance they walk altogether?',
       art: road(Array.from({ length: 12 }, (_, i) => ({ p: i * 100, name: String(i + 1), sub: '' })), 1100, { icon: 'dot', showM: false, gapLabel: [0, 100, '100 m'], label: 'Posts 1 to 12, each 100 m apart', maxw: 600 }),
       template: '{0} m', blanks: [{ answer: 3600 }],
       hint: '12 is even, so meet between the two middle posts. Pair up Post 1 with Post 12, Post 2 with Post 11, and so on.',
       solution: ['The two middle posts are Post 6 and Post 7. Meet anywhere from Post 6 to Post 7.', 'Pairs: Posts 1 and 12 are 1100 m apart; 2 and 11: 900 m; 3 and 10: 700 m; 4 and 9: 500 m; 5 and 8: 300 m; 6 and 7: 100 m.', 'Total = 1100 + 900 + 700 + 500 + 300 + 100 = <b>3600 m</b>.'] },
   ],
-  adult: 'Within Kurikulum Merdeka Fase B (Grades 3–4): Bilangan (adding and subtracting whole numbers) and Pengukuran (lengths in standard units, m and km). The best meeting point on a line is the <b>median</b>, which Indonesian pupils meet formally only in SMP (Grade 7 onwards) statistics. Using it to minimise total distance is <b>Enrichment (HOTS)</b>. Common mistakes: choosing the halfway point between the two ends or the average position; in "weighted" problems, choosing the block with the most people instead of the middle person. Tip: list everyone in order along the road and count in to the middle from both ends.',
+  adult: 'Within Kurikulum Merdeka Fase B (Grades 3–4): Bilangan (adding and subtracting whole numbers) and Pengukuran (lengths in standard units, m and km). The best meeting point on a line is the <b>median</b>, which Indonesian pupils meet formally only in SMP (Grade 7 onwards) statistics. Using it to minimise total distance is <b>Enrichment (HOTS)</b>. Common mistakes: choosing the halfway point between the two ends or the average position; in "weighted" problems, choosing the alley with the most people instead of the middle person. Tip: list everyone in order along the road and count in to the middle from both ends.',
 };
 
 /* ===================== Topic 11 ===================== */
@@ -424,7 +426,7 @@ const t11 = {
       options: ['Nasi goreng', 'Bakso', 'Sate'], answer: 2,
       hint: 'Put a ✓ for Dewi and bakso first, and ✗ for everything else in that row and column. Then use Clue 1.',
       solution: ['Clue 2: Dewi likes bakso, so nobody else likes bakso, and Dewi does not like the others.', 'Ahmad does not like bakso (Dewi does) or sate (Clue 1), so Ahmad likes nasi goreng.', answerTbl({ Ahmad: 'nasi goreng', 'Felicia': 'sate', Dewi: 'bakso' }), 'The only food left for Felicia is <b>sate</b>.'] },
-    { id: 'b', level: 1, type: 'mcq', prompt: `A ball knocked over Tante Lina\'s flower pot in the lobby of their apartment block. One of Ketut, Nurul and Daniel kicked it.${says([['Ketut', 'Nurul kicked it.'], ['Nurul', 'Ketut is lying.'], ['Daniel', 'I didn\'t kick it.']])}Only <b>one</b> of them is telling the truth. Who kicked the ball?`,
+    { id: 'b', level: 1, type: 'mcq', prompt: `A ball knocked over Tante Lina\'s flower pot on the terrace of her house. One of Ketut, Nurul and Daniel kicked it.${says([['Ketut', 'Nurul kicked it.'], ['Nurul', 'Ketut is lying.'], ['Daniel', 'I didn\'t kick it.']])}Only <b>one</b> of them is telling the truth. Who kicked the ball?`,
       options: ['Ketut', 'Nurul', 'Daniel'], answer: 2,
       hint: 'Ketut and Nurul say opposite things, so exactly one of them tells the truth. What does that tell you about Daniel?',
       solution: ['Ketut and Nurul clash, so one of them tells the truth and the other lies.', 'Only one person tells the truth, so Daniel must be lying.', 'Daniel\'s "I didn\'t kick it" is false, so <b>Daniel</b> kicked the ball.', 'Check: Ketut\'s sentence is false, Nurul\'s is true, Daniel\'s is false. Exactly one is true ✓'] },

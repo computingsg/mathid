@@ -99,10 +99,10 @@ const t02 = {
       template: '{0} numbers', blanks: [{ answer: 7 }],
       hint: 'Factors come in pairs. When can a number have one factor without a partner? Think about 6 × 6 = 36.',
       solution: ['Factors pair up, so the count is odd only when one pair is a number times <b>itself</b> (a square number).', 'Square numbers from 1 to 50: 1, 4, 9, 16, 25, 36, 49.', 'So <b>7</b> numbers have an odd number of factors. (Check: 16 has 1, 2, 4, 8, 16, which is 5 factors.)'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'Made gives a clue about his apartment block number: "It is a 2-digit <b>odd</b> number greater than 30, and it has <b>exactly 3 factors</b>." What is his block number?',
-      template: 'Block {0}', blanks: [{ answer: 49 }],
+    { id: 'i', level: 3, type: 'blanks', prompt: 'Made gives a clue about his house number: "It is a 2-digit <b>odd</b> number greater than 30, and it has <b>exactly 3 factors</b>." What is his house number?',
+      template: 'House number {0}', blanks: [{ answer: 49 }],
       hint: 'A number with exactly 3 factors must be a square number (why?). Which square numbers have only 3 factors?',
-      solution: ['Exactly 3 factors is an odd number of factors, so the number must be a square.', 'A square like 36 has many factors, but the square of a <b>prime</b> has only three: 25 has 1, 5, 25 and 49 has 1, 7, 49.', 'Odd 2-digit squares of primes: 25 and 49. Greater than 30: Block <b>49</b>.'] },
+      solution: ['Exactly 3 factors is an odd number of factors, so the number must be a square.', 'A square like 36 has many factors, but the square of a <b>prime</b> has only three: 25 has 1, 5, 25 and 49 has 1, 7, 49.', 'Odd 2-digit squares of primes: 25 and 49. Greater than 30: number <b>49</b>.'] },
   ],
   adult: '<b>Kurikulum Merdeka link:</b> within Kurikulum Merdeka <b>Fase B</b> (Grades 3–4), Bilangan: multiples and factors, and the base for KPK and FPB in <b>Fase C</b> (Grades 5–6). Questions f, h and i (counting factors from a product, and square numbers having an odd number of factors) are <b>Enrichment (HOTS)</b>.<br><b>Common mistakes:</b> saying "4 is a factor" without saying of what; missing a factor because the search was not done in order; forgetting 1 and the number itself; thinking bigger numbers have more factors.<br><b>Tip:</b> the "stop when the pairs meet" rule means you only need to test divisors up to about the square root of the number. For 36, test up to 6.',
 };
@@ -296,10 +296,10 @@ const t04 = {
       template: 'a + b + c = {0}', blanks: [{ answer: 29 }],
       hint: 'List the pairs of primes that add up to 16, and the pairs that add up to 24. The number b must appear in both lists.',
       solution: ['Pairs of primes adding to 16: 3 + 13, 5 + 11.', 'Pairs of primes adding to 24: 5 + 19, 7 + 17, 11 + 13.', 'b must be the bigger number in the first pair and the smaller number in the second pair. Only <b>11</b> works: a = 5, b = 11, c = 13.', 'a + b + c = 5 + 11 + 13 = <b>29</b>'] },
-    { id: 'g', level: 2, type: 'blanks', prompt: 'Komo is delivering flyers to apartment blocks numbered <b>60 to 80</b>. He only visits blocks whose numbers are prime. How many blocks does he visit?',
-      template: '{0} blocks', blanks: [{ answer: 5 }],
+    { id: 'g', level: 2, type: 'blanks', prompt: 'Komo is delivering flyers to houses numbered <b>60 to 80</b> on a long kampung road. He only visits houses whose numbers are prime. How many houses does he visit?',
+      template: '{0} houses', blanks: [{ answer: 5 }],
       hint: 'Skip the even numbers and the numbers ending in 5. Then test the rest by dividing by 3 and 7.',
-      solution: ['Odd numbers from 60 to 80 not ending in 5: 61, 63, 67, 69, 71, 73, 77, 79.', 'Cross out multiples of 3 (63, 69) and of 7 (77).', 'Primes left: 61, 67, 71, 73, 79, which is <b>5</b> blocks.'] },
+      solution: ['Odd numbers from 60 to 80 not ending in 5: 61, 63, 67, 69, 71, 73, 77, 79.', 'Cross out multiples of 3 (63, 69) and of 7 (77).', 'Primes left: 61, 67, 71, 73, 79, which is <b>5</b> houses.'] },
     { id: 'h', level: 3, type: 'blanks', prompt: 'p and q are prime numbers, and 3 × p + 5 × q = 43. Find p and q.',
       template: 'p = {0} &nbsp; q = {1}', blanks: [{ answer: 11, label: 'p' }, { answer: 2, label: 'q' }],
       hint: '43 is odd. If p and q were both odd, 3 × p and 5 × q would both be odd, and odd + odd is even. So one of them must be 2.',
@@ -340,8 +340,8 @@ const t05 = {
   skills: ['Factor trees', 'Prime factors', 'Counting factors'],
   img: { src: 'img/p5/t05-banner.webp', alt: 'Pupils building a large paper factor tree in a school makerspace with their teacher' },
   explore: {
-    img: { src: 'img/p5/t05-explore.webp', alt: 'Three cousins of different ages at a birthday party on the ground floor of an apartment block' },
-    setup: 'At a family party on the ground floor of their apartment block, Cousin Farah says: "Our three ages multiplied together make <b>1001</b>. We are all older than 1." How old are the cousins?',
+    img: { src: 'img/p5/t05-explore-id.webp', alt: 'Three cousins of different ages at a family gathering on the veranda of their grandmother\'s house' },
+    setup: 'At the family arisan at Grandmother\'s house, Cousin Farah says: "Our three ages multiplied together make <b>1001</b>. We are all older than 1." How old are the cousins?',
     steps: [
       { who: 'arjun', mood: 'think', text: '1001 is big… where do I even start? Guessing will take forever.' },
       { who: 'leo', text: 'Break it into <b>prime factors</b>. Try the small primes one by one: 1001 is odd (not ÷ 2), its digits add to 2 (not ÷ 3), it does not end in 0 or 5 (not ÷ 5). Try 7: 1001 ÷ 7 = <b>143</b>. Then 143 ÷ 11 = <b>13</b>.', art: () => factorTree([1001, 7, [143, 11, 13]]) },
@@ -374,7 +374,7 @@ const t05 = {
       template: '{0} factors', blanks: [{ answer: 12 }],
       hint: '72 = 2 × 2 × 2 × 3 × 3. How many choices are there for the number of 2s, and for the number of 3s?',
       solution: ['72 = 2<sup>3</sup> × 3<sup>2</sup>.', 'A factor can use 0, 1, 2 or 3 twos (4 choices) and 0, 1 or 2 threes (3 choices).', '4 × 3 = <b>12</b> factors: 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, 72 ✓'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'Kevin\'s apartment unit number and the next unit number are two <b>consecutive</b> whole numbers whose product is <b>702</b>. What are the two numbers?',
+    { id: 'e', level: 2, type: 'blanks', prompt: 'The number of Kevin\'s family\'s kiosk at the market and the next kiosk\'s number are two <b>consecutive</b> whole numbers whose product is <b>702</b>. What are the two numbers?',
       template: '{0} and {1}', blanks: [{ answer: 26, label: 'smaller number' }, { answer: 27, label: 'larger number' }],
       hint: 'Factorise 702, then regroup the primes into two numbers that are 1 apart. They must be close to each other. What is 25 × 25?',
       solution: ['702 = 2 × 3 × 3 × 3 × 13.', 'The two numbers are close together, near 26 (since 26 × 26 = 676).', 'Group as 2 × 13 = 26 and 3 × 3 × 3 = 27.', 'The numbers are <b>26</b> and <b>27</b>.'] },
@@ -614,7 +614,7 @@ const t08 = {
   adult: '<b>Kurikulum Merdeka link:</b> "defined operations" are not in the Kurikulum Merdeka CP, but they practise <b>mixed operations</b> and finding unknowns in the four operations (<b>Fase C</b> Aljabar) and prepare children for <b>algebra</b> in SMP (Fase D), where letters stand for numbers. This topic is <b>Enrichment (HOTS)</b>, common in olympiad papers.<br><b>Common mistakes:</b> swapping a and b; ignoring brackets; forgetting the normal order of operations inside the rule.<br><b>Tip:</b> let children invent their own operation and test a friend. Checking whether a ' + STAR + ' b = b ' + STAR + ' a is a lovely early look at "commutative" rules.',
 };
 
-/* ===================== Story 1: Climbing the Block Stairs ===================== */
+/* ===================== Story 1: Climbing the Bromo Stairs ===================== */
 const stairs = n => { const f = [1, 1]; for (let i = 2; i <= n; i++) f[i] = f[i - 1] + f[i - 2]; return f[n]; };
 function _unusedStairsPic(paths) {
   // up to 4 steps, each path drawn as hops
@@ -630,13 +630,13 @@ function _unusedStairsPic(paths) {
 }
 const S1 = {
   id: 'p5S1',
-  title: 'Maths Story: Climbing the Block Stairs',
-  intro: 'Hendra climbs the stairs up from the ground floor of his apartment block every day, taking one or two steps at a time. How many different ways can he do it? The answer hides one of the most famous number patterns in the world!',
+  title: 'Maths Story: Climbing the Bromo Stairs',
+  intro: 'On a family trip to Mount Bromo in East Java, Hendra climbs the long stairway to the crater rim, taking one or two steps at a time. How many different ways can he do it? The answer hides one of the most famous number patterns in the world!',
   skills: ['Patterns', 'Counting ways', 'Fibonacci numbers'],
   img: { src: 'img/p5/s1-banner.webp', alt: 'Pupils and their teacher admiring the spiral pattern of a giant sunflower and pine cones in a glass-house garden' },
   explore: {
-    img: { src: 'img/p5/s1-explore.webp', alt: 'A boy climbing the stairs of an apartment block one or two steps at a time while a friend counts from the landing' },
-    setup: 'The lift at Block 128 of the rusun (flats) is under repair, so Hendra walks up. Each time, he climbs either <b>1 step</b> or <b>2 steps</b>. Sari wonders: "How many different ways can you climb a flight of <b>10 steps</b>?"',
+    img: { src: 'img/p5/s1-explore-id.webp', alt: 'Hendra climbing the stone stairway up Mount Bromo while Sari counts his steps from a resting place above' },
+    setup: 'The stairway up Bromo has places to rest along the way, so Hendra tackles it one short flight at a time. Each time, he climbs either <b>1 step</b> or <b>2 steps</b>. Sari wonders: "How many different ways can you climb a flight of <b>10 steps</b>?"',
     steps: [
       { who: 'weiming', mood: 'think', text: 'Ten steps is too many to list. Let me start small. 1 step: only (1). 2 steps: (1,1) or (2), which is 2 ways. 3 steps: (1,1,1), (1,2), (2,1): 3 ways.' },
       { who: 'aisyah', text: '4 steps: 1+1+1+1, 1+1+2, 1+2+1, 2+1+1, 2+2. That makes <b>5 ways</b>. So far it goes 1, 2, 3, 5…' },
@@ -666,7 +666,7 @@ const S1 = {
       options: ['21', '40', '89', '100', '144'], answer: [0, 2, 4],
       hint: 'List the Fibonacci numbers up to 150.',
       solution: '1, 1, 2, 3, 5, 8, 13, <b>21</b>, 34, 55, <b>89</b>, <b>144</b>. 40 and 100 are not in the list.' },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'The staircase to the rooftop garden has <b>12</b> steps. How many ways can Rina climb it, taking 1 or 2 steps at a time?',
+    { id: 'd', level: 2, type: 'blanks', prompt: 'The staircase to a viewpoint near Bromo has <b>12</b> steps. How many ways can Rina climb it, taking 1 or 2 steps at a time?',
       template: '{0} ways', blanks: [{ answer: 233 }],
       hint: '10 steps: 89 ways. 9 steps: 55 ways. Keep going.',
       solution: ['11 steps: 89 + 55 = 144', '12 steps: 144 + 89 = <b>233</b>'] },
@@ -682,7 +682,7 @@ const S1 = {
       template: '{0} ways', blanks: [{ answer: 24 }],
       hint: 'Now the last move can come from 1, 2 or 3 steps below. ways(1) = 1, ways(2) = 2, ways(3) = 4.',
       solution: ['ways(n) = ways(n − 1) + ways(n − 2) + ways(n − 3).', 'ways(1) = 1, ways(2) = 2, ways(3) = 4 (1+1+1, 1+2, 2+1, 3).', 'ways(4) = 4 + 2 + 1 = 7, ways(5) = 7 + 4 + 2 = 13, ways(6) = 13 + 7 + 4 = <b>24</b>'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'The stairs at Block 128 are broken at <b>step 5</b>: nobody may stand on it. Taking 1 or 2 steps at a time, how many ways can Hendra climb <b>10 steps</b>?',
+    { id: 'h', level: 3, type: 'blanks', prompt: 'One flight of stairs is broken at <b>step 5</b>: nobody may stand on it. Taking 1 or 2 steps at a time, how many ways can Hendra climb <b>10 steps</b>?',
       template: '{0} ways', blanks: [{ answer: 25 }],
       hint: 'He must jump from step 4 straight to step 6. Count the ways to reach step 4, then the ways from step 6 to step 10.',
       solution: ['To avoid step 5, he must step on 4 and then take a 2-step to 6.', 'Ways to reach step 4: 5. Ways from step 6 to step 10 (4 more steps): 5.', 'Total: 5 × 5 = <b>25</b>'] },
@@ -691,7 +691,7 @@ const S1 = {
       hint: 'The 11th Fibonacci number is 89.',
       solution: ['1 + 1 + 2 + 3 + 5 + 8 + 13 + 21 + 34 + 55 = <b>143</b>.', 'The 11th is 34 + 55 = 89, and the 12th is 55 + 89 = <b>144</b>.', 'The sum of the first n Fibonacci numbers is always 1 less than the (n + 2)th one!'] },
   ],
-  adult: '<b>About this story:</b> the Fibonacci sequence is usually introduced with a famous puzzle about rabbits from 13th-century Italy. Here children discover the same numbers on the stairs of an apartment block, through the key idea of thinking about the <b>last move</b> (a first taste of recursion). <b>Kurikulum Merdeka link:</b> number patterns (Aljabar, <b>Fase B–C</b>); recursive counting and the Fibonacci numbers are <b>Enrichment (HOTS)</b>.<br><b>Discussion:</b> ask children to find Fibonacci numbers in nature at Kebun Raya Bogor or a park near home: count the spirals on a pine cone or pineapple.',
+  adult: '<b>About this story:</b> the Fibonacci sequence is usually introduced with a famous puzzle about rabbits from 13th-century Italy. Here children discover the same numbers on the stairway up Mount Bromo, through the key idea of thinking about the <b>last move</b> (a first taste of recursion). <b>Kurikulum Merdeka link:</b> number patterns (Aljabar, <b>Fase B–C</b>); recursive counting and the Fibonacci numbers are <b>Enrichment (HOTS)</b>.<br><b>Discussion:</b> ask children to find Fibonacci numbers in nature at Kebun Raya Bogor or a park near home: count the spirals on a pine cone or pineapple.',
 };
 
 export default { p5t02: t02, p5t03: t03, p5t04: t04, p5t05: t05, p5t06: t06, p5t07: t07, p5t08: t08, p5S1: S1 };

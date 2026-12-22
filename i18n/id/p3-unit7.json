@@ -285,7 +285,7 @@
  "p3t21|practice.2.template": "{0} pot",
  "p3t21|practice.2.hint": "Pada lingkaran, benda = jarak.",
  "p3t21|practice.2.solution.0": "48 ÷ 4 = 12 jarak = <b>12</b> pot.",
- "p3t21|practice.3.prompt": "Hendra naik dari <b>lantai 1</b> ke <b>lantai 4</b> gedung apartemennya di Medan dalam <b>36 detik</b>. Dengan kecepatan yang sama, berapa lama ia naik dari lantai 1 ke <b>lantai 10</b>?",
+ "p3t21|practice.3.prompt": "Hendra naik dari <b>lantai 1</b> ke <b>lantai 4</b> sebuah gedung kantor di Medan dalam <b>36 detik</b>. Dengan kecepatan yang sama, berapa lama ia naik dari lantai 1 ke <b>lantai 10</b>?",
  "p3t21|practice.3.template": "{0} detik",
  "p3t21|practice.3.hint": "Lantai 1 ke 4 itu 3 kali naik tangga.",
  "p3t21|practice.3.solution.0": "3 kali naik tangga memerlukan 36 detik, jadi 1 kali naik memerlukan 12 detik.",

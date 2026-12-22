@@ -19,7 +19,7 @@ export const UNITS = [
       { id: 'p5t06', n: 6, title: 'Divisibility Detective' },
       { id: 'p5t07', n: 7, title: 'Decimal Shortcuts' },
       { id: 'p5t08', n: 8, title: 'Make-Your-Own Operations' },
-      { id: 'p5S1', n: 'Story', title: 'Maths Story: Climbing the Block Stairs', feature: true },
+      { id: 'p5S1', n: 'Story', title: 'Maths Story: Climbing the Bromo Stairs', feature: true },
     ] },
   { id: 3, part: 'A', title: 'Seeing Shapes', icon: 'geometry', color: '#7b61ff',
     topics: [
@@ -53,6 +53,7 @@ export const UNITS = [
   { id: 8, part: 'B', title: 'Use an Equation', icon: 'suppose', color: '#7b61ff',
     topics: [
       { id: 'p5t20', n: 20, title: 'Journey Problems with Equations' },
+      { id: 'p5L4', n: 'Life', title: 'Maths in Life: One Country, Three Clocks', feature: true },
       { id: 'p5t21', n: 21, title: 'Heads and Legs with Equations' },
       { id: 'p5S3', n: 'Story', title: 'Maths Story: Counting Across the River', feature: true },
     ] },

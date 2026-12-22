@@ -10,6 +10,7 @@ export const UNITS = [
     topics: [
       { id: 'p6t01', n: 1, title: 'Numbers Below Zero' },
       { id: 'p6S1', n: 'Story', title: 'Maths Story: The Quiz Bee Scoreboard', feature: true },
+      { id: 'p6L5', n: 'Life', title: 'Maths in Life: Weton, the 35-Day Birthday', feature: true },
     ] },
   { id: 2, part: 'A', title: 'Calculation Power', icon: 'calc', color: '#4aa8ff',
     topics: [
@@ -28,7 +29,7 @@ export const UNITS = [
       { id: 'p6t10', n: 10, title: 'Clever Circle Areas II' },
       { id: 'p6t11', n: 11, title: 'Surface Area of Cylinders and Cones' },
       { id: 'p6t12', n: 12, title: 'Volume of Cylinders and Cones' },
-      { id: 'p6L1', n: 'Life', title: 'Maths in Life: Sprinklers on the Rooftop Farm', feature: true },
+      { id: 'p6L1', n: 'Life', title: 'Maths in Life: Sprinklers on the Shallot Farm', feature: true },
     ] },
   { id: 4, part: 'A', title: 'Logical Thinking', icon: 'logic', color: '#f2a516',
     topics: [

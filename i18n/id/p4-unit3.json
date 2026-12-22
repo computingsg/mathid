@@ -147,12 +147,12 @@
  "t08|practice.8.solution.2": "Jalan pintas cerdas: 57° + 71° = 128°. Sudut luar di C sama dengan jumlah dua sudut dalam yang jauh darinya!",
  "t08|adult": "Pengayaan (HOTS): di luar Fase B. Topik ini dibangun dari Kurikulum Merdeka Fase C (Kelas 5–6), elemen Pengukuran: mengukur sudut. Jumlah sudut segitiga, sudut pada garis lurus, sudut di sekeliling titik, dan sudut bertolak belakang diajarkan di SMP (Kelas 7, Garis dan Sudut), sedangkan sudut jarum jam sama sekali tidak ada dalam Capaian Pembelajaran, jadi topik ini adalah <b>pengayaan</b> untuk Kelas 4. Kesalahan yang sering terjadi: membaca sudut yang lebih besar pada jam, menghitung satu sudut dua kali jika ada banyak sinar, dan lupa bahwa melipat tidak mengubah besar sudut. Tips: sobek ketiga sudut segitiga kertas bersama-sama untuk melihat mengapa jumlahnya 180°.",
  "L2|title": "Pengubinan yang Indah",
- "L2|intro": "Coba lihat lantai warung kopi, lobi apartemen, atau rumah tua. Ubin-ubinnya tersusun rapat sempurna, tanpa celah! Apa rahasianya? Semuanya tentang sudut.",
+ "L2|intro": "Coba lihat lantai warung kopi, jalan paving di taman, atau rumah tua. Ubin-ubinnya tersusun rapat sempurna, tanpa celah! Apa rahasianya? Semuanya tentang sudut.",
  "L2|skills.0": "Pola ubin",
  "L2|skills.1": "Sudut di sekeliling titik",
  "L2|skills.2": "Kehidupan nyata",
  "L2|img.alt": "Beranda rumah Jawa tua di Kotagede, Yogyakarta, dengan lantai tegel bermotif warna-warni dan tiang kayu jati berukir",
- "L2|explore.setup": "Sari mengunjungi rumah tua neneknya di Kotagede, Yogyakarta, yang lantainya memakai ubin <b>tegel</b> bermotif yang indah. Dalam perjalanan pulang, ia melihat bahwa lobi lantai dasar gedung apartemennya memakai ubin berbentuk <b>segi enam</b>.",
+ "L2|explore.setup": "Sari mengunjungi rumah tua neneknya di Kotagede, Yogyakarta, yang lantainya memakai ubin <b>tegel</b> bermotif yang indah. Dalam perjalanan pulang, ia melihat bahwa jalan di taman kota memakai paving berbentuk <b>segi enam</b>.",
  "L2|explore.img.alt": "Sari mengagumi ubin tegel bermotif di lantai rumah tua neneknya",
  "L2|explore.steps.0.text": "Ubin-ubin ini menutupi seluruh lantai. Tidak ada celah di antaranya dan tidak ada yang bertumpuk. Bagaimana bisa pas sekali?",
  "L2|explore.steps.1.text": "Pola bangun yang menutupi permukaan datar <b>tanpa celah dan tanpa tumpang tindih</b> disebut <b>pengubinan</b> (teselasi). Rahasianya ada di <b>pojok-pojoknya</b>. Lihat titik tempat ubin-ubin bertemu: pada ubin persegi, 4 pojok berukuran 90° bertemu di sana.",
@@ -187,7 +187,7 @@
  "L2|practice.1.solution.0": "Segitiga: 360° ÷ 60° = <b>6</b>",
  "L2|practice.1.solution.1": "Persegi: 360° ÷ 90° = <b>4</b>",
  "L2|practice.1.solution.2": "Segi enam: 360° ÷ 120° = <b>3</b>",
- "L2|practice.2.prompt": "Tiga ubin segi enam beraturan yang identik bertemu di satu titik pada lantai lobi apartemen. Carilah ∠<i>h</i>, besar satu pojok segi enam.",
+ "L2|practice.2.prompt": "Tiga paving segi enam beraturan yang identik bertemu di satu titik di jalan taman. Carilah ∠<i>h</i>, besar satu pojok segi enam.",
  "L2|practice.2.hint": "Ketiga sudut yang sama besar di titik itu membentuk satu putaran penuh.",
  "L2|practice.2.solution.0": "Ketiga pojok yang sama besar berjumlah 360°.",
  "L2|practice.3.prompt": "Setiap pojok segi lima beraturan besarnya 108°. Farah meletakkan 3 ubin segi lima di sekeliling satu titik. Berapa besar celahnya?",
@@ -221,5 +221,5 @@
  "L2|practice.8.solution.0": "Garis dari pusat ke 6 pojok membagi segi enam menjadi 6 segitiga sama sisi besar.",
  "L2|practice.8.solution.1": "Setiap sisi segitiga besar sepanjang 2 sisi kecil, jadi di dalamnya ada 4 segitiga kecil (3 menghadap ke satu arah, 1 ke arah sebaliknya).",
  "L2|practice.8.solution.2": "6 × 4 = <b>24</b> segitiga kecil.",
- "L2|adult": "Halaman \"Matematika dalam Kehidupan\" ini menghubungkan bangun, sudut, dan seni. Halaman ini memakai fakta bahwa sudut di sekeliling satu titik berjumlah 360° (diajarkan di SMP, Kelas 7, tidak ada dalam Capaian Pembelajaran SD), jadi termasuk <b>pengayaan</b> (HOTS) yang juga berkaitan dengan Kurikulum Merdeka Fase B (Kelas 3–4), elemen Geometri: sifat-sifat segi empat, segitiga, dan segi banyak serta menyusun bangun, dan elemen Pengukuran: luas dengan satuan baku utuh (soal 7). Ajak anak Anda mencari pengubinan di sekitar kita di Indonesia: lobi apartemen, lantai warung, tegel kunci kuno di Kotagede, Kota Lama Semarang, atau Lasem, motif batik kawung, dinding anyaman bambu, dan dinding stasiun MRT atau KRL. Proyek seru: gunting sebuah bentuk dari satu sisi persegi dan tempelkan di sisi seberangnya, lalu jiplak berulang-ulang untuk membuat pola ala Escher."
+ "L2|adult": "Halaman \"Matematika dalam Kehidupan\" ini menghubungkan bangun, sudut, dan seni. Halaman ini memakai fakta bahwa sudut di sekeliling satu titik berjumlah 360° (diajarkan di SMP, Kelas 7, tidak ada dalam Capaian Pembelajaran SD), jadi termasuk <b>pengayaan</b> (HOTS) yang juga berkaitan dengan Kurikulum Merdeka Fase B (Kelas 3–4), elemen Geometri: sifat-sifat segi empat, segitiga, dan segi banyak serta menyusun bangun, dan elemen Pengukuran: luas dengan satuan baku utuh (soal 7). Ajak anak Anda mencari pengubinan di sekitar kita di Indonesia: paving segi enam, lantai warung, tegel kunci kuno di Kotagede, Kota Lama Semarang, atau Lasem, motif batik kawung, dinding anyaman bambu, dan dinding stasiun MRT atau KRL. Proyek seru: gunting sebuah bentuk dari satu sisi persegi dan tempelkan di sisi seberangnya, lalu jiplak berulang-ulang untuk membuat pola ala Escher."
 }

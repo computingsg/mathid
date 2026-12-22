@@ -181,7 +181,7 @@ const t22 = {
   title: 'Trying Out Specific Numbers',
   intro: 'Some problems never tell you the total: "a tank", "a batch", "her money". The trick? <b>Suppose</b> a friendly number for it, and the problem becomes easy!',
   skills: ['Supposition', 'Common multiples', 'Rates'],
-  img: { src: 'img/p4/t22-banner.webp', alt: 'Neighbours folding paper stars on the ground floor of their block of flats, decorated for Independence Day (17 August)' },
+  img: { src: 'img/p4/t22-banner-id.webp', alt: 'Neighbours folding paper stars at the balai warga (community hall), decorated for Independence Day (17 August)' },
   art: () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" fill="#e9f7ff"/>
     <rect x="14" y="34" width="132" height="12" rx="5" fill="#b9c3d6" ${S} stroke-width="2.4"/><rect x="128" y="34" width="14" height="30" rx="4" fill="#b9c3d6" ${S} stroke-width="2.4"/>
     <rect x="216" y="34" width="54" height="12" rx="5" fill="#b9c3d6" ${S} stroke-width="2.4"/><rect x="216" y="34" width="14" height="30" rx="4" fill="#b9c3d6" ${S} stroke-width="2.4"/>
@@ -195,8 +195,8 @@ const t22 = {
     <g transform="rotate(6 312 132)"><rect x="268" y="92" width="88" height="82" rx="4" fill="#fff3b0" ${S} stroke-width="2.4"/>
       <text x="312" y="120" text-anchor="middle" ${HF} font-size="16" fill="#7b61ff">Suppose</text><text x="312" y="140" text-anchor="middle" ${HF} font-size="16" fill="#7b61ff">it holds</text><text x="312" y="162" text-anchor="middle" ${HF} font-size="20" fill="#d6453a">12 L!</text></g>`, 'Two taps filling a tank of unknown size, with a note saying suppose it holds 12 litres'),
   explore: {
-    setup: 'For 17 August (Independence Day), the neighbourhood association (RT) needs a batch of paper stars to decorate the ground floor of their block of flats (rusun). <b>Sari</b> can fold the whole batch by herself in <b>3 hours</b>. <b>Made</b> needs <b>6 hours</b>. Nobody has said how many stars are in the batch!',
-    img: { src: 'img/p4/t22-explore.webp', alt: 'Sari and Made folding red and white paper stars on the ground floor of their block of flats' },
+    setup: 'For 17 August (Independence Day), the neighbourhood association (RT) needs a batch of paper stars to decorate the lanes of their kampung. <b>Sari</b> can fold the whole batch by herself in <b>3 hours</b>. <b>Made</b> needs <b>6 hours</b>. Nobody has said how many stars are in the batch!',
+    img: { src: 'img/p4/t22-explore-id.webp', alt: 'Sari and Made folding red and white paper stars on the terrace of a kampung house' },
     svgArt: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#eef4fb"/>
       <rect x="0" y="0" width="340" height="40" rx="20" fill="#d9e3f2"/>
       <rect x="18" y="40" width="26" height="250" fill="#f3e3c8" ${S} stroke-width="2.4"/><rect x="296" y="40" width="26" height="250" fill="#f3e3c8" ${S} stroke-width="2.4"/>
@@ -258,16 +258,16 @@ const t22 = {
       options: ['the same as the original price', 'higher by [[f:1/25]] of the original price', 'lower by [[f:1/25]] of the original price', 'lower by [[f:1/5]] of the original price'], answer: 2,
       hint: 'Suppose the original price is Rp25,000 (divisible by 5, and the new price will be too). Work out the price after each change.',
       solution: ['Suppose the original price is Rp25,000.', 'Raise by [[f:1/5]]: [[f:1/5]] of Rp25,000 = Rp5,000, so the new price is Rp30,000.', 'Lower by [[f:1/5]]: [[f:1/5]] of Rp30,000 = Rp6,000, so the final price is Rp24,000.', 'The final price is Rp1,000 lower, and Rp1,000 is [[f:1/25]] of Rp25,000.', 'So it is <b>lower by [[f:1/25]] of the original price</b>. It is not the same, because the second [[f:1/5]] is taken from a <i>bigger</i> price.'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'Hafiz and Dewi paint a mural beside the playground of their flats for 17 August (Independence Day). Hafiz alone would take <b>6 days</b>. Dewi alone would take <b>9 days</b>. They take turns: Hafiz paints on Day 1, Dewi on Day 2, Hafiz on Day 3, and so on. On which day is the mural finished?',
+    { id: 'h', level: 3, type: 'blanks', prompt: 'Hafiz and Dewi paint a mural at the entrance to their kampung for 17 August (Independence Day). Hafiz alone would take <b>6 days</b>. Dewi alone would take <b>9 days</b>. They take turns: Hafiz paints on Day 1, Dewi on Day 2, Hafiz on Day 3, and so on. On which day is the mural finished?',
       template: 'On Day {0}', blanks: [{ answer: 7, size: 'sm' }],
       hint: 'Suppose the mural has 18 equal parts (18 is a multiple of 6 and 9). How many parts does each of them paint in a day?',
       solution: ['Suppose the mural has 18 parts. Hafiz paints 18 ÷ 6 = 3 parts a day; Dewi paints 18 ÷ 9 = 2 parts a day.', 'Every 2 days (Hafiz + Dewi), 3 + 2 = 5 parts are painted.',
         tbl(['Day', 'Painter', 'Parts done'], [['1', 'Hafiz', '3'], ['2', 'Dewi', '5'], ['3', 'Hafiz', '8'], ['4', 'Dewi', '10'], ['5', 'Hafiz', '13'], ['6', 'Dewi', '15'], [H('7'), H('Hafiz'), H('<b>18</b>')]], '', true),
         'After Day 6, 15 parts are done and 3 are left. Hafiz paints exactly 3 parts on Day 7.', 'The mural is finished on <b>Day 7</b>.'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'Pak Joko can paint the corridor of a block of flats (rusun) by himself in <b>6 hours</b>. When Pak Joko and Pak Ketut work together, they take <b>4 hours</b>. How long would <b>Pak Ketut</b> take to paint the corridor by himself?',
+    { id: 'i', level: 3, type: 'blanks', prompt: 'Pak Joko can paint the long wall of a school by himself in <b>6 hours</b>. When Pak Joko and Pak Ketut work together, they take <b>4 hours</b>. How long would <b>Pak Ketut</b> take to paint the wall by himself?',
       template: '{0} hours', blanks: [{ answer: 12 }],
-      hint: 'Suppose the corridor has 12 sections. How many sections does Pak Joko paint in 1 hour? How many do the two of them paint in 1 hour?',
-      solution: ['Suppose the corridor has 12 sections (12 is a multiple of 6 and 4).', 'Pak Joko paints 12 ÷ 6 = 2 sections an hour.', 'Together they paint 12 ÷ 4 = 3 sections an hour.', 'So Pak Ketut paints 3 − 2 = 1 section an hour.', 'By himself he needs 12 ÷ 1 = <b>12 hours</b>.'] },
+      hint: 'Suppose the wall has 12 sections. How many sections does Pak Joko paint in 1 hour? How many do the two of them paint in 1 hour?',
+      solution: ['Suppose the wall has 12 sections (12 is a multiple of 6 and 4).', 'Pak Joko paints 12 ÷ 6 = 2 sections an hour.', 'Together they paint 12 ÷ 4 = 3 sections an hour.', 'So Pak Ketut paints 3 − 2 = 1 section an hour.', 'By himself he needs 12 ÷ 1 = <b>12 hours</b>.'] },
   ],
   adult: 'Links to school work: Kurikulum Merdeka <b>Fase B</b> (Grades 3–4), Bilangan: the four operations, multiples and factors, and fractions of a quantity. Choosing a convenient number is a classic HOTS heuristic ("make a supposition", pengandaian) that pupils use later in Fase C (Grades 5–6) fraction, ratio and percentage problems. Work-rate and meeting problems are not in the Kurikulum Merdeka content for SD (speed is taught in SMP), so this topic is <b>Enrichment (HOTS): beyond Fase C</b>. Note that question 1 needs [[f:1/3]] + [[f:1/4]]; adding fractions with different denominators is Fase C (Grades 5–6) in Kurikulum Merdeka, and supposing Rp12,000 lets Grade 4 pupils solve it with whole numbers instead. Common mistakes: adding the times (3 h + 6 h) instead of the amounts done per hour; thinking "up by [[f:1/5]] then down by [[f:1/5]]" returns to the same price. Tip: ask your child to solve the problem twice with two different supposed numbers. Getting the same answer is a powerful check.',
 };

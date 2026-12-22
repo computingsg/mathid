@@ -121,7 +121,7 @@ const exploreArt = () => {
     ${kid('arjun', { x: 68, y: 150, s: .8, pose: 'think', mood: 'think' })}
     ${stickerSheet(150, 200, .9)}
     ${kid('aisyah', { x: 282, y: 198, s: .58, pose: 'wave', flip: true })}`,
-  'Made and Sari in the ground-floor lobby of a block of flats in front of a bank of letterboxes numbered 97 to 108, with a sheet of digit stickers');
+  'Made and Sari at a new market in front of a wall of kiosk number plates from 97 to 108, with a sheet of digit stickers');
 };
 
 const t23 = {
@@ -132,8 +132,8 @@ const t23 = {
   img: { src: 'img/p4/t23-banner-id.webp', alt: 'Children read on woven mats around a motorbike library (pustaka keliling) under a banyan tree.' },
   art: t23art,
   explore: {
-    setup: 'At a block of flats (rusun) in Surabaya, the ground-floor lobby has <b>128</b> new letterboxes, numbered 1 to 128. Pak Hasan from the RT (neighbourhood association) will number them with digit stickers, one sticker for each digit. So letterbox 7 needs 1 sticker, and letterbox 25 needs 2 stickers.',
-    img: { src: 'img/p4/t23-explore.webp', alt: 'Pak Hasan sticking labels on the letterboxes while Made and Sari watch' },
+    setup: 'At a rebuilt market (pasar) in Surabaya there are <b>128</b> new kiosks, numbered 1 to 128. Pak Hasan, the market manager, will number them with digit stickers, one sticker for each digit. So kiosk 7 needs 1 sticker, and kiosk 25 needs 2 stickers.',
+    img: { src: 'img/p4/t23-explore-id.webp', alt: 'Pak Hasan sticking labels on a row of new market kiosks while Made and Sari watch' },
     art: exploreArt,
     steps: [
       { who: 'arjun', mood: 'think', text: 'How many stickers must Pak Hasan buy? Do we have to write 1, 2, 3, … all the way to 128 and count every digit?' },
@@ -144,12 +144,12 @@ const t23 = {
         art: () => digitTable([['1–9', 9, 1, 9], ['10–99', 90, 2, 180], ['100–128', 29, 3, 87]], 276) },
       { who: 'chloe', mood: 'think', text: 'So Pak Hasan needs <b>276</b> stickers. But a sticker sheet has the same number of each digit, and I think the <b>1</b>s will run out first! How many 1s are needed?' },
       { who: 'leo', mood: 'teach', text: 'Split again, this time <b>by place</b>: count the 1s in the ones place, then the tens place, then the hundreds place, and add.',
-        art: () => `<table class="tbl" style="font-size:15px"><thead><tr><th style="padding:5px 8px">Place</th><th style="padding:5px 8px">Letterboxes</th><th style="padding:5px 8px">1s</th></tr></thead><tbody>
+        art: () => `<table class="tbl" style="font-size:15px"><thead><tr><th style="padding:5px 8px">Place</th><th style="padding:5px 8px">Kiosks</th><th style="padding:5px 8px">1s</th></tr></thead><tbody>
           <tr><td style="padding:5px 8px">ones</td><td style="padding:5px 8px">1, 11, 21, …, 121</td><td style="padding:5px 8px">13</td></tr>
           <tr><td style="padding:5px 8px">tens</td><td style="padding:5px 8px">10–19, 110–119</td><td style="padding:5px 8px">20</td></tr>
           <tr><td style="padding:5px 8px">hundreds</td><td style="padding:5px 8px">100–128</td><td style="padding:5px 8px">29</td></tr>
-          <tr><th colspan="2" style="padding:5px 8px">Total</th><td class="hl" style="padding:5px 8px"><b>62</b></td></tr></tbody></table><small>Letterbox 111 appears in all three rows. That is right: it needs three "1" stickers!</small>` },
-      { who: 'arjun', text: 'Now backwards! The block next door used <b>252</b> stickers. Letterboxes 1 to 99 use 9 + 180 = 189 of them. That leaves 252 − 189 = 63 stickers for 3-digit numbers, and 63 ÷ 3 = 21 letterboxes: 100 to 120. So that block has <b>120</b> letterboxes!' },
+          <tr><th colspan="2" style="padding:5px 8px">Total</th><td class="hl" style="padding:5px 8px"><b>62</b></td></tr></tbody></table><small>Kiosk 111 appears in all three rows. That is right: it needs three "1" stickers!</small>` },
+      { who: 'arjun', text: 'Now backwards! The market across the river used <b>252</b> stickers. Kiosks 1 to 99 use 9 + 180 = 189 of them. That leaves 252 − 189 = 63 stickers for 3-digit numbers, and 63 ÷ 3 = 21 kiosks: 100 to 120. So that market has <b>120</b> kiosks!' },
     ],
   },
   keys: [

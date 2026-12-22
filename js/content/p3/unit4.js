@@ -32,7 +32,7 @@ const t08 = {
   skills: ['Slide sides to make a rectangle', 'Watch out for notches', 'Swap lengths into one unit'],
   img: { src: 'img/p3/t08-banner-id.webp', alt: 'Villagers and two pupils put up a low woven bamboo fence round a vegetable garden, holding a long strip along one edge.' },
   explore: {
-    setup: 'The Rukun Tetangga (neighbourhood association) holds a gotong royong (community work day) to fence a stair-shaped garden plot beside Hendra\'s rusun (block of flats) in Surabaya. The plot is <b>9 m</b> long along the bottom and <b>6 m</b> tall on the left, with three equal steps. How much fencing goes all the way round?',
+    setup: 'The Rukun Tetangga (neighbourhood association) holds a gotong royong (community work day) to fence a stair-shaped garden plot beside the balai RW (community hall) in Hendra\'s kampung in Medan. The plot is <b>9 m</b> long along the bottom and <b>6 m</b> tall on the left, with three equal steps. How much fencing goes all the way round?',
     art: () => shape(STAIRS, { lab: [[0, '9 m'], [7, '6 m']], dash: [[[9, 2], [9, 6]], [[0, 6], [9, 6]]], label: 'A garden plot shaped like three steps, 9 m along the bottom and 6 m up the left side, with dashed lines showing the steps slid out to make a 9 m by 6 m rectangle' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'There are 8 sides and I only know 2 of them. Do I need to measure every step?' },
@@ -106,7 +106,7 @@ const t09 = {
   title: 'Clever Areas',
   intro: 'To find the area of an odd-shaped figure, <b>fill in</b> the missing part to make a rectangle and take it away, or <b>cut</b> the shape into rectangles and add. When two shapes overlap, the overlap is in both, so it cancels out when you find the difference.',
   skills: ['Fill in, then take away', 'Cut up, then add', 'The overlap cancels out'],
-  img: { src: 'img/p3/t09-banner.webp', alt: 'Sari and her father laying wood-pattern vinyl planks in the living room of their flat, with the furniture pushed aside and a small storeroom door in the corner' },
+  img: { src: 'img/p3/t09-banner.webp', alt: 'Sari and her father laying wood-pattern vinyl planks in the living room of their home, with the furniture pushed aside and a small storeroom door in the corner' },
   explore: {
     setup: 'Sari\'s family is laying new vinyl in their living room. The room is <b>10 m by 6 m</b>, but a <b>3 m by 2 m</b> storeroom takes up one corner. How much floor needs vinyl?',
     art: () => rects([[0, 0, 10, 6, PEACH], [7, 4, 3, 2, '#e4e8f0', 'store']], { lab: [[[0, 0], [10, 0], '10 m'], [[0, 6], [0, 0], '6 m'], [[7, 6], [10, 6], '3 m', 1], [[7, 6], [7, 4], '2 m', -1]], label: 'A 10 m by 6 m living room with a 3 m by 2 m storeroom in its top right corner' }),

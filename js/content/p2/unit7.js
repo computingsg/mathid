@@ -107,8 +107,8 @@ const t18 = {
   skills: ['Flights = top − bottom', 'Time per flight', 'Work it out for any level'],
   img: { src: 'img/p2/t18-banner-id.webp', alt: 'Families climb the long stairway up Mount Bromo at sunrise, with horses waiting on the sea of sand below.' },
   explore: {
-    setup: 'The lift in Hendra\'s block of flats (rusun) in Medan is being repaired. He walks up from level <b>1</b> to level <b>4</b> in <b>6</b> minutes. He is bringing Grandma, who lives on level 7, her packet of nasi uduk for lunch. At the same speed, how long will it take him to walk from level 1 to level <b>7</b>?',
-    img: { src: 'img/p2/t18-explore.webp', alt: 'Hendra, hot and tired in his school uniform, checks his watch on the stair landing of his block of flats while sparrows sit on the ledge.' },
+    setup: 'The lift at the tall office building where Hendra\'s mother works in Medan is being repaired. He walks up from level <b>1</b> to level <b>4</b> in <b>6</b> minutes. He is bringing his mother, who works on level 7, a packet of nasi gurih for lunch. At the same speed, how long will it take him to walk from level 1 to level <b>7</b>?',
+    img: { src: 'img/p2/t18-explore-id.webp', alt: 'Hendra, hot and tired, checks his watch on the stair landing of an office building, a wrapped lunch in his hand and the red roofs of Medan outside the window.' },
     art: () => floors(7, { mark: [1, 4, 7], label: 'A staircase from level 1 to level 7: 3 flights to level 4 and 6 flights to level 7' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'Level 4 in 6 minutes… so each level takes 6 ÷ 4 minutes?' },
@@ -133,7 +133,7 @@ const t18 = {
       template: '{0} minutes', blanks: [{ answer: 10 }], hint: '5 flights.', solution: ['6 − 1 = 5 flights; 5 × 2 = <b>10</b> minutes.'] },
     { id: 'd', level: 2, type: 'blanks', prompt: 'Made walks from level 1 to level 3 in <b>4</b> minutes. How long will he take from level 1 to level 9?',
       template: '{0} minutes', blanks: [{ answer: 16 }], hint: 'Level 1 to 3 is 2 flights.', solution: ['2 flights in 4 minutes: 2 minutes per flight.', 'Level 1 to 9 is 8 flights: 8 × 2 = <b>16</b> minutes.'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'Rina lives on level <b>8</b>. Her friend lives on level <b>3</b>. Each flight has <b>12</b> steps. How many steps does Rina walk down to visit her friend?',
+    { id: 'e', level: 2, type: 'blanks', prompt: 'Rina\'s hotel room in Bandung is on level <b>8</b>. Breakfast is served on level <b>3</b>. Each flight has <b>12</b> steps. How many steps does Rina walk down to get to breakfast?',
       template: '{0} steps', blanks: [{ answer: 60 }], hint: '8 − 3 = 5 flights.', solution: ['5 × 12 = <b>60</b> steps.'] },
     { id: 'f', level: 2, type: 'blanks', prompt: 'From level 1, Hendra climbs <b>45</b> steps. Each flight has <b>15</b> steps. Which level is he on now?',
       template: 'level {0}', blanks: [{ answer: 4 }], hint: '45 ÷ 15 = 3 flights. Start counting from level 1.', solution: ['3 flights up from level 1 is level 1 + 3 = <b>level 4</b>.'] },

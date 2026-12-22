@@ -424,7 +424,7 @@ const t10 = {
   title: 'Clever Circle Areas II',
   intro: 'Some shaded areas look impossible until you move a piece, or notice that two shaded parts are equal. Then the answer falls out with almost no work.',
   skills: ['Equal shaded parts', 'Cut and move', 'Scaling circles'],
-  img: { src: 'img/p6/t10-banner.webp', alt: 'A curved lawn with two trees beside a rectangular flower bed in a kompleks perumahan (housing estate) garden, with residents walking on the path' },
+  img: { src: 'img/p6/t10-banner-id.webp', alt: 'A curved lawn with two trees beside a rectangular flower bed in a kompleks perumahan (housing estate) garden, with residents walking on the path' },
   explore: {
     setup: 'Made is planning the community garden. A quarter-circle lawn of radius <b>20 m</b> and a rectangular flower bed <b>20 m</b> long share one corner. The part of the lawn outside the bed has the <b>same area</b> as the part of the bed outside the lawn. How wide is the bed? (π = 3.14)',
     img: { src: 'img/p6/t10-explore.webp', alt: 'Made kneels with a clipboard plan beside a curved lawn and a roped-off rectangular flower bed while a resident waters plants' },
@@ -528,7 +528,7 @@ const t11 = {
       template: '{0} cm²', blanks: [{ answer: 471 }],
       hint: 'Curved surface + two circles.',
       solution: ['Curved: 2 × 3.14 × 5 × 10 = 314 cm²', 'Two circles: 2 × 3.14 × 5 × 5 = 157 cm²', 'Total = 314 + 157 = <b>471 cm²</b>'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'The city council (pemkot) repaints <b>6</b> round pillars on the ground floor of a block of flats. Each pillar has a diameter of <b>0.5 m</b> and a height of <b>3 m</b>. Only the curved sides are painted. What area is painted? (π = 3.14)',
+    { id: 'e', level: 2, type: 'blanks', prompt: 'The city council (pemkot) repaints <b>6</b> round pillars at the front of the balai kota (city hall). Each pillar has a diameter of <b>0.5 m</b> and a height of <b>3 m</b>. Only the curved sides are painted. What area is painted? (π = 3.14)',
       template: '{0} m²', blanks: [{ answer: 28.26 }],
       hint: 'Find the curved surface of one pillar first.',
       solution: ['One pillar: 3.14 × 0.5 × 3 = 4.71 m²', 'Six pillars: 6 × 4.71 = <b>28.26 m²</b>'] },
@@ -586,7 +586,7 @@ const t12 = {
       template: '{0} cm³', blanks: [{ answer: 94.2 }],
       hint: F(1, 3) + ' × base area × height.',
       solution: ['Base = 3.14 × 3 × 3 = 28.26 cm²', 'Volume = ' + F(1, 3) + ' × 28.26 × 10 = <b>94.2 cm³</b>'] },
-    { id: 'c', level: 2, type: 'blanks', prompt: 'A cylindrical water tank on the roof of a block of flats has a diameter of <b>2 m</b>. The water in it is <b>1.5 m</b> deep. How much water is in the tank? (π = 3.14)',
+    { id: 'c', level: 2, type: 'blanks', prompt: 'A village\'s cylindrical water tank (tandon) on a steel tower has a diameter of <b>2 m</b>. The water in it is <b>1.5 m</b> deep. How much water is in the tank? (π = 3.14)',
       template: '{0} m³ = {1} litres', blanks: [{ answer: 4.71, label: 'cubic metres' }, { answer: 4710, label: 'litres' }],
       hint: 'Radius = 1 m. Then 1 m³ = 1000 litres.',
       solution: ['Volume = 3.14 × 1 × 1 × 1.5 = <b>4.71 m³</b>', '4.71 × 1000 = <b>4710 litres</b>'] },
@@ -621,20 +621,20 @@ const t12 = {
 // ---------- L1 · Sprinklers on the rooftop farm ----------
 const L1 = {
   id: 'p6L1',
-  title: 'Sprinklers on the Rooftop Farm',
-  intro: 'In Indonesian cities, some vegetables now grow on rooftops, even on top of car parks! Each sprinkler waters a circle. Where should they go, and how much ground stays dry?',
+  title: 'Sprinklers on the Shallot Farm',
+  intro: 'Almost every Indonesian dish starts with bawang merah (shallots), and Brebes in Central Java is famous for growing them. Some farmers water them with sprinklers. Each sprinkler waters a circle. Where should they go, and how much ground stays dry?',
   skills: ['Circle areas in real life', 'Overlaps and gaps', 'Quarter circles at corners'],
-  img: { src: 'img/p6/l1-banner.webp', alt: 'Rows of raised vegetable beds with spinning sprinklers on top of a multi-storey car park among blocks of flats' },
+  img: { src: 'img/p6/l1-banner-id.webp', alt: 'Long green rows of shallots in Brebes with spinning sprinklers and farmers in wide hats' },
   explore: {
-    setup: 'A rooftop farm on top of a multi-storey car park is a <b>20 m</b> by <b>10 m</b> rectangle. Om Liem has two sprinklers that each water a circle of radius <b>5 m</b>. (π = 3.14)',
-    img: { src: 'img/p6/l1-explore.webp', alt: 'Om Liem in a straw hat adjusts a sprinkler between vegetable beds on a rooftop farm while Hendra and Sari watch' },
+    setup: 'A shallot farm in Brebes is a <b>20 m</b> by <b>10 m</b> rectangle. Pak Tarno has two sprinklers that each water a circle of radius <b>5 m</b>. (π = 3.14)',
+    img: { src: 'img/p6/l1-explore-id.webp', alt: 'Pak Tarno in a woven hat adjusts a sprinkler between rows of shallots while Hendra and Sari watch' },
     art: () => farm(20, 10, [[5, 5, 5], [15, 5, 5]], { label: 'A 20 m by 10 m rooftop farm with two sprinklers, each watering a circle of radius 5 m that fits inside one half of the farm' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'Where should the sprinklers go so that the circles stay on the farm and don\'t waste water?' },
       { who: 'leo', mood: 'teach', text: 'Split the farm into two 10 m squares. Put one sprinkler in the centre of each. Each circle of radius 5 m just touches the edges of its square.' },
       { who: 'aisyah', text: 'Each circle waters 3.14 × 5 × 5 = 78.5 m². Two of them: <b>157 m²</b>.' },
       { who: 'arjun', text: 'The farm is 20 × 10 = 200 m². So 200 − 157 = <b>43 m²</b> stays dry, in the corners and in the gap between the circles.' },
-      { who: 'chloe', mood: 'happy', text: 'Om Liem can plant hardy herbs like serai in the dry corners, or water them by hand.' },
+      { who: 'chloe', mood: 'happy', text: 'Pak Tarno can plant hardy herbs like serai in the dry corners, or water them by hand.' },
     ],
   },
   keys: [

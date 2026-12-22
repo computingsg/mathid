@@ -88,8 +88,8 @@ const t03 = {
   skills: ['Recurring decimals', 'Multiply and subtract', 'Simplest form'],
   img: { src: 'img/p6/t03-banner-id.webp', alt: 'Sari sits in a pendopo, delighted as a never-ending ribbon with a repeating batik pattern streams out of a little box.' },
   explore: {
-    setup: 'Sari is doing homework at the study corner in the ground-floor lobby of her block of flats (rusun) in Surabaya. She works out 3 ÷ 11 on her calculator and the screen shows <b>0.27272727…</b> The 27 repeats forever. We write it as ' + R('0.(27)') + ', with dots over the first and last digit of the repeating block.',
-    img: { src: 'img/p6/t03-explore.webp', alt: 'Sari and Made doing homework together at a stone table in a sunny ground-floor lobby, with worksheets and a calculator' },
+    setup: 'Sari is doing homework in the pendopo (open hall) of her kampung in Yogyakarta. She works out 3 ÷ 11 on her calculator and the screen shows <b>0.27272727…</b> The 27 repeats forever. We write it as ' + R('0.(27)') + ', with dots over the first and last digit of the repeating block.',
+    img: { src: 'img/p6/t03-explore-id.webp', alt: 'Sari and Made doing homework together at a low wooden table in a sunny pendopo, with worksheets and a calculator' },
     steps: [
       { who: 'aisyah', mood: 'think', text: 'If someone just showed me 0.272727…, could I find the fraction it came from?' },
       { who: 'leo', mood: 'teach', text: 'Yes! Call the number N. The repeating block "27" has <b>2 digits</b>, so multiply by 100 to shift the decimal point one whole block: N = 0.2727…, and 100 × N = 27.2727…' },
@@ -427,7 +427,7 @@ const S2 = {
       options: ['3, 4, 5', '5, 12, 13', '4, 5, 6', '8, 15, 17', '2, 3, 4'], answer: [0, 1, 3],
       hint: 'For each set, check whether the squares of the two smaller numbers add up to the square of the largest.',
       solution: ['9 + 16 = 25 ✓', '25 + 144 = 169 ✓', '16 + 25 = 41, but 6² = 36 ✗', '64 + 225 = 289 = 17² ✓', '4 + 9 = 13, but 4² = 16 ✗'] },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'A town council worker leans a <b>5 m</b> ladder against the wall of a block of flats. The foot of the ladder is <b>3 m</b> from the wall. How high up the wall does the ladder reach?',
+    { id: 'd', level: 2, type: 'blanks', prompt: 'A town council worker leans a <b>5 m</b> ladder against the wall of the balai kota (city hall). The foot of the ladder is <b>3 m</b> from the wall. How high up the wall does the ladder reach?',
       template: '{0} m', blanks: [{ answer: 4 }],
       hint: 'The wall and the ground make a right angle. The ladder is the hypotenuse.',
       solution: ['Ladder = hypotenuse = 5 m.', 'Height² = 5² − 3² = 25 − 9 = 16', 'Height = <b>4 m</b>'] },

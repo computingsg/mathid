@@ -19,9 +19,9 @@ const cz = {
   skills: ['Choosing a strategy', 'Spotting patterns', 'Checking'],
   img: { src: 'img/p5/cz-banner.webp', alt: 'Pupils climbing a colourful staircase towards a golden trophy' },
   explore: {
-    img: { src: 'img/p5/cz-explore.webp', alt: 'A girl in school uniform running up the steps to the lift lobby of a block of flats' },
+    img: { src: 'img/p5/cz-explore-id.webp', alt: 'Sari running up the stone steps of a pendopo, an open Javanese hall' },
     title: 'How to Tackle a Tough Problem',
-    setup: 'Sari climbs the <b>5</b> steps up to the lift lobby of her apartment in Yogyakarta. Each time she climbs <b>1</b> step or <b>2</b> steps. In how many different ways can she reach the top?',
+    setup: 'Sari climbs the <b>5</b> steps up to a pendopo (an open Javanese hall) in Yogyakarta, where she is learning to dance. Each time she climbs <b>1</b> step or <b>2</b> steps. In how many different ways can she reach the top?',
     art: () => stairs(5),
     steps: [
       { who: 'leo', text: '<b>1. Understand.</b> "1, 2, 2" and "2, 2, 1" are different ways (the order matters). We need every possible order.' },
@@ -38,7 +38,7 @@ const cz = {
     { title: 'Check', text: 'Does the answer make sense? Test it in the story.' },
   ],
   practice: [
-    { id: 'a', level: 2, type: 'blanks', prompt: 'Sari\'s friend Lewis lives in an apartment block in Pontianak with <b>8</b> steps to the lift lobby. Climbing 1 or 2 steps at a time, in how many ways can he reach the top?',
+    { id: 'a', level: 2, type: 'blanks', prompt: 'Sari\'s friend Lewis lives in a rumah panggung (house on stilts) in Pontianak with <b>8</b> steps up to the front door. Climbing 1 or 2 steps at a time, in how many ways can he reach the top?',
       art: stairs(8), template: '{0} ways', blanks: [{ answer: 34 }],
       hint: 'Continue the pattern 1, 2, 3, 5, 8, …',
       solution: '1, 2, 3, 5, 8, 13, 21, <b>34</b> (each number is the sum of the two before).' },
