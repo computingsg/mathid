@@ -63,10 +63,10 @@ const t20 = {
   title: 'Queue Problems',
   intro: 'In a queue, being <b>5th from the front</b> means 4 people are in front of you. To count everyone, add the people in front, the people behind, and <b>yourself</b>. Drawing the queue stops you from counting someone twice or not at all.',
   skills: ['Draw the queue', 'Count yourself once', 'From the front and from the back'],
-  img: { src: 'img/p2/t20-banner-id.webp', alt: 'A queue at a soto stall in Solo: the cook ladles golden soup into bowls, and a becak is parked outside.' },
+  img: { src: 'img/p2/t20-banner-batik.webp', alt: 'A queue at a soto stall in Solo: the cook ladles golden soup into bowls, and a becak is parked outside.' },
   explore: {
     setup: 'Pupils queue at the school canteen and wait their turn. Rina is <b>6th from the front</b> and <b>4th from the back</b>. How many pupils are in the queue?',
-    img: { src: 'img/p2/t20-explore.webp', alt: 'In the school canteen Rina turns and waves while holding a tray, with classmates in the queue in front of her at the food counter and others behind her.' },
+    img: { src: 'img/p2/t20-explore-batik.webp', alt: 'In the school canteen Rina turns and waves while holding a tray, with classmates in the queue in front of her at the food counter and others behind her.' },
     art: () => queue(9, { hl: [6], label: 'A queue of 9 pupils; the 6th from the front, who is also 4th from the back, is highlighted' }),
     steps: [
       { who: 'arjun', mood: 'think', text: '6 + 4 = 10 pupils?' },
@@ -112,10 +112,10 @@ const t21 = {
   title: 'Sum and Times',
   intro: 'If one amount is <b>a few times</b> another, draw the smaller amount as <b>1 unit</b> and the bigger one as several units. The <b>total</b> (sum) is then a number of equal units. Find 1 unit first: <b>1 unit = total ÷ number of units</b>.',
   skills: ['Draw 1 unit', 'Count the units', 'Total ÷ units = 1 unit'],
-  img: { src: 'img/p2/t21-banner.webp', alt: 'Four pupils crowd round a classroom table covered in sticker sheets and an open sticker album, pointing and peeling off stickers.' },
+  img: { src: 'img/p2/t21-banner-batik.webp', alt: 'Four pupils crowd round a classroom table covered in sticker sheets and an open sticker album, pointing and peeling off stickers.' },
   explore: {
     setup: 'At recess, Made and Sari count their stickers. They have <b>24</b> stickers altogether. Made has <b>3 times</b> as many as Sari. How many stickers does each of them have?',
-    img: { src: 'img/p2/t21-explore.webp', alt: 'Made and Sari sit on a school bench comparing stickers: Made holds a big sticker book and Sari holds a small sticker sheet.' },
+    img: { src: 'img/p2/t21-explore-batik.webp', alt: 'Made and Sari sit on a school bench comparing stickers: Made holds a big sticker book and Sari holds a small sticker sheet.' },
     art: () => bars([{ name: 'Sari', segs: units(1) }, { name: 'Made', segs: units(3) }], { braces: [{ row: 1, from: 0, to: 9, text: '24 altogether' }], label: 'Bar model: Sari has 1 unit, Made has 3 units; together they have 24' }),
     steps: [
       { who: 'aisyah', mood: 'think', text: 'Made has more, but how much more?' },
@@ -162,10 +162,10 @@ const t22 = {
   title: 'Difference and Times',
   intro: 'If one amount is a few times another and you know the <b>difference</b>, draw units again. Bigger − smaller is a number of units: for "3 times", the difference is <b>3 − 1 = 2 units</b>. Find 1 unit: <b>difference ÷ (times − 1)</b>.',
   skills: ['Draw units', 'Difference in units', 'Difference ÷ units = 1 unit'],
-  img: { src: 'img/p2/t22-banner.webp', alt: 'In the reading corner, four pupils sit on beanbags comparing stacks of storybooks of different heights.' },
+  img: { src: 'img/p2/t22-banner-batik.webp', alt: 'In the reading corner, four pupils sit on beanbags comparing stacks of storybooks of different heights.' },
   explore: {
     setup: 'Rina has <b>4 times</b> as many storybooks as Hendra. She has <b>9 more</b> than he does. How many storybooks does each of them have?',
-    img: { src: 'img/p2/t22-explore.webp', alt: 'Rina raises her hand beside a tall stack of twelve storybooks while Hendra laughs next to his small stack of three.' },
+    img: { src: 'img/p2/t22-explore-batik.webp', alt: 'Rina raises her hand beside a tall stack of twelve storybooks while Hendra laughs next to his small stack of three.' },
     art: () => bars([{ name: 'Hendra', segs: units(1) }, { name: 'Rina', segs: units(4) }], { braces: [{ row: 1, from: 3, to: 12, text: '9 more' }], label: 'Bar model: Hendra 1 unit, Rina 4 units; the extra 3 units are 9' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'I don\'t know the total this time. Only the difference.' },
@@ -212,10 +212,10 @@ const S3 = {
   title: 'Crossing Every Bridge Once',
   intro: 'About 300 years ago, in the city of Königsberg, people tried to take a walk that crosses each of the city\'s <b>seven bridges</b> exactly <b>once</b>. Nobody could. The mathematician Leonhard Euler showed why: count how many bridges touch each piece of land. If <b>more than two</b> pieces of land have an <b>odd</b> number of bridges, the walk is impossible.',
   skills: ['Count bridges at each place', 'Odd and even', 'Plan a route'],
-  img: { src: 'img/p2/s3-banner.webp', alt: 'An old town by a lake, with two garden islands joined to the shores and to each other by seven stone bridges, and people strolling and boating.' },
+  img: { src: 'img/p2/s3-banner-batik.webp', alt: 'An old town by a lake, with two garden islands joined to the shores and to each other by seven stone bridges, and people strolling and boating.' },
   explore: {
     setup: 'On a family walk at Kebun Raya Bogor, Made looks at a map of one part of the park. There are four places, North, South, the Isle and East, joined by <b>7</b> bridges, just like old Königsberg. Can he cross every bridge exactly once?',
-    img: { src: 'img/p2/s3-explore.webp', alt: 'On a family walk at Kebun Raya Bogor, Made points at a park map board while his father points across a lotus lake to an island and its red wooden bridge.' },
+    img: { src: 'img/p2/s3-explore-batik.webp', alt: 'On a family walk at Kebun Raya Bogor, Made points at a park map board while his father points across a lotus lake to an island and its red wooden bridge.' },
     art: () => bridges(KB, [['N', 'I', 14], ['N', 'I', -14], ['S', 'I', 14], ['S', 'I', -14], ['I', 'E', 0], ['N', 'E', 0], ['S', 'E', 0]], { label: 'A map with four places: North, South, Isle and East. North and the Isle are joined by 2 bridges, South and the Isle by 2 bridges, and East is joined to the Isle, North and South by 1 bridge each.' }),
     steps: [
       { who: 'arjun', mood: 'think', text: 'I tried three times and always missed a bridge!' },
@@ -264,10 +264,10 @@ const L5 = {
   title: 'How Many Times Can You Fold Paper?',
   intro: 'Fold a sheet of paper in half and it is <b>2</b> layers thick. Fold again: <b>4</b>. Then <b>8</b>, <b>16</b>, <b>32</b>… The thickness <b>doubles</b> every time, so it grows very fast. Most people cannot fold a normal sheet more than about <b>7</b> times!',
   skills: ['Doubling', 'Count the folds', 'Very fast growth'],
-  img: { src: 'img/p2/l5-banner.webp', alt: 'Four pupils fold coloured paper in a craft lesson: a paper plane, a frog, a crane and a fox, with stacks of paper and scissors on the table.' },
+  img: { src: 'img/p2/l5-banner-batik.webp', alt: 'Four pupils fold coloured paper in a craft lesson: a paper plane, a frog, a crane and a fox, with stacks of paper and scissors on the table.' },
   explore: {
     setup: 'Hendra and Rina take turns folding a sheet of paper in half. After each fold they count the layers. It gets harder each time, but they keep trying. How many layers are there after <b>5</b> folds?',
-    img: { src: 'img/p2/l5-explore.webp', alt: 'Hendra and Rina press down a sheet of white paper folded many times on a round table, with coloured paper squares and a paper crane and boat nearby.' },
+    img: { src: 'img/p2/l5-explore-batik.webp', alt: 'Hendra and Rina press down a sheet of white paper folded many times on a round table, with coloured paper squares and a paper crane and boat nearby.' },
     steps: [
       { who: 'weiming', text: 'One fold: 2 layers. Two folds: 4 layers.' },
       { who: 'leo', mood: 'teach', text: 'Each fold puts one half on top of the other, so the layers <b>double</b>: 2, 4, 8, 16, <b>32</b>.' },

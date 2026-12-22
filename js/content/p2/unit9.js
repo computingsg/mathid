@@ -23,10 +23,10 @@ const t23 = {
   title: 'Half and Half Again',
   intro: 'When something is <b>halved</b> again and again and you only know the <b>end</b>, work <b>backwards</b>. The opposite of "take half away" is "<b>double</b>". The opposite of "give away 2 more" is "<b>add 2 back</b>". Undo the steps in the <b>reverse order</b>.',
   skills: ['Start from the end', 'Halve ↔ double', 'Undo in reverse order'],
-  img: { src: 'img/p2/t23-banner.webp', alt: 'A night market under string lights: a stallholder sells trays of colourful kue while a little girl points and her father holds a takeaway box, with satay grilling nearby.' },
+  img: { src: 'img/p2/t23-banner-batik.webp', alt: 'A night market under string lights: a stallholder sells trays of colourful kue while a little girl points and her father holds a takeaway box, with satay grilling nearby.' },
   explore: {
     setup: 'At the pasar malam (night market) in Solo, Mbah Sri sells <b>half</b> of her kue in the first hour. In the second hour she sells <b>half</b> of what is left. Now she has <b>4</b> kue. How many did she start with?',
-    img: { src: 'img/p2/t23-explore.webp', alt: 'At the pasar malam a smiling grandmother stands behind a tray with only four kue left, while Rina and Made look at them; bundles of rice dumplings sit nearby.' },
+    img: { src: 'img/p2/t23-explore-batik.webp', alt: 'At the pasar malam a smiling grandmother stands behind a tray with only four kue left, while Rina and Made look at them; bundles of rice dumplings sit nearby.' },
     art: () => flow([['sells half', '× 2'], ['sells half', '× 2']], 4, { label: 'Flow chart: a number, sell half, sell half again, gives 4; undo by doubling twice' }),
     steps: [
       { who: 'chloe', mood: 'think', text: 'Do I take half of 4? That gives 2… that can\'t be right, she had more at the start.' },
@@ -72,7 +72,7 @@ const t24 = {
   title: 'Fixing Mistakes in + and −',
   intro: 'If someone copies a number <b>wrongly</b>, their answer is wrong by the <b>same amount</b> as the number. If 68 is copied as 86, the number is 18 too big, so the sum is 18 too big. Find how much the mistake changed the answer, then <b>fix</b> it.',
   skills: ['How big was the mistake?', 'Fix the answer', 'Work backwards to the number'],
-  img: { src: 'img/p2/t24-banner.webp', alt: 'Two pupils at the front desk work in their exercise books with pencils and an eraser, while two classmates write at the desks behind them.' },
+  img: { src: 'img/p2/t24-banner-batik.webp', alt: 'Two pupils at the front desk work in their exercise books with pencils and an eraser, while two classmates write at the desks behind them.' },
   explore: {
     setup: 'Rina adds two numbers and gets <b>100</b>. When she checks her work, she sees that she copied <b>36</b> wrongly as <b>63</b>. She tells Pak Budi, her teacher, and sets out to fix it. What is the correct answer?',
     art: () => svg('0 0 340 220', `<rect x="20" y="14" width="300" height="192" rx="10" fill="#fff" stroke="${INK}" stroke-width="2.5"/>${[54, 94, 134, 174].map(y => `<line x1="34" y1="${y}" x2="306" y2="${y}" stroke="#cfe3ff" stroke-width="2"/>`).join('')}<line x1="60" y1="14" x2="60" y2="206" stroke="#ffb3a8" stroke-width="2"/>` + T(150, 84, '63 + ? = 100', { size: 26 }) + `<line x1="76" y1="88" x2="108" y2="62" stroke="#ff6b5b" stroke-width="4" stroke-linecap="round"/>` + T(92, 120, '36', { size: 22, fill: '#1a9e5a' }), 'An exercise book page: 63 + ? = 100, with 63 crossed out in red and the correct number 36 written underneath'),

@@ -157,7 +157,7 @@ const K3 = {
   title: 'Half and Quarter of a Martabak',
   intro: 'Sharing is fair when every part is the <b>same size</b>. Two equal parts are <b>halves</b>. Four equal parts are <b>quarters</b>.',
   skills: ['Equal parts', 'Half and quarter', 'Half of a group'],
-  img: { src: 'img/p2/k3-banner.webp', alt: 'A street seller cuts a thick sweet martabak on a night food cart while children watch' },
+  img: { src: 'img/p2/k3-banner-batik.webp', alt: 'A street seller cuts a thick sweet martabak on a night food cart while children watch' },
   explore: {
     setup: 'Om Liem sells <b>martabak manis</b>, a thick sweet pancake. Sari and Rina buy one to share. Then Hendra and Made come along. How can they share it fairly?',
     art: () => cakes([[[2, 2], [0]], [[1, 1, 1, 1], [0]]], 'One martabak cut into 2 equal parts and one cut into 4 equal parts'),
@@ -204,7 +204,7 @@ const K4 = {
   title: 'Measuring with Hands and Steps',
   intro: 'No ruler? No problem! A <b>jengkal</b> is a hand span, from your thumb to your little finger. People have measured with hands and steps for a very long time.',
   skills: ['Hand spans and steps', 'Longer and shorter', 'Heavier and lighter'],
-  img: { src: 'img/p2/k4-banner.webp', alt: 'A girl and her father measure a long wooden table with their hands outside a village house' },
+  img: { src: 'img/p2/k4-banner-batik.webp', alt: 'A girl and her father measure a long wooden table with their hands outside a village house' },
   explore: {
     setup: 'Sari and her father want to know how long the family table is. Sari measures it with her <b>jengkal</b>. Then her father does too.',
     art: () => ribbons([['Table', 8, '#ffb347']], 8, 'A table that is 8 equal units long'),

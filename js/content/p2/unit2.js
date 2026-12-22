@@ -42,10 +42,10 @@ const t02 = {
   title: 'Units of Length',
   intro: 'We measure short things in <b>centimetres</b> (cm) and long things in <b>metres</b> (m). <b>1 m = 100 cm</b>. A finger is about 1 cm wide; a big step is about 1 m. Always ask: does my answer make sense?',
   skills: ['Choose cm or m', '1 m = 100 cm', 'Check that it makes sense'],
-  img: { src: 'img/p2/t02-banner.webp', alt: 'Children in a classroom measuring things: two measure a desk with a ruler and two boys stretch a tape measure up a doorway.' },
+  img: { src: 'img/p2/t02-banner-batik.webp', alt: 'Children in a classroom measuring things: two measure a desk with a ruler and two boys stretch a tape measure up a doorway.' },
   explore: {
     setup: 'Made writes in his diary: "My pencil is <b>15 m</b> long and my classroom door is <b>2 cm</b> tall." Rina laughs. What has Made mixed up?',
-    img: { src: 'img/p2/t02-explore.webp', alt: 'Made writes carefully in his diary while Rina, beside him, laughs.' },
+    img: { src: 'img/p2/t02-explore-batik.webp', alt: 'Made writes carefully in his diary while Rina, beside him, laughs.' },
     art: () => ruler(15, 15, { name: 'pencil', label: 'A pencil lying along a ruler from 0 to 15 centimetres' }),
     steps: [
       { who: 'chloe', mood: 'happy', text: 'A pencil as long as 15 metres? That\'s longer than a bus!' },
@@ -102,10 +102,10 @@ const t03 = {
   title: 'Units of Mass',
   intro: 'We measure light things in <b>grams</b> (g) and heavy things in <b>kilograms</b> (kg). <b>1 kg = 1000 g</b>. On a balance, the heavier side goes <b>down</b>. If two things balance, they have the same mass, so you can <b>swap</b> one for the other.',
   skills: ['Choose g or kg', '1 kg = 1000 g', 'Swap things that balance'],
-  img: { src: 'img/p2/t03-banner.webp', alt: 'A smiling uncle behind a fruit stall with a pan balance, oranges, mangoes, papayas and pineapples.' },
+  img: { src: 'img/p2/t03-banner-batik.webp', alt: 'A smiling uncle behind a fruit stall with a pan balance, oranges, mangoes, papayas and pineapples.' },
   explore: {
     setup: 'At the pasar pagi (morning market) in Yogyakarta, Sari sees a balance. <b>3 oranges</b> balance <b>1 mango</b>, and <b>2 mangoes</b> balance <b>1 papaya</b>. How many oranges would balance the papaya?',
-    img: { src: 'img/p2/t03-explore.webp', alt: 'Sari watches a pan balance at a market stall: three oranges on one pan balance one mango on the other.' },
+    img: { src: 'img/p2/t03-explore-batik.webp', alt: 'Sari watches a pan balance at a market stall: three oranges on one pan balance one mango on the other.' },
     art: () => balance(many('orange', 3), many('mango', 1), { label: 'A balance with 3 oranges on the left and 1 mango on the right, level' }) + balance(many('mango', 2), many('papaya', 1), { label: 'A balance with 2 mangoes on the left and 1 papaya on the right, level' }),
     steps: [
       { who: 'aisyah', mood: 'think', text: 'There are no oranges next to the papaya. How can I tell?' },

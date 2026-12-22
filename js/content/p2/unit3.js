@@ -30,10 +30,10 @@ const t04 = {
   title: 'What × and ÷ Mean',
   intro: '<b>×</b> is a quick way to add <b>equal groups</b>: 4 groups of 3 is 3 + 3 + 3 + 3 = 4 × 3 = 12. <b>÷</b> undoes it. It can mean <b>sharing equally</b> (12 shared by 4 is 3 each) or <b>making groups</b> (how many 3s are in 12? 4).',
   skills: ['Equal groups', 'Rows and columns', 'Sharing and grouping'],
-  img: { src: 'img/p2/t04-banner.webp', alt: 'An auntie in her kitchen uses tongs to pack pastel (fried pastries) from a big basket into paper boxes.' },
+  img: { src: 'img/p2/t04-banner-batik.webp', alt: 'An auntie in her kitchen uses tongs to pack pastel (fried pastries) from a big basket into paper boxes.' },
   explore: {
     setup: 'Rina\'s aunt in Pontianak packs pastel (fried pastries) into boxes for her Christmas open house with the neighbours. There are <b>4</b> boxes and each box holds <b>3</b> pastel. How many pastel are there? Then the <b>12</b> pastel are shared equally by <b>4</b> children. How many does each child get?',
-    img: { src: 'img/p2/t04-explore.webp', alt: 'In a home decorated for Christmas, an auntie shares pastel onto plates while four excited children from the neighbourhood wait round the dining table.' },
+    img: { src: 'img/p2/t04-explore-batik.webp', alt: 'In a home decorated for Christmas, an auntie shares pastel onto plates while four excited children from the neighbourhood wait round the dining table.' },
     art: () => dots(4, 3, { label: '4 rows of 3 dots standing for 4 boxes of 3 pastel' }),
     steps: [
       { who: 'chloe', text: 'I can count them: 3, 6, 9, 12. That\'s 3 + 3 + 3 + 3.' },
@@ -91,10 +91,10 @@ const t05 = {
   title: 'Brackets Go First',
   intro: 'When a number sentence has more than one sign, follow the rules. Work out what is inside <b>brackets ( )</b> first. Then do <b>×</b> and <b>÷</b>, from left to right. Then do <b>+</b> and <b>−</b>, from left to right. Big <b>square brackets [ ]</b> go around round ones: do the round brackets first, then the square ones.',
   skills: ['Brackets first', '× and ÷ before + and −', 'Left to right'],
-  img: { src: 'img/p2/t05-banner.webp', alt: 'A girl points at a blank whiteboard while a puzzled boy scratches his head and classmates watch from their desks.' },
+  img: { src: 'img/p2/t05-banner-batik.webp', alt: 'A girl points at a blank whiteboard while a puzzled boy scratches his head and classmates watch from their desks.' },
   explore: {
     setup: 'Made and Rina both work out <b>20 − 4 × 3</b>. Made gets <b>48</b>. Rina gets <b>8</b>. Who is right?',
-    img: { src: 'img/p2/t05-explore.webp', alt: 'Made scratches his head over his workbook while Rina smiles and points at her own working on the next desk.' },
+    img: { src: 'img/p2/t05-explore-batik.webp', alt: 'Made scratches his head over his workbook while Rina smiles and points at her own working on the next desk.' },
     steps: [
       { who: 'arjun', mood: 'think', text: 'I went from left to right: 20 − 4 = 16, then 16 × 3 = 48.' },
       { who: 'leo', mood: 'teach', text: 'There\'s a rule: <b>× and ÷ go before + and −</b>. So first 4 × 3 = 12, then 20 − 12 = <b>8</b>. Rina is right.' },

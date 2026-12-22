@@ -50,10 +50,10 @@ const t06 = {
   title: 'Split and Make Tens',
   intro: 'Numbers that end in <b>0</b> are easy to add and subtract. So <b>split</b> a number into easy parts, or <b>round</b> it to a nearby ten or hundred and then fix the difference. For example, 98 is 100 − 2, so <b>438 + 98 = 438 + 100 − 2</b>.',
   skills: ['Split into hundreds, tens and ones', 'Round, then fix', 'Make tens'],
-  img: { src: 'img/p2/t06-banner.webp', alt: 'In a bright school library a man carries in a box of new books to the librarian while pupils read on beanbags.' },
+  img: { src: 'img/p2/t06-banner-batik.webp', alt: 'In a bright school library a man carries in a box of new books to the librarian while pupils read on beanbags.' },
   explore: {
     setup: 'The school library has <b>438</b> books. A parent donates <b>98</b> more. How many books are there now? Can you do it in your head?',
-    img: { src: 'img/p2/t06-explore.webp', alt: 'Hendra unpacks a box of new picture books while Sari puts them on the library shelf.' },
+    img: { src: 'img/p2/t06-explore-batik.webp', alt: 'Hendra unpacks a box of new picture books while Sari puts them on the library shelf.' },
     art: () => split(98, ['100', '− 2'], { label: '98 shown as 100 take away 2' }),
     steps: [
       { who: 'weiming', mood: 'think', text: '438 + 98… I need to carry twice. That\'s hard in my head.' },
@@ -107,10 +107,10 @@ const t07 = {
   title: 'How Multiplication Works',
   intro: 'To multiply a bigger number, <b>split</b> it into tens and ones, multiply each part, then <b>add</b>. For example, 14 × 3 = 10 × 3 + 4 × 3 = 30 + 12 = 42. This is how the written method works too.',
   skills: ['Split into tens and ones', 'Multiply each part', 'Add the parts'],
-  img: { src: 'img/p2/t07-banner-id.webp', alt: 'Farmers and children plant rice seedlings in neat rows on the terraces of Jatiluwih, Bali.' },
+  img: { src: 'img/p2/t07-banner-batik.webp', alt: 'Farmers and children plant rice seedlings in neat rows on the terraces of Jatiluwih, Bali.' },
   explore: {
     setup: 'Sari\'s class is going to Ragunan Zoo in Jakarta. <b>3</b> buses each carry <b>14</b> pupils. How many pupils are going? She only knows her tables up to 10 × 3.',
-    img: { src: 'img/p2/t07-explore.webp', alt: 'Sari, holding a clipboard, points along a line of eight pupils waiting beside the school buses.' },
+    img: { src: 'img/p2/t07-explore-batik.webp', alt: 'Sari, holding a clipboard, points along a line of pupils waiting beside the school buses.' },
     art: () => areaSplit(10, 4, 3, { label: 'A rectangle 14 wide and 3 tall split into a 10 by 3 part making 30 and a 4 by 3 part making 12' }),
     steps: [
       { who: 'aisyah', mood: 'think', text: '14 × 3 isn\'t in my tables. Do I have to add 14 + 14 + 14?' },
@@ -164,10 +164,10 @@ const t08 = {
   title: 'How Division Works',
   intro: 'To divide a bigger number, <b>split</b> it into parts that are easy to divide, divide each part, then <b>add</b> the answers. For example, 48 ÷ 2 = 40 ÷ 2 + 8 ÷ 2 = 20 + 4 = 24. Check by multiplying back: 24 × 2 = 48.',
   skills: ['Split into easy parts', 'Divide each part', 'Check by multiplying'],
-  img: { src: 'img/p2/t08-banner.webp', alt: 'Pupils in PE shirts skip with ropes on the school field while their PE teacher watches.' },
+  img: { src: 'img/p2/t08-banner-batik.webp', alt: 'Pupils in PE shirts skip with ropes on the school field.' },
   explore: {
     setup: '<b>2</b> classes share <b>48</b> skipping ropes equally for PE. How many ropes does each class get?',
-    img: { src: 'img/p2/t08-explore.webp', alt: 'In the school hall a girl hands out skipping ropes from a big basket to classmates while others start skipping.' },
+    img: { src: 'img/p2/t08-explore-batik.webp', alt: 'In the school hall a girl hands out skipping ropes from a big basket to classmates while others start skipping.' },
     art: () => split(48, ['40', '8'], { label: '48 split into 40 and 8' }),
     steps: [
       { who: 'chloe', mood: 'think', text: '48 ÷ 2 is bigger than my tables go. Hmm.' },
@@ -221,10 +221,10 @@ const S1 = {
   title: 'The Magic Square Lantern',
   intro: 'A <b>magic square</b> is a grid of numbers where every <b>row</b>, every <b>column</b> and both <b>diagonals</b> add up to the <b>same total</b>. People have loved them for more than 2000 years. In a 3 × 3 square using 1 to 9, the magic total is <b>15</b> and the middle number is <b>5</b>.',
   skills: ['Find the magic total', 'Fill in missing numbers', 'Check every line'],
-  img: { src: 'img/p2/s1-banner.webp', alt: 'A Mid-Autumn night street of shophouses hung with lanterns and a big glowing fish lantern; families stroll past a mooncake stall carrying rabbit and dragon lanterns.' },
+  img: { src: 'img/p2/s1-banner-batik.webp', alt: 'A Mid-Autumn night street of shophouses hung with lanterns and a big glowing fish lantern; families stroll past a mooncake stall carrying rabbit and dragon lanterns.' },
   explore: {
     setup: 'At the Mid-Autumn Festival (Festival Kue Bulan) in Medan, Hendra\'s grandpa hangs a lantern with a number puzzle on it. "Put 1 to 9 in the grid so that every row, column and diagonal adds up to the same number." Some numbers are already there. What are A, B and C?',
-    img: { src: 'img/p2/s1-explore-id.webp', alt: 'On the terrace of a red-roofed house at night, Hendra and his grandpa look up at a round paper lantern marked with a 3 by 3 grid of squares, with mooncakes and tea on a small table and a full moon above.' },
+    img: { src: 'img/p2/s1-explore-batik.webp', alt: 'On the terrace of a red-roofed house at night, Hendra and his grandpa look up at a round paper lantern marked with a 3 by 3 grid of squares, with mooncakes and tea on a small table and a full moon above.' },
     art: () => magic([8, 'A', 6, 3, 5, 'B', 4, 'C', 2], { label: 'A 3 by 3 magic square: top row 8, A, 6; middle row 3, 5, B; bottom row 4, C, 2' }),
     steps: [
       { who: 'chloe', mood: 'think', text: 'First I need to know the magic total.' },
@@ -286,10 +286,10 @@ const L1 = {
   title: 'Did Pak Ravi Really Earn Rp15,000?',
   intro: 'When someone buys and sells the same thing several times, it is easy to get muddled. The trick is to add up <b>all the money that came in</b> and take away <b>all the money that went out</b>. Then the answer is clear.',
   skills: ['Money in, money out', 'Count each trade', 'Check with a table'],
-  img: { src: 'img/p2/l1-banner.webp', alt: 'A busy weekend flea market under striped awnings: an old man shows a boy a wooden toy beside toy robots, and families browse old books, bowls and bicycles.' },
+  img: { src: 'img/p2/l1-banner-batik.webp', alt: 'A busy weekend flea market under striped awnings: an old man shows a boy a wooden toy beside toy robots, and families browse old books, bowls and bicycles.' },
   explore: {
     setup: 'At a weekend pasar loak (flea market) in Medan, Pak Ravi <b>buys</b> an old toy robot for <b>Rp30,000</b> and <b>sells</b> it for <b>Rp35,000</b>. Then he wants it back, so he <b>buys</b> it again for <b>Rp40,000</b> and finally <b>sells</b> it for <b>Rp45,000</b>. Pak Ravi says he earned Rp15,000. His wife, Bu Ravi, says he only earned Rp5,000. Who is right?',
-    img: { src: 'img/p2/l1-explore.webp', alt: 'At a flea-market stall Pak Ravi proudly holds up an old toy robot while Bu Ravi frowns over the notes in her hand and a boy looks up, puzzled.' },
+    img: { src: 'img/p2/l1-explore-batik.webp', alt: 'At a flea-market stall Pak Ravi proudly holds up an old toy robot while Bu Ravi frowns over the notes in her hand and a boy looks up, puzzled.' },
     art: () => trades([['buy', 30], ['sell', 35], ['buy', 40], ['sell', 45]], { label: 'Pak Ravi buys for Rp30,000, sells for Rp35,000, buys for Rp40,000, sells for Rp45,000' }),
     steps: [
       { who: 'arjun', mood: 'think', text: 'Pak Ravi thinks: Rp45,000 − Rp30,000 = Rp15,000. Bu Ravi thinks the first Rp5,000 was lost when he paid Rp40,000.' },

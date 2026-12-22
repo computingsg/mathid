@@ -14,7 +14,7 @@ const CZ = {
   explore: {
     title: 'Which Tool?',
     setup: 'Along one side of the covered walkway at an <b>MRT station</b> in Jakarta, there is a bench at <b>both ends</b> and a bench every <b>6 m</b>. There are <b>8</b> benches. Sari walks from the first bench to the last. Then she walks back to the <b>middle</b> of the walkway. How far does she walk altogether?',
-    img: { src: 'img/p2/cz-explore.webp', alt: 'Sari walks happily with her backpack along a covered walkway lined with benches beside an MRT station, as a train passes on the viaduct above.' },
+    img: { src: 'img/p2/cz-explore-batik.webp', alt: 'Sari walks happily with her backpack along a covered walkway lined with benches beside an MRT station, as a train passes on the viaduct above.' },
     art: () => treeRow(8, { ends: 'both', gapText: '6 m', label: '8 benches along a walkway with 7 gaps of 6 m' }),
     steps: [
       { who: 'leo', mood: 'teach', text: '1. Understand. We need the length of the walkway first, then add the walk back to the middle.' },

@@ -55,10 +55,10 @@ const t17 = {
   title: 'Planting Trees in a Row',
   intro: 'When things are placed along a line at equal distances, count the <b>gaps</b> first: gaps = length ÷ distance. If there is a tree at <b>both ends</b>, trees = gaps + 1. If there are <b>no</b> trees at the ends, trees = gaps − 1. Around a <b>circle</b>, trees = gaps.',
   skills: ['Count the gaps', 'Both ends: + 1', 'No ends: − 1'],
-  img: { src: 'img/p2/t17-banner-id.webp', alt: 'Villagers and children plant mangrove seedlings in a straight line along the coast, with painted fishing boats behind.' },
+  img: { src: 'img/p2/t17-banner-batik.webp', alt: 'Villagers and children plant mangrove seedlings in a straight line along the coast, with painted fishing boats behind.' },
   explore: {
     setup: 'Park workers plant trees along one side of a <b>20 m</b> path in the park of their kompleks perumahan (housing estate) in Semarang. There is a tree at <b>both ends</b>, and the trees are <b>5 m</b> apart. How many trees do they plant?',
-    img: { src: 'img/p2/t17-explore.webp', alt: 'A park worker digs a hole for a young tree while two children watch beside a measuring tape laid along the path, with three trees waiting to be planted.' },
+    img: { src: 'img/p2/t17-explore-batik.webp', alt: 'A park worker digs a hole for a young tree while two children watch beside a measuring tape laid along the path, with three trees waiting to be planted.' },
     art: () => treeRow(5, { ends: 'both', gapText: '5 m', label: '5 trees along a 20 m path with a tree at both ends and 4 gaps of 5 m' }),
     steps: [
       { who: 'arjun', mood: 'think', text: '20 ÷ 5 = 4, so 4 trees?' },
@@ -105,10 +105,10 @@ const t18 = {
   title: 'Climbing Stairs',
   intro: 'From level 1 to level 3, you climb <b>2</b> flights of stairs, not 3! The number of flights = top level − bottom level. Like the gaps between trees, the <b>flights</b> are what take time and steps.',
   skills: ['Flights = top − bottom', 'Time per flight', 'Work it out for any level'],
-  img: { src: 'img/p2/t18-banner-id.webp', alt: 'Families climb the long stairway up Mount Bromo at sunrise, with horses waiting on the sea of sand below.' },
+  img: { src: 'img/p2/t18-banner-batik.webp', alt: 'Families climb the long stairway up Mount Bromo at sunrise, with horses waiting on the sea of sand below.' },
   explore: {
     setup: 'The lift at the tall office building where Hendra\'s mother works in Medan is being repaired. He walks up from level <b>1</b> to level <b>4</b> in <b>6</b> minutes. He is bringing his mother, who works on level 7, a packet of nasi gurih for lunch. At the same speed, how long will it take him to walk from level 1 to level <b>7</b>?',
-    img: { src: 'img/p2/t18-explore-id.webp', alt: 'Hendra, hot and tired, checks his watch on the stair landing of an office building, a wrapped lunch in his hand and the red roofs of Medan outside the window.' },
+    img: { src: 'img/p2/t18-explore-batik.webp', alt: 'Hendra, hot and tired, checks his watch on the stair landing of an office building, a wrapped lunch in his hand and the red roofs of Medan outside the window.' },
     art: () => floors(7, { mark: [1, 4, 7], label: 'A staircase from level 1 to level 7: 3 flights to level 4 and 6 flights to level 7' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'Level 4 in 6 minutes… so each level takes 6 ÷ 4 minutes?' },
@@ -153,7 +153,7 @@ const t19 = {
   title: 'Cutting Logs',
   intro: 'Cutting a log <b>once</b> makes <b>2</b> pieces. Each extra cut adds one more piece, so <b>pieces = cuts + 1</b> and <b>cuts = pieces − 1</b>. If each cut takes the same time, the total time depends on the number of <b>cuts</b>.',
   skills: ['Pieces = cuts + 1', 'Time per cut', 'Draw the log'],
-  img: { src: 'img/p2/t19-banner.webp', alt: 'Young scouts set up camp among tents in a green park: one hammers in a tent peg, one carries firewood to a stone fire ring, and a stack of logs waits nearby.' },
+  img: { src: 'img/p2/t19-banner-batik.webp', alt: 'Young scouts set up camp among tents in a green park: one hammers in a tent peg, one carries firewood to a stone fire ring, and a stack of logs waits nearby.' },
   explore: {
     setup: 'For a school Pramuka (scouts) campfire, a scout leader saws a log into <b>4</b> pieces. Each cut takes <b>3</b> minutes. How long does she spend sawing?',
     img: { src: 'img/p2/t19-explore.webp', alt: 'At a campsite a woman scout leader saws a log on a sawhorse while Sari and Made, in scout uniforms, watch; three cut pieces lie on the ground.' },
@@ -201,10 +201,10 @@ const S2 = {
   title: 'Counting Oranges in 3s, 5s and 7s',
   intro: 'Nearly 1700 years ago, a Chinese maths book asked: "There are some things. Counting in 3s leaves 2. Counting in 5s leaves 3. Counting in 7s leaves 2. How many things?" You can solve it by <b>listing</b> the numbers that fit each clue and finding the <b>first</b> number on every list.',
   skills: ['Left over when grouping', 'List the numbers that fit', 'Find the number on every list'],
-  img: { src: 'img/p2/s2-banner.webp', alt: 'A family visits the grandparents at Imlek (Chinese New Year): the children offer mandarin oranges and receive angpao (red packets), with a bowl of oranges and festive snacks on the table.' },
+  img: { src: 'img/p2/s2-banner-batik.webp', alt: 'A family visits the grandparents at Imlek (Chinese New Year): the children offer mandarin oranges and receive angpao (red packets), with a bowl of oranges and festive snacks on the table.' },
   explore: {
     setup: 'Before Imlek (Chinese New Year), Hendra\'s grandmother in Medan packs mandarin oranges. "If I pack them in <b>3s</b>, <b>2</b> are left over. In <b>5s</b>, <b>3</b> are left over. In <b>7s</b>, <b>2</b> are left over. I have fewer than 50." How many oranges does she have?',
-    img: { src: 'img/p2/s2-explore.webp', alt: 'Hendra and his grandmother pack mandarin oranges from a big basket into red net bags, with small groups of oranges left on the table.' },
+    img: { src: 'img/p2/s2-explore-batik.webp', alt: 'Hendra and his grandmother pack mandarin oranges from a big basket into red net bags, with small groups of oranges left on the table.' },
     art: () => groupsOf(23, 5, { label: '23 oranges in groups of 5: 4 groups with 3 left over' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'Three clues at once! Where do I start?' },
