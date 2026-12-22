@@ -2,10 +2,21 @@
 // all questions, stories and art in this site are original and set in Indonesia.
 // Topic ids carry a "p6" prefix so they never clash with Grade 4 or Grade 5 topics (progress is stored by id).
 export const PARTS = [
+  { id: 'K', tag: 'Start here', title: 'Grade 6 Core', blurb: 'Begin with the main Grade 6 skills: big numbers, fractions, decimals, ratio, area, solids, maps, data and chance. The later parts go beyond primary school.', color: '#3dbb6b' },
   { id: 'A', title: 'Maths Abilities', blurb: 'Stretch your number sense, calculation power, spatial sense, logical thinking and modelling skills.', color: '#0f9d94' },
   { id: 'B', title: 'Maths Methods', blurb: 'Sharpen your methods: name the unknown, write equations and think about the extremes.', color: '#ff6b5b' },
 ];
 export const UNITS = [
+  { id: 0, part: 'K', kicker: 'Grade 6 Core', title: 'Core skills', icon: 'star', color: '#3dbb6b',
+    topics: [
+      { id: 'p6K1', n: 'Core', title: 'Big Numbers at the Port', feature: true },
+      { id: 'p6K2', n: 'Core', title: 'Fractions in the Rendang Kitchen', feature: true },
+      { id: 'p6K3', n: 'Core', title: 'One Decimal Place at the Long Jump', feature: true },
+      { id: 'p6K4', n: 'Core', title: 'Ratio in the Batik Dye Pot', feature: true },
+      { id: 'p6K5', n: 'Core', title: 'Floor Plan of a Joglo', feature: true },
+      { id: 'p6K6', n: 'Core', title: 'Boxes and Maps at the Harbour', feature: true },
+      { id: 'p6K7', n: 'Core', title: 'Data and Chance in the Rain City', feature: true },
+    ] },
   { id: 1, part: 'A', title: 'Number Sense', icon: 'number', color: '#0f9d94',
     topics: [
       { id: 'p6t01', n: 1, title: 'Numbers Below Zero' },

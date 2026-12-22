@@ -2,10 +2,19 @@
 // all questions, stories and art in this site are original and set in Indonesia.
 // Topic ids carry a "p2" prefix so they never clash with other levels (progress is stored by id).
 export const PARTS = [
+  { id: 'K', tag: 'Start here', title: 'Grade 2 Basics', blurb: 'Begin with these gentle pages: numbers to 100, adding and taking away to 20, halves and quarters, measuring and picture graphs. The later parts are harder puzzles.', color: '#3dbb6b' },
   { id: 'A', title: 'Maths Abilities', blurb: 'Build your number sense, sense of size, symbol sense, calculation power, shape sense, logical thinking and modelling skills.', color: '#0f9d94' },
   { id: 'B', title: 'Maths Methods', blurb: 'Learn two powerful methods: draw a diagram and work backwards.', color: '#ff6b5b' },
 ];
 export const UNITS = [
+  { id: 0, part: 'K', kicker: 'Grade 2 Basics', title: 'First steps', icon: 'star', color: '#3dbb6b',
+    topics: [
+      { id: 'p2K1', n: 'Core', title: 'Bundles of Ten', feature: true },
+      { id: 'p2K2', n: 'Core', title: 'Congklak Seeds: + and − to 20', feature: true },
+      { id: 'p2K3', n: 'Core', title: 'Half and Quarter of a Martabak', feature: true },
+      { id: 'p2K4', n: 'Core', title: 'Measuring with Hands and Steps', feature: true },
+      { id: 'p2K5', n: 'Core', title: 'Our Favourite Fruit Graph', feature: true },
+    ] },
   { id: 1, part: 'A', title: 'Number Sense', icon: 'number', color: '#0f9d94',
     topics: [{ id: 'p2t01', n: 1, title: 'Odd and Even Numbers' }] },
   { id: 2, part: 'A', title: 'Sense of Size', icon: 'bar', color: '#4aa8ff',

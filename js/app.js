@@ -95,8 +95,8 @@ async function route() {
 }
 window.addEventListener('hashchange', route);
 
-const FEAT = { Life: '🌏', Story: '📜', Method: '🔧', Explore: '🔭', Challenge: '★' };
-const FEAT_LABEL = { Life: tr('Maths in Life'), Story: tr('Maths Story'), Method: tr('Method'), Explore: tr('Investigation'), Challenge: tr('Challenge') };
+const FEAT = { Core: '🌱', Life: '🌏', Story: '📜', Method: '🔧', Explore: '🔭', Challenge: '★' };
+const FEAT_LABEL = { Core: tr('Curriculum Core'), Life: tr('Maths in Life'), Story: tr('Maths Story'), Method: tr('Method'), Explore: tr('Investigation'), Challenge: tr('Challenge') };
 const unitKicker = u => u.kicker || tr('Unit {0}', u.id);
 function topicLink(t) {
   const ready = !!TOPICS[t.id];
@@ -171,7 +171,7 @@ function renderHome() {
     <div>
       <h1>${tr(H.h[0])}<span>${tr(H.h[1])}</span></h1>
       <p>${tr(H.p)} ${tr('Check your answers straight away, get hints, and see worked solutions.')}</p>
-      ${first ? `<a class="btn coral" href="#/t/${first.id}">${tr('Start with Topic {0} →', first.feature ? 1 : first.n)}</a>` : ''}
+      ${first ? `<a class="btn coral" href="#/t/${first.id}">${first.n === 'Core' ? tr('Start here →') : tr('Start with Topic {0} →', first.feature ? 1 : first.n)}</a>` : ''}
       ${btnAdults('margin-left:6px')}
     </div>
     ${art}

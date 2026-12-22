@@ -22,12 +22,12 @@ problems that the CP does not name. **Beyond SD** = needs maths that Indonesia t
 | Site level | Fase | Topics | Core | Partly | Enrichment | Beyond SD |
 |---|---|---|---|---|---|---|
 | Grade 1 (`#/p1`) | A | 32 | 10 | 10 | 10 | 2 |
-| Grade 2 (`#/p2`) | A | 33 | 0 | 12 | 20 | 1 |
+| Grade 2 (`#/p2`) | A | 38 | 5 | 12 | 20 | 1 |
 | Grade 3 (`#/p3`) | B | 35 | 8 | 10 | 10 | 7 |
 | Grade 4 (`#/p4`) | B | 32 | 1 | 11 | 13 | 7 |
 | Grade 5 (`#/p5`) | C | 35 | 4 | 10 | 20 | 1 |
-| Grade 6 (`#/p6`) | C | 30 | 0 | 6 | 5 | 19 |
-| **Total** | | **197** | **23** | **59** | **78** | **37** |
+| Grade 6 (`#/p6`) | C | 37 | 7 | 6 | 5 | 19 |
+| **Total** | | **209** | **35** | **59** | **78** | **37** |
 
 So about 4 in 10 topics sit at least partly inside the CP for their grade, about 4 in 10 are HOTS enrichment, and about
 2 in 10 (mostly Grade 6) go beyond SD. That is by design for a problem-solving site, but it means **the site is a
@@ -44,8 +44,10 @@ The CP number ranges are much smaller than the Singapore-derived content:
 | Fase B (Grades 3–4) | numbers to 10 000; + and − to 1 000; × and ÷ to 100 | products and sums to 100 000, long multiplication and division |
 | Fase C (Grades 5–6) | numbers to 1 000 000; four operations to 100 000 | mostly within range |
 
-Grade 2 is the clearest case: almost every page needs × or ÷, which Indonesia starts in Fase B. A Grade 2 pupil in
-Indonesia will often be better served by the Grade 1 pages, and a Grade 3 pupil by Grade 2.
+Grade 2 is the clearest case: almost every page after the first section needs × or ÷, which Indonesia starts in Fase B.
+Since December 2026 Grade 2 opens with five gentle pages inside Fase A (**Grade 2 Basics**, `p2K1`–`p2K5`), and Grade 6
+opens with seven pages inside Fase C (**Grade 6 Core**, `p6K1`–`p6K7`). A Grade 2 pupil can do these and the Grade 1
+pages first; a Grade 3 pupil may find the rest of Grade 2 a good fit.
 
 ### 2. Topics taught later in Indonesia
 - **Fractions:** improper fractions and mixed numbers (site Grade 4) are Fase C. Fraction × fraction and ÷ by a fraction
@@ -90,6 +92,4 @@ and the bridges of Königsberg; binary numbers; Pick's rule.
 
 ## Suggestions for a later round
 1. Add a "Fase" filter or badge on the level pages so pupils can find pages that match their grade.
-2. Write a small set of genuinely Fase A pages (+ and − to 20 with pictures, halves and quarters) to fill the Grade 2 gap.
-3. Add Fase C decimal pages with one decimal place, and data pages with frequency tables.
-4. Have an Indonesian SD teacher review the Bahasa Indonesia wording and the realism of prices.
+2. Have an Indonesian SD teacher review the Bahasa Indonesia wording and the realism of prices.

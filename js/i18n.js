@@ -138,6 +138,7 @@ export const ID = {
   'Coming soon': 'Segera hadir',
   '{0} of 3 stars': '{0} dari 3 bintang',
   'Unit {0}': 'Unit {0}',
+  'Curriculum Core': 'Inti Kurikulum',
   'Part {0}': 'Bagian {0}',
   'Topic {0}': 'Topik {0}',
   'Topic {0}: {1}': 'Topik {0}: {1}',
