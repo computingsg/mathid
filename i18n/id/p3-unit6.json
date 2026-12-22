@@ -5,7 +5,7 @@
  "p3t14|skills.1": "Waktu sampai bertemu",
  "p3t14|skills.2": "Seberapa jauh masing-masing berjalan",
  "p3t14|img.alt": "Jalan setapak taman di tepi sungai, dengan dua anak sekolah saling melambai dari ujung yang berlawanan sementara orang-orang berlari pagi dan bersepeda lewat",
- "p3t14|explore.setup": "Sari dan Made berdiri di ujung-ujung yang berlawanan dari jalan setapak sepanjang <b>800 m</b> di sekitar Situ Gintung (taman danau dekat Jakarta). Mereka mulai berjalan saling mendekat pada saat yang sama. Sari berjalan <b>45 m</b> setiap menit dan Made berjalan <b>55 m</b> setiap menit. Kapan mereka bertemu?",
+ "p3t14|explore.setup": "Sari dan Made berdiri di ujung-ujung yang berlawanan dari jalan setapak sepanjang <b>800 m</b> di Kambang Iwak (taman danau di Palembang). Mereka mulai berjalan saling mendekat pada saat yang sama. Sari berjalan <b>45 m</b> setiap menit dan Made berjalan <b>55 m</b> setiap menit. Kapan mereka bertemu?",
  "p3t14|explore.steps.0.text": "Kecepatan jalan kami berbeda. Bagaimana cara menghitung kapan kami bertemu?",
  "p3t14|explore.steps.1.text": "Lihat <b>jarak</b> di antara kalian. Dalam satu menit, Sari memperpendek 45 m dan Made memperpendek 55 m. Bersama-sama, jaraknya berkurang <b>100 m</b> setiap menit.",
  "p3t14|explore.steps.2.text": "Jaraknya 800 m, jadi 800 ÷ 100 = <b>8 menit</b>!",

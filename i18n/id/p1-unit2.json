@@ -264,7 +264,7 @@
  "p1S1|practice.5.hint": "Benda yang lebih berat menekan rakit lebih dalam.",
  "p1S1|practice.5.solution.0": "Tenggelam lebih dalam berarti bebannya lebih berat.",
  "p1S1|practice.5.solution.1": "<b>Karung-karung lebih berat</b>, jadi Hendra harus menurunkan beberapa karung.",
- "p1S1|practice.6.prompt": "Berikutnya, induk bayi gajah naik ke rakit yang lebih besar. Diperlukan <b>40</b> karung <b>10 kg</b> untuk menenggelamkan rakit sampai garisnya. Berapa beratnya?",
+ "p1S1|practice.6.prompt": "Berikutnya, kakak perempuan bayi gajah, yang juga masih muda, naik ke rakit yang lebih besar. Diperlukan <b>40</b> karung <b>10 kg</b> untuk menenggelamkan rakit sampai garisnya. Berapa beratnya?",
  "p1S1|practice.6.template": "{0} kg",
  "p1S1|practice.6.hint": "10 karung = 100 kg.",
  "p1S1|practice.6.solution.0": "10 karung = 100 kg, jadi 40 karung = 100 + 100 + 100 + 100.",

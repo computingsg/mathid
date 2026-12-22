@@ -22,19 +22,41 @@ export function fmt(str) {
     .replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>');
 }
 
-// Parse what a child types: "0.625", ".5", "7/4", "1 3/4", "1,200", "Rp12,500", "12 cm".
-// idStyle = true reads Indonesian style: "2,5" is 2.5 and "12.500" is 12500 (checkBlank tries both readings).
-export function parseNum(raw, idStyle = false) {
-  if (raw == null) return NaN;
-  let s = String(raw).trim().toLowerCase()
-    .replace(/^(rp\.?|idr|rm)\s*/, '').replace(/\s*(rupiah)$/, '').replace(/[$]/g, '');
-  if (idStyle) {
-    if (/^-?\d{1,3}(\.\d{3})+(,\d+)?(\s|$|[a-z°²])/.test(s) && !/^-?0\./.test(s)) s = s.replace(/\./g, '');
-    else if (/^-?\d{1,3}(,\d{3})+(\s|$|[a-z°²])/.test(s) && !/^-?0,/.test(s)) return NaN; // 7,000 is English thousands, not 7
-    if ((s.match(/,/g) || []).length === 1) s = s.replace(',', '.');
+// How the dots and commas in one typed number can be read. Both styles are welcome in both languages:
+// "2.5" and "2,5" are 2.5; "12,500", "12.500" and "12 500" are 12500. A single mark followed by exactly three digits
+// can be either ("1,125" is 1125 or 1.125), so it gives both. Any other mark has one reading: "2,5" is never 25.
+function readSeps(x) {
+  const marks = x.match(/[.,]/g) || [];
+  if (!marks.length) return [x];
+  const last = marks[marks.length - 1];
+  if (new Set(marks).size === 2) { // 1,234.5 or 1.234,5
+    const other = last === '.' ? ',' : '.', [w, d, ...rest] = x.split(last);
+    const g = w.split(other);
+    return rest.length || !/^\d{1,3}$/.test(g[0]) || !g.slice(1).every(p => /^\d{3}$/.test(p)) ? [] : [g.join('') + '.' + d];
   }
-  s = s.replace(/,/g, '').replace(/(\d) (?=\d{3}\b)/g, '$1').replace(/\s*(km\/h|km\/jam|km\/j|m\/s|m\/detik|cm²|m²|cm2|m2|hours?|hrs?|jam|seconds?|secs?|detik|pages?|halaman|cents?|¢|cm|m|km|kg|g|l|ml|liter|years?|tahun|min|mins|minutes|menit|s|h|°|degrees?|derajat)$/, '')
+  const p = x.split(last);
+  const grouped = /^[1-9]\d{0,2}$/.test(p[0]) && p.slice(1).every(y => /^\d{3}$/.test(y));
+  if (marks.length > 1) return grouped ? [p.join('')] : [];
+  const dec = p[0] + '.' + p[1];
+  return !grouped ? [dec] : p[1] === '000' ? [p.join('')] : [p.join(''), dec];
+}
+// Every number a typed answer can mean: "0.625", ".5", "7/4", "1 3/4", "1,200", "Rp12.500", "12 cm".
+export function readNums(raw) {
+  if (raw == null) return [];
+  let s = String(raw).trim().toLowerCase();
+  const money = /^(rp|idr)|rupiah$/.test(s);
+  s = s.replace(/^(rp\.?|idr|rm)\s*/, '').replace(/\s*(rupiah)$/, '').replace(/[$]/g, '')
+    .replace(/(\d) (?=\d{3}\b)/g, '$1').replace(/\s*(km\/h|km\/jam|km\/j|m\/s|m\/detik|cm²|m²|cm2|m2|hours?|hrs?|jam|seconds?|secs?|detik|pages?|halaman|cents?|¢|cm|m|km|kg|g|l|ml|liter|years?|tahun|min|mins|minutes|menit|s|h|°|degrees?|derajat)$/, '')
     .replace(/[−–]/g, '-').replace(/÷/g, '/').trim();
+  let forms = [''];
+  for (const part of s.split(/([\d.,]*\d[\d.,]*)/)) {
+    let r = /\d/.test(part) ? readSeps(part) : [part];
+    if (money) r = r.slice(0, 1); // rupiah has no cents: Rp12.500 is only 12500
+    forms = forms.flatMap(f => r.map(x => f + x));
+  }
+  return [...new Set(forms.map(plainNum).filter(x => isFinite(x)))];
+}
+function plainNum(s) {
   if (s === '') return NaN;
   let m = s.match(/^(-?\d+)\s+(\d+)\s*\/\s*(\d+)$/);
   if (m) { const w = +m[1], n = +m[2], d = +m[3]; if (!d) return NaN; return w < 0 ? w - n / d : w + n / d; }
@@ -43,10 +65,14 @@ export function parseNum(raw, idStyle = false) {
   if (/^-?(\d+\.?\d*|\.\d+)$/.test(s)) return parseFloat(s);
   return NaN;
 }
+// The first reading only (thousands before decimals), for one part of a set, pair or inequality.
+export const parseNum = raw => { const v = readNums(raw); return v.length ? v[0] : NaN; };
 export function sameNum(a, b) {
   if (!isFinite(a) || !isFinite(b)) return false;
   return Math.abs(a - b) <= 1e-9 * Math.max(1, Math.abs(a), Math.abs(b));
 }
+// English number style → Indonesian: "Rp12,500" → "Rp12.500", "3.5" → "3,5".
+export const numId = s => String(s).replace(/\d+(?:,\d{3})+(?:\.\d+)?(?!\d)|\d*\.\d+/g, x => x.replace(/[.,]/g, c => (c === ',' ? '.' : ',')));
 export const norm = s => String(s ?? '').trim().toLowerCase().replace(/\s+/g, '').replace(/[×x*]/g, '×');
 
 // ---------- Secondary answer kinds ----------
@@ -57,7 +83,7 @@ export function parseSet(raw) {
   const s = clean(raw).toLowerCase().replace(/\b[a-z]\s*=\s*/g, '');
   if (!s) return null;
   const parts = s.split(/\s*(?:,|;|\bor\b|\band\b|\batau\b|\bdan\b)\s*/).filter(Boolean);
-  const v = parts.map(parseNum);
+  const v = parts.map(x => parseNum(x));
   return v.some(x => !isFinite(x)) ? null : v.sort((a, b) => a - b);
 }
 export function sameSet(a, b) {
@@ -71,7 +97,7 @@ export function parsePair(raw) {
   const s = clean(raw).toLowerCase().replace(/[()（）\[\]]/g, '').replace(/\b[a-z]\s*=\s*/g, '');
   const parts = s.split(/\s*[,;]\s*|\s+and\s+|\s+/).filter(Boolean);
   if (parts.length !== 2) return null;
-  const v = parts.map(parseNum);
+  const v = parts.map(x => parseNum(x));
   return v.every(isFinite) ? v : null;
 }
 

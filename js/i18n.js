@@ -4,7 +4,9 @@
 //  - Catalog titles and blurbs: i18n/id/catalog.json (English → Indonesian), applied once at startup.
 //  - Topic content: js/i18n/id/<level>.json (built by tools/i18n/build.mjs), applied to a topic just before it is shown.
 //    Each entry is "<topicId>|<path>": [hash of the English, Indonesian]; a stale or missing entry leaves the English in place.
+//  - Words inside diagrams (SVG labels, step tables): i18n/id/art.json (English → Indonesian; "<topicId>|English" wins for that topic).
 import { walk, hash } from './walk.js';
+import { numId } from './format.js';
 
 const KEY = 'idmt-lang';
 const browser = typeof window !== 'undefined' && typeof document !== 'undefined';
@@ -72,16 +74,44 @@ function setAt(obj, path, val) {
   for (let i = 0; i < ks.length - 1; i++) { o = o[ks[i]]; if (o == null) return; }
   if (typeof o[ks[ks.length - 1]] === 'string') o[ks[ks.length - 1]] = val;
 }
+// ---------- words inside diagrams ----------
+let artMap;
+const loadArt = () => (artMap ||= fetch('i18n/id/art.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})));
+const plain = s => s.replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&');
+const safe = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const PLACE = { TTh: 'PRb', Th: 'Rb', H: 'Rt', T: 'P', O: 'S' };
+// One drawing (SVG or table) → the same drawing with Indonesian labels and number style. A label that is not in the
+// list keeps its words; only its numbers and units (min, h, km/h) change.
+export function artToId(html, map, id = '') {
+  const pv = />\s*H\s*<[\s\S]*?>\s*T\s*<[\s\S]*?>\s*O\s*</.test(html); // a place-value chart: its H, T, O become Rt, P, S
+  const one = s => {
+    const key = plain(s).replace(/\s+/g, ' ').trim();
+    if (!key) return s;
+    const to = map[id + '|' + key] ?? (pv ? PLACE[key] : undefined) ?? map[key];
+    if (typeof to === 'string') return s.match(/^\s*/)[0] + safe(to) + s.match(/\s*$/)[0];
+    return numId(s).replace(/km\/h\b/g, 'km/jam').replace(/\bmin\b/g, 'menit').replace(/(\d) h\b/g, '$1 jam');
+  };
+  return String(html).replace(/<[^>]*>|[^<]+/g, m => (m[0] !== '<' ? one(m) : m.replace(/(\s(?:aria-label|alt|title)=")([^"]*)"/g, (_, a, v) => a + one(v) + '"')));
+}
+// Wrap every drawing in a topic: functions (art) and ready-made SVG strings.
+function translateArt(o, map, id) {
+  for (const [k, v] of Object.entries(o)) {
+    if (typeof v === 'function') { if (k === 'art') o[k] = (...a) => { const s = v.apply(o, a); return typeof s === 'string' ? artToId(s, map, id) : s; }; }
+    else if (typeof v === 'string') { if (k === 'art' || v.trimStart().startsWith('<svg')) o[k] = artToId(v, map, id); }
+    else if (v && typeof v === 'object') translateArt(v, map, id);
+  }
+}
+
 // Swap the Indonesian into one topic object (once). Resolves quietly to English if the file is missing.
 export async function translateTopic(id, topic, level) {
   if (!isId || !topic || done.has(id)) return;
-  let map = {};
-  try { map = (await loadLevel(level)) || {}; } catch { map = {}; }
+  const [map, art] = await Promise.all([loadLevel(level), loadArt()]);
   if (done.has(id)) return;
   for (const [p, s] of walk(topic, '', [])) {
     const e = map[id + '|' + p];
     if (Array.isArray(e) && e[0] === hash(s) && typeof e[1] === 'string' && e[1].trim()) setAt(topic, p, e[1]);
   }
+  translateArt(topic, art, id);
   done.add(id);
 }
 

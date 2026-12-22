@@ -3,6 +3,8 @@
 //  2. i18n/id/catalog.json has a Indonesian entry for every catalog title and blurb, and no stale ones.
 //  3. Every js/i18n/id/<level>.json (if built) parses, and each key names a real string of a topic in that level.
 //  4. Every UI string the shell passes to t('…') has a Indonesian entry in js/i18n.js.
+//  5. Every label with a word in it that is drawn in a diagram (SVG text, step table) has an entry in i18n/id/art.json.
+//     Names and other words that stay the same are listed there too.
 import fs from 'fs';
 import path from 'path';
 import * as W1 from './walk.mjs';
@@ -72,5 +74,22 @@ const { THINK } = await import(ROOT + '/js/engine.js');
 for (const [, label] of Object.values(THINK)) used.add(label);
 for (const s of used) if (!(s in ID)) fail(`js/i18n.js has no Indonesian for t('${s}')`);
 
-console.log(`i18n: ${want.size} catalog strings, ${used.size} UI strings, ${files} content files (${keys} keys, ${stale} stale), ${bad} problems`);
+// 5. words in diagrams
+const art = JSON.parse(fs.readFileSync(ROOT + '/i18n/id/art.json', 'utf8'));
+const { artToId } = await import(ROOT + '/js/i18n.js');
+const labels = new Set(), artKeys = new Set(Object.keys(art).map(k => k.replace(/^\w+\|/, '')));
+// artToId looks every label up in the map it is given, so a map that only listens collects them all
+const listen = new Proxy({}, { get: (_, k) => { if (typeof k === 'string' && /[A-Za-z]{3}/.test(k.replace(/\bmin\b/g, '')) && !k.startsWith('|')) labels.add(k); } });
+const draw = v => {
+  for (const [k, x] of Object.entries(v)) {
+    if (typeof x === 'function') { if (k === 'art') { const s = x.call(v); if (typeof s === 'string') artToId(s, listen); } }
+    else if (typeof x === 'string') { if (k === 'art' || x.trimStart().startsWith('<svg')) artToId(x, listen); }
+    else if (x && typeof x === 'object') draw(x);
+  }
+};
+for (const t of Object.values(TOPICS)) draw(t);
+for (const s of labels) if (!artKeys.has(s)) fail(`art.json has no Indonesian for "${s}"`);
+for (const k of artKeys) if (!labels.has(k) && /[A-Za-z]{3}/.test(k)) console.log(`note: art.json entry not used: "${k}"`);
+
+console.log(`i18n: ${labels.size} diagram labels, ${want.size} catalog strings, ${used.size} UI strings, ${files} content files (${keys} keys, ${stale} stale), ${bad} problems`);
 process.exit(bad ? 1 : 0);

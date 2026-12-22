@@ -1,7 +1,7 @@
-import { fmt, parseNum, sameNum, norm, parseSet, sameSet, parsePair, parseIneq, sameIneq, showIneq, parseExpr, sameExpr } from './format.js';
+import { fmt, parseNum, readNums, numId, sameNum, norm, parseSet, sameSet, parsePair, parseIneq, sameIneq, showIneq, parseExpr, sameExpr } from './format.js';
 import { getQ, setQ } from './store.js';
 import { leoFace } from './art.js';
-import { t, artLabel, PRAISE, TRY } from './i18n.js';
+import { t, isId, artLabel, PRAISE, TRY } from './i18n.js';
 const tr = t; // tag() below has a local `t`
 
 const pick = a => a[Math.floor(Math.random() * a.length)];
@@ -56,8 +56,14 @@ export function checkBlank(b, val) {
   const answers = Array.isArray(b.answer) ? b.answer : [b.answer];
   if (b.kind === 'text') return answers.some(a => norm(a) === norm(val));
   if (notSimplest(val)) return false;
-  const v = parseNum(val), w = parseNum(val, true); // English (1,200 / 2.5) or Indonesian (1.200 / 2,5) style
-  return answers.some(a => { const x = typeof a === 'number' ? a : parseNum(a); return sameNum(v, x) || sameNum(w, x); });
+  const got = readNums(val);
+  return answers.some(a => { const x = typeof a === 'number' ? a : parseNum(a); return got.some(v => sameNum(v, x)); });
+}
+// "Rp{0},000": the thousands are already printed after the box, but the full amount (8000 for "Rp8,000") is right too.
+const thousandsBox = (q, i) => new RegExp(`\\{${i}\\}[.,]000(?!\\d)`).test(q.template || '');
+export function checkBox(q, i, val) {
+  const b = q.blanks[i];
+  return checkBlank(b, val) || (!b.kind && thousandsBox(q, i) && [].concat(b.answer).some(a => checkBlank({ answer: parseNum(a) * 1000 }, val)));
 }
 export function checkQuestion(q, resp) {
   if (q.type === 'mcq') {
@@ -65,7 +71,7 @@ export function checkQuestion(q, resp) {
     return [...resp].sort().join(',') === ans;
   }
   if (q.type === 'compare') return q.pairs.every((p, i) => resp[i] === p[2]);
-  if (q.type === 'blanks') return q.blanks.every((b, i) => checkBlank(b, resp[i]));
+  if (q.type === 'blanks') return q.blanks.every((b, i) => checkBox(q, i, resp[i]));
   if (q.type === 'proof') return true;
   return false;
 }
@@ -207,15 +213,17 @@ export function renderQuestion(q, n, topicId, onChange) {
   function markWrong(r) {
     if (q.type === 'mcq') body.querySelectorAll('.opt').forEach((x, j) => x.classList.toggle('wrong', r.includes(j) && ![].concat(q.answer).includes(j)));
     if (q.type === 'compare') body.querySelectorAll('.cmp-row').forEach((row, i) => row.querySelectorAll('.cmp-btn').forEach(b => b.classList.toggle('wrong', b.dataset.sym === r[i] && r[i] !== q.pairs[i][2])));
-    if (q.type === 'blanks') body.querySelectorAll('.blank').forEach(i => { const ok = checkBlank(q.blanks[i.dataset.i], i.value); i.classList.toggle('bad', !ok); i.classList.toggle('ok', ok); });
+    if (q.type === 'blanks') body.querySelectorAll('.blank').forEach(i => { const ok = checkBox(q, i.dataset.i, i.value); i.classList.toggle('bad', !ok); i.classList.toggle('ok', ok); });
   }
   function showAnswers() {
     if (q.type === 'mcq') body.querySelectorAll('.opt').forEach((x, j) => { x.disabled = true; x.classList.toggle('right', [].concat(q.answer).includes(j)); });
     if (q.type === 'compare') body.querySelectorAll('.cmp-row').forEach((row, i) => row.querySelectorAll('.cmp-btn').forEach(b => { b.disabled = true; if (b.dataset.sym === q.pairs[i][2]) { b.classList.add('right'); b.classList.remove('wrong'); } }));
     if (q.type === 'blanks') body.querySelectorAll('.blank').forEach(i => {
       const b = q.blanks[i.dataset.i];
-      if (!checkBlank(b, i.value)) { i.value = String(answerText(b)).replace(/<=/g, '≤').replace(/>=/g, '≥'); i.classList.remove('bad'); i.classList.add('ok'); i.style.fontStyle = 'italic'; }
-      else i.classList.add('ok');
+      if (!checkBox(q, i.dataset.i, i.value)) {
+        const a = String(answerText(b)).replace(/<=/g, '≤').replace(/>=/g, '≥');
+        i.value = isId ? numId(a) : a; i.classList.remove('bad'); i.classList.add('ok'); i.style.fontStyle = 'italic';
+      } else i.classList.add('ok');
       i.readOnly = true;
     });
   }

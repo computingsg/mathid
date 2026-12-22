@@ -56,7 +56,9 @@ possible, and checks that each puzzle has exactly one solution.
 The **EN | ID** switch in the top bar saves the choice in `localStorage` (`idmt-lang`) and reloads the page; a link with
 `?lang=id` (or `?lang=en`) sets it once. `<html lang>` is `en-ID` or `id`. Answer checking is the same in both
 languages and accepts both number styles: `2.5` or `2,5`, `12500`, `12,500` or `12.500`, with or without `Rp`, and
-units such as `cm`, `jam`, `menit` and `detik` are ignored.
+units such as `cm`, `jam`, `menit` and `detik` are ignored. A comma or dot followed by exactly three digits can mean
+thousands or a decimal; any other one is a decimal mark, so `2,5` is never read as 25. In a box printed as `Rp{0},000`
+the full amount is accepted too.
 
 How the Indonesian text gets to the page:
 
@@ -72,6 +74,9 @@ How the Indonesian text gets to the page:
    Each built entry is `"<topicId>|<path>": [hash of the English, Indonesian]`. Before a topic is shown in Indonesian mode, the browser
    fetches that grade's file once, walks the topic with `js/walk.js` (the same walker as `tools/i18n/walk.mjs`) and swaps
    in each string whose English hash still matches. A missing, stale or unreachable translation simply stays in English.
+4. **Words in diagrams** (SVG labels and step tables): `i18n/id/art.json`, English → Indonesian, fetched as it is. A key
+   `<topicId>|English` wins for that topic. Numbers and units (`km/h`, `min`, `h`) change by themselves. `node
+   tools/i18n/test.mjs` lists any label that has no entry.
 
 See `LOCALISE.md` for the localisation and translation rules.
 

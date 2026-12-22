@@ -186,18 +186,18 @@ const pentagram = ({ ans = false } = {}) => {
     'style="max-width:300px"');
 };
 
-const STRIPE = { R: '#e1282e', W: '#ffffff', B: '#2f6fd6', Y: '#ffc94a' };
+const STRIPE = { R: '#e1282e', G: '#3dbb6b', P: '#9b7bff', Y: '#ffc94a' };
 const bannerQ = svg('0 0 320 150', `
   <path d="M20 14 v120" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>
   ${[0, 1, 2].map(i => `<rect x="24" y="${16 + i * 34}" width="160" height="34" fill="#f4f6fb" ${S} stroke-width="2.4"/>${tx(104, 39 + i * 34, i === 0 ? 'top' : i === 1 ? 'middle' : 'bottom', { size: 14, fill: '#9aa6bd' })}`).join('')}
   ${Object.entries(STRIPE).map(([k, c], i) => `<g transform="translate(${214 + (i % 2) * 56} ${20 + Math.floor(i / 2) * 68})">
     <path d="M-16 0 h32 l-3 34 h-26z" fill="${c}" ${S} stroke-width="2.4"/><rect x="-18" y="-6" width="36" height="8" rx="3" fill="#cfd8e6" ${S} stroke-width="2"/>
-    ${tx(0, 50, { R: 'red', W: 'white', B: 'blue', Y: 'yellow' }[k], { size: 13 })}</g>`).join('')}`,
-  'A banner with three blank stripes and four pots of paint: red, white, blue and yellow', 'style="max-width:340px"');
+    ${tx(0, 50, { R: 'red', G: 'green', P: 'purple', Y: 'yellow' }[k], { size: 13 })}</g>`).join('')}`,
+  'A banner with three blank stripes and four pots of paint: red, green, purple and yellow', 'style="max-width:340px"');
 const bannerSol = svg('0 0 370 120', `
-  ${[['4 choices', 'any colour'], ['3 choices', 'not the top colour'], ['3 choices', 'not the middle colour']].map(([a, b], i) => `<rect x="10" y="${8 + i * 34}" width="110" height="34" fill="${[STRIPE.R, STRIPE.W, STRIPE.R][i]}" ${S} stroke-width="2.4"/>
+  ${[['4 choices', 'any colour'], ['3 choices', 'not the top colour'], ['3 choices', 'not the middle colour']].map(([a, b], i) => `<rect x="10" y="${8 + i * 34}" width="110" height="34" fill="${[STRIPE.R, STRIPE.G, STRIPE.R][i]}" ${S} stroke-width="2.4"/>
     ${tx(134, 30 + i * 34, `<tspan fill="${CORAL_D}" font-family="Baloo 2, sans-serif">${a}</tspan>  ${b}`, { size: 14, anchor: 'start' })}`).join('')}`,
-  'Top stripe 4 choices, middle stripe 3 choices, bottom stripe 3 choices. Example banner: red, white, red', 'style="max-width:400px"');
+  'Top stripe 4 choices, middle stripe 3 choices, bottom stripe 3 choices. Example banner: red, green, red', 'style="max-width:400px"');
 
 // bar model for the nastar question
 const kuihBar = svg('0 0 330 112', `
@@ -298,7 +298,7 @@ const CZ = {
       template: '∠<i>a</i> = {0}° &nbsp;&nbsp; Total of the 5 points = {1}°', blanks: [{ answer: 36 }, { answer: 180 }],
       hint: 'Think <b>Unit 3 (angles)</b>: ∠<i>b</i> and the 108° corner sit together on a straight line. Find ∠<i>b</i> first. Then use the triangle at the top point.',
       solution: ['∠<i>b</i> and the 108° corner of the pentagon make a straight line, so ∠<i>b</i> = 180° − 108° = 72°.', 'The other bottom angle of the top point\'s triangle (on the left) is also 72°, for the same reason.', 'The angles of a triangle add up to 180°, so ∠<i>a</i> = 180° − 72° − 72° = <b>36°</b>.', pentagram({ ans: true }), 'All 5 points are the same size, so their total is 5 × 36° = <b>180°</b>.'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'For Independence Day (17 August), Nurul paints a banner with <b>3</b> stripes to hang on the gate of her house in Palembang. She can use <b>red, white, blue</b> and <b>yellow</b> paint. Two stripes that touch must be <b>different</b> colours, but the top and bottom stripes may be the same colour. Each stripe is one colour. How many different banners can she paint?',
+    { id: 'e', level: 2, type: 'blanks', prompt: 'For Batik Day (Hari Batik, 2 October), Nurul paints a banner with <b>3</b> stripes to hang on the gate of her house in Palembang. She can use <b>red, green, purple</b> and <b>yellow</b> paint. Two stripes that touch must be <b>different</b> colours, but the top and bottom stripes may be the same colour. Each stripe is one colour. How many different banners can she paint?',
       art: bannerQ,
       template: '{0} different banners', blanks: [{ answer: 36 }],
       hint: 'Think <b>Unit 10 (multiplication principle)</b>: paint from the top down. How many choices are there for each stripe? Careful: the bottom stripe only has to be different from the <b>middle</b> stripe.',

@@ -1,6 +1,7 @@
 // Builds js/i18n/id/<level>.json from the translator files in i18n/id/*.json.
 // Usage: node tools/i18n/build.mjs [--check i18n/id/p1-unit1.json]   (--check validates one file and writes nothing)
-// i18n/id/catalog.json (level and topic titles, English -> Indonesian) is not built: the site fetches it as is.
+// i18n/id/catalog.json (level and topic titles, English -> Indonesian) and i18n/id/art.json (words in diagrams)
+// are not built: the site fetches them as they are.
 // Each output entry is key -> [hash of current English, Indonesian]. The browser drops an entry whose hash no longer
 // matches the English, so a later English edit falls back to English instead of showing a stale translation.
 import fs from 'fs';
@@ -20,7 +21,7 @@ const tokens = s => [
 const nums = s => (s.replace(/<[^>]*>/g, '').match(/\d+(?:[.,]\d+)*/g) || []).map(x => x.replace(/[.,]/g, '')).sort().join(' '); // 12,500 = 12.500; 2.5 = 2,5
 const args = process.argv.slice(2);
 const check = args[0] === '--check' ? args[1] : null;
-const files = check ? [check] : fs.readdirSync(ROOT + '/i18n/id').filter(f => f.endsWith('.json') && f !== 'catalog.json').map(f => 'i18n/id/' + f);
+const files = check ? [check] : fs.readdirSync(ROOT + '/i18n/id').filter(f => f.endsWith('.json') && f !== 'catalog.json' && f !== 'art.json').map(f => 'i18n/id/' + f);
 const out = {}; let ok = 0, bad = 0, warn = 0, missing = 0;
 for (const f of files) {
   const tr = JSON.parse(fs.readFileSync(path.resolve(ROOT, f), 'utf8'));

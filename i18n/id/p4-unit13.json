@@ -51,7 +51,7 @@
  "CZ|practice.3.solution.1": "Sudut alas yang lain dari segitiga di ujung atas (di sebelah kiri) juga 72°, dengan alasan yang sama.",
  "CZ|practice.3.solution.2": "Jumlah sudut segitiga adalah 180°, jadi ∠<i>a</i> = 180° − 72° − 72° = <b>36°</b>.",
  "CZ|practice.3.solution.4": "Kelima ujung bintang sama besar, jadi jumlahnya 5 × 36° = <b>180°</b>.",
- "CZ|practice.4.prompt": "Untuk Hari Kemerdekaan (17 Agustus), Nurul mengecat spanduk dengan <b>3</b> garis untuk digantung di pagar rumahnya di Palembang. Ia boleh memakai cat <b>merah, putih, biru</b>, dan <b>kuning</b>. Dua garis yang bersentuhan harus berbeda <b>warna</b>, tetapi garis paling atas dan paling bawah boleh sama warnanya. Setiap garis satu warna. Berapa banyak spanduk berbeda yang dapat ia buat?",
+ "CZ|practice.4.prompt": "Untuk Hari Batik (2 Oktober), Nurul mengecat spanduk dengan <b>3</b> garis untuk digantung di pagar rumahnya di Palembang. Ia boleh memakai cat <b>merah, hijau, ungu</b>, dan <b>kuning</b>. Dua garis yang bersentuhan harus berbeda <b>warna</b>, tetapi garis paling atas dan paling bawah boleh sama warnanya. Setiap garis satu warna. Berapa banyak spanduk berbeda yang dapat ia buat?",
  "CZ|practice.4.template": "{0} spanduk berbeda",
  "CZ|practice.4.hint": "Ingat <b>Unit 10 (aturan perkalian)</b>: cat dari atas ke bawah. Ada berapa pilihan untuk setiap garis? Hati-hati: garis bawah hanya harus berbeda dari garis <b>tengah</b>.",
  "CZ|practice.4.solution.0": "Garis atas: salah satu dari 4 warna, jadi 4 pilihan.",

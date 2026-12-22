@@ -53,6 +53,7 @@ pc.push([{ kind: 'set', answer: [3, 5] }, '5 or 3', true], [{ kind: 'set', answe
   [{ kind: 'pair', answer: [2, -1] }, '(2, −1)', true], [{ kind: 'pair', answer: [2, -1] }, '(-1, 2)', false],
   [{ kind: 'ineq', answer: 'm<2' }, '2>m', true], [{ kind: 'ineq', answer: 'm<2' }, 'm<=2', false], [{ kind: 'ineq', answer: '-1<=x<3' }, '-1 ≤ x < 3', true],
   [{ kind: 'expr', answer: '3x-4' }, '-(4-3x)', true], [{ kind: 'expr', answer: '3x-4', simplified: true }, '-(4-3x)', false], [{ kind: 'expr', answer: '3x-4' }, '3x+4', false]);
+pc.push([{ answer: 25 }, '2,5', false], [{ answer: 5 }, '0,5', false], [{ answer: 2.5 }, '2,5', true], [{ answer: 2.5 }, '2.5', true], [{ answer: 12500 }, '12.500', true], [{ answer: 12500 }, '12,500', true], [{ answer: 12500 }, 'Rp12.500', true], [{ answer: 12.5 }, 'Rp12.500', false], [{ answer: 1.125 }, '1,125', true], [{ answer: 0.625 }, '0,625', true], [{ answer: 625 }, '0,625', false], [{ answer: 7 }, '7,000', false], [{ answer: 1234567 }, '1.234.567', true], [{ answer: 1234.5 }, '1.234,5', true], [{ answer: 125 }, '1,25', false], [{ answer: 2.5 }, '2,5 km/jam', true]);
 for (const [b, v, exp] of pc) if (checkBlank(b, v) !== exp) { bad++; console.log('PARSER FAIL', b, v); }
 console.log(`${n} questions checked, ${bad} problems`);
 process.exit(bad ? 1 : 0);

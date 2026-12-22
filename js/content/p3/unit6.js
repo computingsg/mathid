@@ -59,7 +59,7 @@ const t14 = {
   skills: ['Add the two distances per minute', 'Time to meet', 'How far each one walks'],
   img: { src: 'img/p3/t14-banner.webp', alt: 'A park path beside a river, with two schoolchildren waving to each other from opposite sides while joggers and cyclists pass' },
   explore: {
-    setup: 'Sari and Made stand at opposite ends of an <b>800 m</b> path round Situ Gintung (a lake park near Jakarta). They start walking towards each other at the same time. Sari walks <b>45 m</b> each minute and Made walks <b>55 m</b> each minute. When do they meet?',
+    setup: 'Sari and Made stand at opposite ends of an <b>800 m</b> path at Kambang Iwak (a lake park in Palembang). They start walking towards each other at the same time. Sari walks <b>45 m</b> each minute and Made walks <b>55 m</b> each minute. When do they meet?',
     art: () => path({ ends: ['Sari', 'Made'], walkers: [{ at: 0.06, dir: 1, text: '45 m each min' }, { at: 0.94, dir: -1, text: '55 m each min', color: BLUE }], spans: [{ from: 0, to: 1, text: '800 m' }], label: 'An 800 m path with Sari at the left end walking right at 45 m a minute and Made at the right end walking left at 55 m a minute' }),
     steps: [
       { who: 'arjun', mood: 'think', text: 'We walk at different speeds. How can we work out when we meet?' },

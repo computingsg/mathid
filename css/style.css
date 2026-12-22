@@ -379,3 +379,4 @@ input.blank.wide{width:12em}
 }
 @media (max-width:400px){.brand-text{font-size:16px}.brand-logo{width:32px;height:32px}.brand{gap:6px}.topnav a{padding:6px 6px;font-size:12.5px}}
 .loading{min-height:200px;display:grid;place-items:center;color:var(--ink-soft);font-weight:800}
+@media (max-width:380px){.brand-text{font-size:14px}.topnav a{padding:6px 4px;font-size:12px}} /* narrow phones: keep the EN/ID button on screen */

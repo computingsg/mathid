@@ -131,6 +131,9 @@ Rules:
 - A `kind: 'text'` answer (a word typed in a box) is checked against the English answer. If its answer is an English
   word, add the Indonesian word to the JS answer as an array, e.g. `answer: ['even', 'genap']`.
 
+**Labels in diagrams** (SVG text, step tables) are not in the unit files. Add each new label to `i18n/id/art.json`, and keep it
+about as short as the English, because it has to fit the same space. `node tools/i18n/test.mjs` lists the missing ones.
+
 ## 5. Check, then report
 - `node tests.mjs` must print `0 problems` for your files (another helper may be mid-edit in other files; ignore theirs).
 - Run your unit's verify scripts in `tools/verify/` and update them for every money change so they print no BAD/problems.

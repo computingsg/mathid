@@ -390,7 +390,7 @@ const TEAL = { c: '#8fdcd3', lc: '#0f7a73' }, CORAL = { c: '#ffb0a6', lc: '#d645
 const S3 = {
   id: 'S3',
   title: 'Two Numbers, One Place',
-  intro: 'Made lives in Block B of a block of flats (rusun), at unit <b>B-05-12</b>. His cousin went to <b>B-12-05</b> instead and knocked on a stranger\'s door! Find out why one place needs <b>two numbers</b>, and why their <b>order</b> matters so much.',
+  intro: 'This year Made\'s family celebrates Galungan in Jakarta, at his uncle\'s flat: Block B of a tall rusun, unit <b>B-05-12</b>. His cousin went to <b>B-12-05</b> instead and knocked on a stranger\'s door! Find out why one place needs <b>two numbers</b>, and why their <b>order</b> matters so much.',
   skills: ['Order matters', 'Grids and coordinates', 'Area on a grid'],
   img: { src: 'img/p4/s3-banner.webp', alt: 'A tall block of flats with many floors of corridors and a playground' },
   art: () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" fill="#dff1ff"/>
@@ -406,20 +406,20 @@ const S3 = {
     ${leo({ x: 300, y: 122, s: .58, pose: 'wave' })}`, 'The face of Block B with numbered floors and units; unit B-05-12 (floor 5, unit 12) is highlighted'),
   explore: {
     title: 'The Story: The Wrong Door',
-    setup: 'Made\'s cousin <b>Kadek</b> comes to the family\'s Galungan gathering at their new flat for the first time. Made texts her his address: Block B, unit <b>B-05-12</b>. A few minutes later, she calls him… from <b>Level 12</b>!',
+    setup: 'Made\'s cousin <b>Kadek</b> studies in Jakarta. She is coming to the family\'s Galungan gathering at their uncle\'s new flat for the first time. Made texts her the address: Block B, unit <b>B-05-12</b>. A few minutes later, she calls him… from <b>Level 12</b>!',
     img: { src: 'img/p4/s3-explore.webp', alt: 'Kadek, in a white kebaya and batik sarong for Galungan, holds a basket of cakes and talks on her phone in a flat corridor, looking puzzled; penjor poles curve over the street below' },
     art: corridorScene,
     steps: [
       { who: 'arjun', mood: 'think', text: 'Kadek remembered the numbers 5 and 12, but she went to <b>B-12-05</b> and rang a stranger\'s doorbell! The ibu there was very kind and sent her down to Level 5.' },
       { who: 'leo', text: 'Same two numbers, but a <b>different flat</b>! In an apartment address like B-05-12, the letter is the <b>block</b>, the first number is the <b>floor</b> and the second is the <b>unit</b>. B-05-12 means Block B, floor 5, unit 12. B-12-05 means Block B, floor 12, unit 5.',
         art: () => svg('0 0 300 296', `${blockFace({ x: 50, y: 28, fl: [2, 12], un: [5, 12], cw: 30, ch: 16, vd: 18, hi: [{ f: 5, u: 12, ...TEAL }, { f: 12, u: 5, ...CORAL }] })}
-          <rect x="22" y="258" width="16" height="12" rx="3" fill="${TEAL.c}" stroke="${TEAL.lc}" stroke-width="2.4"/><text x="44" y="269" ${NF} font-size="13" fill="${INK}"><tspan fill="${TEAL.lc}">B-05-12</tspan> floor 5, unit 12: Made ✓</text>
+          <rect x="22" y="258" width="16" height="12" rx="3" fill="${TEAL.c}" stroke="${TEAL.lc}" stroke-width="2.4"/><text x="44" y="269" ${NF} font-size="13" fill="${INK}"><tspan fill="${TEAL.lc}">B-05-12</tspan> floor 5, unit 12: Made is here ✓</text>
           <rect x="22" y="278" width="16" height="12" rx="3" fill="${CORAL.c}" stroke="${CORAL.lc}" stroke-width="2.4"/><text x="44" y="289" ${NF} font-size="13" fill="${INK}"><tspan fill="${CORAL.lc}">B-12-05</tspan> floor 12, unit 5: a stranger!</text>`,
         'A block face with floors 2 to 12 and units 5 to 12. Unit B-05-12 (floor 5, unit 12) and unit B-12-05 (floor 12, unit 5) are in different places', 'style="max-width:300px"') },
       { who: 'chloe', text: 'So <b>one place needs two numbers</b>, and everybody must agree which number comes <b>first</b>. Swap them and you end up somewhere else. It\'s like Row E, Seat 12 at the cinema: Row 12, Seat E is not even a seat!' },
       { who: 'leo', text: 'On a <b>grid map</b>, maths has one fixed rule: <b>ACROSS first, then UP</b>. Careful! An apartment address is written the other way round: after the block letter, it gives the floor (the <b>up</b> number) first.',
         art: () => tbl(['', '1st', '2nd'], [['Flat<br>B&#8209;05&#8209;12', 'floor&nbsp;5<br>(up)', 'unit&nbsp;12<br>(along)'], ['Grid<br>(4,&nbsp;3)', H('4<br>across'), H('3<br>up')]], 'On a maths grid, always say across first, then up.', true) },
-      { who: 'weiming', text: 'Here\'s a grid map of Made\'s housing estate (kompleks). Start at the corner <b>(0, 0)</b>. Go <b>4 squares across</b>, then <b>3 squares up</b>: that\'s the playground, at <b>(4, 3)</b>. The food court is at <b>(3, 4)</b>. Same numbers swapped, different place, just like Kadek\'s mix-up!',
+      { who: 'weiming', text: 'Here\'s a grid map of the uncle\'s housing estate (kompleks). Start at the corner <b>(0, 0)</b>. Go <b>4 squares across</b>, then <b>3 squares up</b>: that\'s the playground, at <b>(4, 3)</b>. The food court is at <b>(3, 4)</b>. Same numbers swapped, different place, just like Kadek\'s mix-up!',
         art: () => estateMap({ guides: [[4, 3]] }) },
       { who: 'aisyah', text: 'To walk from Block B at (1, 1) to the playground at (4, 3) along the paths, Kadek goes 4 − 1 = <b>3 squares across</b> and 3 − 1 = <b>2 squares up</b>. The shortest walk is 3 + 2 = <b>5 squares</b>. Any route that never turns back is just as short.',
         art: () => estateMap({ path: [[1, 1], [4, 1], [4, 3]] }) },

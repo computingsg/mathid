@@ -32,12 +32,12 @@ k = unique([k for k in range(1, RP + 1) if (7 + 4) * k - 7 * k == 3400], 't18c')
 res['t18/c'] = [k, 7 * k]
 bc = unique([(b, c) for b in range(1, 100) for c in range(1, 100) if 8 * b + c == 39 and 5 * b + c == 27], 't18d')  # 100 g units
 res['t18/d'] = [bc[0] / 10, bc[1] / 10]
-res['t18/e'] = list(solve2(1, 2, 7700, 3, 1, 15100, 't18e'))                    # nasi kucing, es jeruk
+res['t18/e'] = list(solve2(1, 2, 13000, 3, 1, 14000, 't18e'))                    # nasi kucing, es jeruk
 res['t18/f'] = list(unique([(c, kk, m) for c in range(1000, 60001, 1000) for kk in range(1000, 60001, 1000) for m in range(1000, 60001, 1000)
                             if c + kk == 15000 and kk + m == 17000 and c + m == 22000], 't18f'))
 f_any = [(c, 15000 - c, 22000 - c) for c in range(1, 15000) if (15000 - c) + (22000 - c) == 17000]   # any whole-rupiah prices
 assert f_any == [tuple(res['t18/f'])], f_any
-res['t18/g'] = list(solve2(2, 3, 15100, 3, 2, 18400, 't18g'))                   # soto, tea
+res['t18/g'] = list(solve2(2, 3, 45000, 3, 2, 55000, 't18g'))                   # soto, tea
 ga = unique([(g, a) for g in range(1, 2001) for a in range(1, 2001) if 5 * g + 8 * a == 6300 and 4 * g + a == 7 * a + g], 't18h')
 res['t18/h'] = list(ga)
 

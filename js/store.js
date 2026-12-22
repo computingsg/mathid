@@ -1,6 +1,9 @@
 // Progress kept on this device (localStorage, falls back to memory).
-const KEY = 'sgctmath:v1';
+// The country editions share one web address, so each needs its own key. 'sgctmath:v1' was shared until December 2026:
+// its record is copied once, so nobody loses stars. Question ids are the same in every edition.
+const KEY = 'idmath:v1', OLD_KEY = 'sgctmath:v1';
 let mem = {};
+try { const old = localStorage.getItem(OLD_KEY); if (old && localStorage.getItem(KEY) === null) localStorage.setItem(KEY, old); } catch { /* no storage */ }
 function load() {
   try { const s = localStorage.getItem(KEY); return s ? JSON.parse(s) : {}; } catch { return mem; }
 }
