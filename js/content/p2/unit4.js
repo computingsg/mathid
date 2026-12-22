@@ -107,7 +107,7 @@ const t07 = {
   title: 'How Multiplication Works',
   intro: 'To multiply a bigger number, <b>split</b> it into tens and ones, multiply each part, then <b>add</b>. For example, 14 × 3 = 10 × 3 + 4 × 3 = 30 + 12 = 42. This is how the written method works too.',
   skills: ['Split into tens and ones', 'Multiply each part', 'Add the parts'],
-  img: { src: 'img/p2/t07-banner.webp', alt: 'Farmers and children plant rice seedlings in neat rows on the terraces of Jatiluwih, Bali.' },
+  img: { src: 'img/p2/t07-banner-id.webp', alt: 'Farmers and children plant rice seedlings in neat rows on the terraces of Jatiluwih, Bali.' },
   explore: {
     setup: 'Sari\'s class is going to Ragunan Zoo in Jakarta. <b>3</b> buses each carry <b>14</b> pupils. How many pupils are going? She only knows her tables up to 10 × 3.',
     img: { src: 'img/p2/t07-explore.webp', alt: 'Sari, holding a clipboard, points along a line of eight pupils waiting beside the school buses.' },

@@ -63,7 +63,7 @@ const t20 = {
   title: 'Queue Problems',
   intro: 'In a queue, being <b>5th from the front</b> means 4 people are in front of you. To count everyone, add the people in front, the people behind, and <b>yourself</b>. Drawing the queue stops you from counting someone twice or not at all.',
   skills: ['Draw the queue', 'Count yourself once', 'From the front and from the back'],
-  img: { src: 'img/p2/t20-banner.webp', alt: 'A queue at a soto stall in Solo: the cook ladles golden soup into bowls, and a becak is parked outside.' },
+  img: { src: 'img/p2/t20-banner-id.webp', alt: 'A queue at a soto stall in Solo: the cook ladles golden soup into bowls, and a becak is parked outside.' },
   explore: {
     setup: 'Pupils queue at the school canteen and wait their turn. Rina is <b>6th from the front</b> and <b>4th from the back</b>. How many pupils are in the queue?',
     img: { src: 'img/p2/t20-explore.webp', alt: 'In the school canteen Rina turns and waves while holding a tray, with classmates in the queue in front of her at the food counter and others behind her.' },

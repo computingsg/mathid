@@ -57,7 +57,7 @@ const t14 = {
   title: 'Meeting Problems',
   intro: 'When two people walk <b>towards each other</b>, the gap between them shrinks by <b>both</b> their distances every minute. So: time to meet = distance apart ÷ (what they cover together each minute).',
   skills: ['Add the two distances per minute', 'Time to meet', 'How far each one walks'],
-  img: { src: 'img/p3/t14-banner.webp', alt: 'Sari and Made wave as they walk towards each other from opposite ends of a lakeside path in Palembang.' },
+  img: { src: 'img/p3/t14-banner-id.webp', alt: 'Sari and Made wave as they walk towards each other from opposite ends of a lakeside path in Palembang.' },
   explore: {
     setup: 'Sari and Made stand at opposite ends of an <b>800 m</b> path at Kambang Iwak (a lake park in Palembang). They start walking towards each other at the same time. Sari walks <b>45 m</b> each minute and Made walks <b>55 m</b> each minute. When do they meet?',
     art: () => path({ ends: ['Sari', 'Made'], walkers: [{ at: 0.06, dir: 1, text: '45 m each min' }, { at: 0.94, dir: -1, text: '55 m each min', color: BLUE }], spans: [{ from: 0, to: 1, text: '800 m' }], label: 'An 800 m path with Sari at the left end walking right at 45 m a minute and Made at the right end walking left at 55 m a minute' }),

@@ -120,7 +120,7 @@ const t10 = {
   title: 'Same Area, New Shape',
   intro: 'Slide the tip of a triangle along a line parallel to its base and its area <b>never changes</b>! Use this magic to find areas that look impossible.',
   skills: ['Same base, same height', 'Parallel lines', 'Half of a rectangle'],
-  img: { src: 'img/p5/t10-banner.webp', alt: 'Neighbours hang strings of colourful triangular bunting across a kampung lane.' },
+  img: { src: 'img/p5/t10-banner-id.webp', alt: 'Neighbours hang strings of colourful triangular bunting across a kampung lane.' },
   explore: {
     img: { src: 'img/p5/t10-explore.webp', alt: 'Two pupils holding up triangular flags they made for Deepavali in a classroom in Medan' },
     setup: 'For Deepavali, Priya\'s class in Medan (home to many Tamil Indonesians) is making triangular bunting. Every flag must be sewn onto the same string, so every flag\'s base lies along the bottom line, and every tip just touches the same <b>dotted line</b>, which is parallel to it.',

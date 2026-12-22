@@ -10,7 +10,7 @@ const t22 = {
   title: 'Queue Problems',
   intro: 'In a queue, draw each person as a circle. "4th from the front" means 3 people are in front. If you count from the front <b>and</b> from the back, the person in the middle gets counted <b>twice</b>, so take 1 away.',
   skills: ['Draw the queue', 'In front and behind', 'Don\'t count anyone twice'],
-  img: { src: 'img/p1/t22-banner.webp', alt: 'Children and neighbours queue at a bakso cart in a kampung lane while the seller ladles out steaming soup.' },
+  img: { src: 'img/p1/t22-banner-id.webp', alt: 'Children and neighbours queue at a bakso cart in a kampung lane while the seller ladles out steaming soup.' },
   explore: {
     setup: 'At the es puter (ice-cream) cart, Rina waits patiently for her turn. She is <b>4th from the front</b> and <b>3rd from the back</b> of the queue. How many people are in the queue?',
     img: { src: 'img/p1/t22-explore.webp', alt: 'Six children queue at an ice-cream cart in the shade of the trees. The seller cuts a block of ice cream.' },

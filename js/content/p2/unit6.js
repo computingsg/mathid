@@ -219,7 +219,7 @@ const t15 = {
   title: 'Number and Shape Patterns',
   intro: 'A <b>pattern</b> follows a rule. To find the rule, look at how each number <b>changes</b> from one step to the next: does it go up by the same amount, double, or go up by more each time? In a shape puzzle, look at how the numbers in each shape <b>relate</b> to one another.',
   skills: ['Find the step', 'Check the rule', 'Use it to find the missing number'],
-  img: { src: 'img/p2/t15-banner.webp', alt: 'A woman weaves songket with repeating diamonds and triangles on the veranda of a Minangkabau house while two children study the pattern.' },
+  img: { src: 'img/p2/t15-banner-id.webp', alt: 'A woman weaves songket with repeating diamonds and triangles on the veranda of a Minangkabau house while two children study the pattern.' },
   explore: {
     setup: 'Rina sees these numbers on the steps of a staircase mural at her block of flats (rusun) in Pontianak: <b>2, 5, 8, 11, 14, ?</b> What comes next? Then she sees another: <b>1, 2, 4, 7, 11, ?</b>',
     img: { src: 'img/p2/t15-explore.webp', alt: 'Rina stands on the staircase of a block of flats, finger on her chin, studying a wall mural of painted steps, arches and spotted balls.' },

@@ -30,7 +30,7 @@ const t08 = {
   title: 'Clever Perimeters',
   intro: 'The <b>perimeter</b> is the distance all the way round a shape. For a shape with steps and corners, you don\'t need every side: <b>slide</b> the sides outwards until they make a rectangle. Sliding a side doesn\'t change its length, so the perimeter stays the same.',
   skills: ['Slide sides to make a rectangle', 'Watch out for notches', 'Swap lengths into one unit'],
-  img: { src: 'img/p3/t08-banner.webp', alt: 'Villagers and two pupils put up a low woven bamboo fence round a vegetable garden, holding a long strip along one edge.' },
+  img: { src: 'img/p3/t08-banner-id.webp', alt: 'Villagers and two pupils put up a low woven bamboo fence round a vegetable garden, holding a long strip along one edge.' },
   explore: {
     setup: 'The Rukun Tetangga (neighbourhood association) holds a gotong royong (community work day) to fence a stair-shaped garden plot beside Hendra\'s rusun (block of flats) in Surabaya. The plot is <b>9 m</b> long along the bottom and <b>6 m</b> tall on the left, with three equal steps. How much fencing goes all the way round?',
     art: () => shape(STAIRS, { lab: [[0, '9 m'], [7, '6 m']], dash: [[[9, 2], [9, 6]], [[0, 6], [9, 6]]], label: 'A garden plot shaped like three steps, 9 m along the bottom and 6 m up the left side, with dashed lines showing the steps slid out to make a 9 m by 6 m rectangle' }),

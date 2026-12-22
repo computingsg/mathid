@@ -262,7 +262,7 @@ const t10 = {
   title: 'Choosing the Best Meeting Point',
   intro: 'Where should a bus stop go so that everyone walks the least? Not always in the middle of the road! Discover the surprising "middle person" rule.',
   skills: ['Number lines', 'Distance', 'Reasoning'],
-  img: { src: 'img/p4/t10-banner.webp', alt: 'A long, straight kampung road lined with houses and jasmine bushes, with a small community library at the far end.' },
+  img: { src: 'img/p4/t10-banner-id.webp', alt: 'A long, straight kampung road lined with houses and jasmine bushes, with a small community library at the far end.' },
   art: () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" fill="#e9f7ff"/>
     ${A.cloud(20, 18, .8)}${A.cloud(250, 12, .65)}
     <path d="M0 130 h360 v70 q0 20 -20 20 h-320 q-20 0 -20 -20z" fill="#9edcaa"/>
@@ -274,7 +274,7 @@ const t10 = {
     <text x="180" y="206" text-anchor="middle" ${HF} font-size="18" fill="${INK}">Where is the best spot?</text>`, 'Three blocks of flats along a road and a bus stop with a question mark'),
   explore: {
     setup: 'Made, Rina and Hendra live along the same straight road, Jalan Melati. They want to meet at one spot and then walk to the community library together. Where should they meet so that their <b>total</b> walking distance is the least?',
-    img: { src: 'img/p4/t10-explore.webp', alt: 'Made, Rina and Hendra walk along Jalan Melati towards the community library, carrying books.' },
+    img: { src: 'img/p4/t10-explore-id.webp', alt: 'Made, Rina and Hendra walk along Jalan Melati towards the community library, carrying books.' },
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#fff6e4"/>
       <path d="M0 214 q170 -24 340 0 v66 q0 20 -20 20 h-300 q-20 0 -20 -20z" fill="#9edcaa"/>
       <rect x="10" y="226" width="320" height="24" rx="12" fill="#e9d8b8" ${S}/>

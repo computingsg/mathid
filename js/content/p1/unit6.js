@@ -49,7 +49,7 @@ const t16 = {
   title: 'Number Patterns',
   intro: 'In a number pattern, look at how each number <b>changes</b> to the next one. Does it go up by the same amount each time? Down? Does the jump get bigger? Write the jumps between the numbers, and the rule will pop out.',
   skills: ['Find the jump', 'Jumps that grow', 'Two patterns mixed together'],
-  img: { src: 'img/p1/t16-banner.webp', alt: 'A batik workshop in Pekalongan: women draw repeating motifs with a canting while two children watch and finished cloths dry in rows.' },
+  img: { src: 'img/p1/t16-banner-id.webp', alt: 'A batik workshop in Pekalongan: women draw repeating motifs with a canting while two children watch and finished cloths dry in rows.' },
   explore: {
     setup: 'Made walks along a row of old shophouses (ruko) in Kesawan, Medan. The door numbers on his side go <b>1, 4, 7, 10, …</b> What is the number on the <b>next</b> door?',
     img: { src: 'img/p1/t16-explore.webp', alt: 'Made walks along the patterned tiles in front of a row of shophouses with carved doors.' },
