@@ -59,7 +59,7 @@ const K2 = {
   title: 'Fractions in the Rendang Kitchen',
   intro: 'Cooking for a big family means adding, multiplying and sharing fractions. Uni Mira\'s kitchen in Padang is the perfect place to practise!',
   skills: ['Add and subtract fractions', 'Fraction × whole number', 'Fraction ÷ whole number'],
-  img: { src: 'img/p6/k2-banner.webp', alt: 'A woman in a headscarf stirs a big pan of rendang over a fire while two children bring grated coconut' },
+  img: { src: 'img/p6/k2-batik.webp', alt: 'A woman in a headscarf stirs a big pan of rendang over a fire while two children bring grated coconut' },
   explore: {
     setup: 'Uni Mira is cooking rendang for a wedding in Padang. One pan needs [[f:3/4]] kg of grated coconut. She will cook <b>5 pans</b>. How much coconut does she need?',
     art: () => bar(4, 3, 'A bar cut into 4 equal parts with 3 shaded'),

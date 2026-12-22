@@ -86,7 +86,7 @@ const t05art = () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" 
   <text x="143" y="150" text-anchor="middle" ${HEAD} font-size="19" fill="#ffe27a">1600 + 32 = 1632</text>
   <rect x="60" y="168" width="166" height="10" rx="4" fill="#c98b55" ${S}/>
   ${leo({ x: 312, y: 96, s: .58, pose: 'point' })}
-  <text x="300" y="206" text-anchor="middle" ${HEAD} font-size="15" fill="#0f7a73">No calculator!</text>`, 'A chalkboard shows 16 × 102 split into 16 × 100 and 16 × 2');
+  <text x="300" y="206" text-anchor="middle" ${HEAD} font-size="13" fill="#0f7a73">No calculator!</text>`, 'A chalkboard shows 16 × 102 split into 16 × 100 and 16 × 2');
 
 const t05 = {
   id: 't05',

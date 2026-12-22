@@ -149,16 +149,30 @@ export const ID = {
   'Challenge': 'Tantangan',
   // all-levels index
   'ID Maths Thinkers · Grade 1 to Grade 6': 'ID Maths Thinkers · Pemikir Matematika · Kelas 1 sampai Kelas 6',
-  'Choose where to ': 'Pilih tempat untuk ',
-  'start.': 'mulai.',
-  'Maths-thinking practice from <b>Grade 1</b> to <b>Grade 6</b>, set around Indonesia and built on Kurikulum Merdeka. Pick any grade, then jump straight to any topic: you do not have to begin at Topic 1.':
-    'Latihan bernalar matematika dari <b>Kelas 1</b> sampai <b>Kelas 6</b>, berlatar kehidupan di Indonesia dan berdasarkan Kurikulum Merdeka. Pilih kelas mana saja, lalu langsung menuju topik mana pun: kamu tidak harus mulai dari Topik 1.',
+  'Choose a cloth.': 'Pilih kainmu.',
+  'Start thinking!': 'Ayo bernalar!',
+  'Maths-thinking practice for Grade 1 to Grade 6, set around Indonesia and built on Kurikulum Merdeka. Every grade has its own batik pattern.':
+    'Latihan bernalar matematika untuk Kelas 1 sampai Kelas 6, berlatar kehidupan di Indonesia dan berdasarkan Kurikulum Merdeka. Setiap kelas punya motif batiknya sendiri.',
+  'Sari, Hendra, Made and Rina walk past rice terraces and joglo houses below a volcano, drawn in batik style':
+    'Sari, Hendra, Made, dan Rina berjalan melewati sawah berundak dan rumah joglo di kaki gunung api, digambar dengan gaya batik',
+  'Batik kawung from Yogyakarta: four seeds meet at every cross.': 'Batik kawung dari Yogyakarta: empat biji bertemu di setiap tanda silang.',
+  'Batik truntum from Surakarta: every tiny flower has eight rays.': 'Batik truntum dari Surakarta: setiap bunga kecil punya delapan garis sinar.',
+  'Batik mega mendung from Cirebon: clouds inside clouds, each one smaller.': 'Batik mega mendung dari Cirebon: awan di dalam awan, makin lama makin kecil.',
+  'Batik parang from Java: the same blade repeats along slanting rows.': 'Batik parang dari Jawa: bentuk bilah yang sama berulang di sepanjang baris miring.',
+  'Batik ceplok from Java: one flower in every square.': 'Batik ceplok dari Jawa: satu bunga di setiap persegi.',
+  'Batik tambal from Java: triangles patched together into squares.': 'Batik tambal dari Jawa: segitiga-segitiga disatukan menjadi persegi.',
+  'Or go straight to a topic': 'Atau langsung ke satu topik',
+  'Maths across the islands': 'Matematika di berbagai pulau',
+  'Travel from west to east. Every stop is a page to try.': 'Jelajahi dari barat ke timur. Setiap perhentian adalah halaman yang bisa kamu coba.',
+  'West Sumatra': 'Sumatera Barat',
+  'Central Java': 'Jawa Tengah',
+  'Sumatra to Papua': 'Sumatera sampai Papua',
+  'On this page': 'Di halaman ini',
   'Grade': 'Kelas',
   'Topic': 'Topik',
   'Start here →': 'Mulai di sini →',
   'For parents & teachers': 'Untuk orang tua & guru',
   '{0} pages': '{0} halaman',
-  'Open': 'Buka',
   // level homes
   'Start with Topic {0} →': 'Mulai dari Topik {0} →',
   'Check your answers straight away, get hints, and see worked solutions.':

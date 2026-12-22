@@ -64,7 +64,7 @@ function setLevel(L) {
   document.body.dataset.level = L ? L.key : 'all';
 }
 const levelSwitch = () => `<nav class="level-switch" aria-label="${tr('Choose a grade')}">${Object.values(LEVELS).map(L =>
-  `<a href="${L.home}" class="${L === current ? 'on' : ''}" ${L === current ? 'aria-current="page"' : ''}>${L.label}</a>`).join('')}<a href="#/">${tr('All grades')}</a></nav>`;
+  `<a href="${L.home}" class="${L === current ? 'on' : ''}" ${L === current ? 'aria-current="page"' : ''}><i data-level="${L.key}"></i><span>${L.label}</span></a>`).join('')}<a class="all" href="#/"><i></i><span>${tr('All grades')}</span></a></nav>`;
 const starStr = n => `${'★'.repeat(n)}<span class="off">${'★'.repeat(3 - n)}</span>`;
 
 let routeNo = 0;
@@ -95,12 +95,33 @@ async function route() {
 }
 window.addEventListener('hashchange', route);
 
-const FEAT = { Core: '🌱', Life: '🌏', Story: '📜', Method: '🔧', Explore: '🔭', Challenge: '★' };
+// Each grade has its own batik cloth (img/batik/*.svg, set as --cloth in css/style.css by data-level).
+const CLOTHS = {
+  p1: { name: 'Kawung', note: tr('Batik kawung from Yogyakarta: four seeds meet at every cross.') },
+  p2: { name: 'Truntum', note: tr('Batik truntum from Surakarta: every tiny flower has eight rays.') },
+  p3: { name: 'Mega Mendung', note: tr('Batik mega mendung from Cirebon: clouds inside clouds, each one smaller.') },
+  p4: { name: 'Parang', note: tr('Batik parang from Java: the same blade repeats along slanting rows.') },
+  p5: { name: 'Ceplok', note: tr('Batik ceplok from Java: one flower in every square.') },
+  p6: { name: 'Tambal', note: tr('Batik tambal from Java: triangles patched together into squares.') },
+};
+// Catalog colours, redrawn as natural dyes that keep white lettering readable.
+const DYES = { '#0f9d94': '#26395c', '#3dbb6b': '#4c6234', '#4aa8ff': '#3a6586', '#7b61ff': '#6b2f4d', '#f2a516': '#8a5a12', '#ff6b5b': '#a8452b' };
+const dye = c => DYES[c] || c;
+
+const glyph = d => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+const FEAT = {
+  Core: glyph('<path d="M12 21v-9M12 12C12 7 8 5 4 5c0 5 3 7 8 7zM12 14c0-4 3-6 8-6 0 4-3 6-8 6z"/>'),
+  Life: glyph('<path d="M4 11l8-7 8 7M6 10v10h12V10M10 20v-6h4v6"/>'),
+  Story: glyph('<path d="M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zM12 6v14"/>'),
+  Method: glyph('<path d="M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3"/>'),
+  Explore: glyph('<circle cx="10" cy="10" r="6"/><path d="M15 15l6 6"/>'),
+  Challenge: glyph('<path d="M12 3l2.700 6 6.300.700-4.700 4.300 1.300 6.500L12 17.300 6.400 20.500l1.300-6.500L3 9.700 9.300 9z"/>'),
+};
 const FEAT_LABEL = { Core: tr('Curriculum Core'), Life: tr('Maths in Life'), Story: tr('Maths Story'), Method: tr('Method'), Explore: tr('Investigation'), Challenge: tr('Challenge') };
 const unitKicker = u => u.kicker || tr('Unit {0}', u.id);
 function topicLink(t) {
   const ready = !!TOPICS[t.id];
-  const num = `<span class="num ${t.feature ? 'feat' : ''}" style="${t.feature ? `background:${t.unit.color}22;color:${t.unit.color}` : ''}">${t.feature ? (FEAT[t.n] || '★') : t.n}</span>`;
+  const num = `<span class="num ${t.feature ? 'feat' : ''}">${t.feature ? (FEAT[t.n] || FEAT.Challenge) : t.n}</span>`;
   if (!ready) return `<li><span class="soon">${num}<span>${t.title}</span><em>${tr('Coming soon')}</em></span></li>`;
   const sc = topicScore(TOPICS[t.id]);
   return `<li><a href="#/t/${t.id}">${num}<span>${t.title}</span><span class="stars" aria-label="${tr('{0} of 3 stars', sc.stars)}">${starStr(sc.stars)}</span></a></li>`;
@@ -111,33 +132,39 @@ const bareTitle = s => String(s).replace(/^(Maths Story|Maths in Life|Method|Inv
 const topicLabel = t => (t.feature ? (FEAT_LABEL[t.n] || t.n) + ': ' : tr('Topic {0}', t.n) + ': ') + bareTitle(t.title);
 const btnAdults = (style = '') => `<a class="btn alt" href="#/about"${style ? ` style="${style}"` : ''}>${tr('For parents & teachers')}</a>`;
 
-// The all-levels index: pick any level and any topic to start from.
+// The front page: a cloth for each grade, a picker for any topic, and pages set across the islands, listed from west to east.
+const TRIP = [['p6K2', tr('West Sumatra')], ['p1S1', 'Jakarta'], ['p3L5', tr('Central Java')], ['p5S3', 'Surabaya'], ['p6K6', 'Makassar'], ['p5L4', tr('Sumatra to Papua')]];
 function renderIndex() {
   document.title = tr('ID Maths Thinkers · Grade 1 to Grade 6');
   const ready = Object.values(LEVELS).map(L => ({ L, topics: allTopics.filter(t => t.level === L.key && TOPICS[t.id]) }));
   const opts = L => ready.find(r => r.L === L).topics.map(t => `<option value="${t.id}">${unitKicker(t.unit) + ' · ' + topicLabel(t)}</option>`).join('');
+  const stars = topics => topics.reduce((n, t) => n + topicScore(TOPICS[t.id]).stars, 0);
   main.innerHTML = `
-  <section class="hero hero-index">
-    <div>
-      <h1>${tr('Choose where to ')}<span>${tr('start.')}</span></h1>
-      <p>${tr('Maths-thinking practice from <b>Grade 1</b> to <b>Grade 6</b>, set around Indonesia and built on Kurikulum Merdeka. Pick any grade, then jump straight to any topic: you do not have to begin at Topic 1.')}</p>
+  <section class="stage wide">
+    <img src="img/stage.webp" width="1600" height="900" alt="${tr('Sari, Hendra, Made and Rina walk past rice terraces and joglo houses below a volcano, drawn in batik style')}">
+    <div class="stage-panel">
+      <div class="stage-komo">${A.svg('-80 -70 160 200', A.leo({ pose: 'wave', mood: 'happy' }), tr('Komo the Komodo dragon'))}</div>
+      <h1>${tr('Choose a cloth.')} <span>${tr('Start thinking!')}</span></h1>
+      <p>${tr('Maths-thinking practice for Grade 1 to Grade 6, set around Indonesia and built on Kurikulum Merdeka. Every grade has its own batik pattern.')}</p>
+    </div>
+  </section>
+  <nav class="rail" aria-label="${tr('Choose a grade')}">${ready.map(({ L, topics }) => `
+    <a class="kain" href="${L.home}" data-level="${L.key}"><span class="kain-cloth"></span>
+      <span class="kain-label"><b>${L.label}</b><span class="kain-name">${CLOTHS[L.key].name}</span><span>${tr('{0} pages', topics.length)}</span><span>${stars(topics)}/${topics.length * 3} ★</span></span></a>`).join('')}
+  </nav>
+  <section class="jump wide">
+    <div class="jump-in">
+      <h2>${tr('Or go straight to a topic')}</h2>
       <form class="picker" id="picker">
         <label>${tr('Grade')} <select id="pkLevel">${Object.values(LEVELS).map(L => `<option value="${L.key}">${L.label}</option>`).join('')}</select></label>
         <label>${tr('Topic')} <select id="pkTopic">${opts(LEVELS.p1)}</select></label>
         <button class="btn coral" type="submit">${tr('Start here →')}</button>
       </form>
-      ${btnAdults()}
     </div>
-    <div class="hero-art">${artLabel(A.heroScene())}</div>
   </section>
-  <div class="level-grid">${ready.map(({ L, topics }) => {
-    const stars = topics.reduce((s, t) => s + topicScore(TOPICS[t.id]).stars, 0);
-    return `<details class="level-card" data-level="${L.key}">
-      <summary><span class="lc-name">${L.label}</span><span class="lc-meta">${tr('{0} pages', topics.length)} · ${stars}/${topics.length * 3} ★</span><a class="btn small" href="${L.home}">${tr('Open')}</a></summary>
-      ${L.units.map(u => `<section class="unit">
-        <div class="unit-top" style="background:${u.color}">${A.UNIT_ICONS[u.icon] ? A.UNIT_ICONS[u.icon]() : ''}<div><small>${unitKicker(u)}</small><h3>${u.title}</h3></div></div>
-        <ol>${u.topics.map(t => topicLink({ ...t, unit: u })).join('')}</ol></section>`).join('')}
-    </details>`; }).join('')}</div>`;
+  <div class="trip-head"><h2>${tr('Maths across the islands')}</h2><p>${tr('Travel from west to east. Every stop is a page to try.')}</p></div>
+  <div class="trip">${TRIP.map(([id, place]) => { const t = allTopics.find(x => x.id === id); return `
+    <a href="#/t/${id}"><img src="${TOPICS[id].img.src}" alt="" loading="lazy" width="1200" height="675"><b>${bareTitle(t.title)}</b><small>${place} · ${LEVELS[t.level].label}</small></a>`; }).join('')}</div>`;
   const lv = main.querySelector('#pkLevel'), tp = main.querySelector('#pkTopic');
   lv.addEventListener('change', () => { tp.innerHTML = opts(LEVELS[lv.value]); });
   main.querySelector('#picker').addEventListener('submit', e => { e.preventDefault(); if (tp.value) location.hash = '#/t/' + tp.value; });
@@ -146,17 +173,17 @@ function renderIndex() {
 // Level home heroes. img: an AI scene (P1 and P2 scenes showed the old lion mascot, so they use the SVG scene instead).
 const HEROES = {
   p1: { h: ["Hello, I'm ", 'Komo!'], p: 'Grade 1 is here! Komo the Komodo dragon brings tens and ones, balances and races, shapes and patterns, counting puzzles and more, all set around Indonesia.',
-    img: { src: 'img/p1/hero.webp', h: 675, alt: 'Sari, Hendra, Made and Rina play congklak on the wooden veranda of a joglo house in Yogyakarta' } },
+    img: { src: 'img/p1/hero-batik.webp', h: 675, alt: 'Sari, Hendra, Made and Rina play congklak on the wooden veranda of a joglo house in Yogyakarta' } },
   p2: { h: ["Let's think with ", 'Komo!'], p: 'Grade 2 is here! Komo the Komodo dragon brings odd and even numbers, magic squares, cube puzzles, tree-planting problems, bar models and more, all set around Indonesia.',
-    img: { src: 'img/p2/hero.webp', h: 675, alt: 'Sari, Hendra, Made and Rina measure a string line and lay out shape blocks on the lawn at Prambanan temple' } },
+    img: { src: 'img/p2/hero-batik.webp', h: 675, alt: 'Sari, Hendra, Made and Rina measure a string line and lay out shape blocks on the lawn at Prambanan temple' } },
   p3: { h: ['Puzzle time with ', 'Komo!'], p: 'Grade 3 is here! Komo the Komodo dragon brings clever ways to add and multiply, magic number shapes, catch-up races, counting tricks and more, all set around Indonesia.',
-    img: { src: 'img/p3/hero.webp', h: 675, alt: 'Sari, Hendra, Made and Rina sort colourful bicycles with clipboards on the old town square of Kota Tua, Jakarta' } },
+    img: { src: 'img/p3/hero-batik.webp', h: 675, alt: 'Sari, Hendra, Made and Rina sort colourful bicycles with clipboards on the old town square of Kota Tua, Jakarta' } },
   p4: { h: ['Think like a ', 'maths detective!'], p: 'Join Komo the Komodo dragon and friends for Grade 4 puzzles set around Indonesia: the warung, the KRL train, the pasar malam and more.',
-    img: { src: 'img/p4/hero.webp', h: 675, alt: 'Sari, Hendra, Made and Rina solve a puzzle on a picnic mat at Merdeka Square, with Monas behind them' } },
+    img: { src: 'img/p4/hero-batik.webp', h: 675, alt: 'Sari, Hendra, Made and Rina solve a puzzle on a picnic mat at Merdeka Square, with Monas behind them' } },
   p5: { h: ['Level up your ', 'maths thinking!'], p: 'Grade 5 is here! Komo the Komodo dragon is back with new puzzles about factors, areas, journeys, clever counting and more, all set around Indonesia.',
-    img: { src: 'img/p5/hero.webp', h: 675, alt: 'Sari, Hendra, Made and Rina draw a grid plan on a jetty by Lake Toba, with Batak houses and hills behind' } },
+    img: { src: 'img/p5/hero-batik.webp', h: 675, alt: 'Sari, Hendra, Made and Rina draw a grid plan on a jetty by Lake Toba, with Batak houses and hills behind' } },
   p6: { h: ['Ready for the ', 'big leagues?'], p: 'Grade 6 is here! Komo the Komodo dragon brings numbers below zero, clever circle shortcuts, arrangements, clock hands, teamwork problems and more, all set around Indonesia.',
-    img: { src: 'img/p6/hero.webp', h: 675, alt: 'Sari, Hendra, Made and Rina plan a boat route on a sea chart on a pier in Labuan Bajo, with phinisi boats in the bay' } },
+    img: { src: 'img/p6/hero-batik.webp', h: 675, alt: 'Sari, Hendra, Made and Rina plan a boat route on a sea chart on a pier in Labuan Bajo, with phinisi boats in the bay' } },
 };
 function renderHome() {
   const L = current, H = HEROES[L.key];
@@ -166,24 +193,34 @@ function renderHome() {
   const art = H.img
     ? `<div class="hero-art hero-photo"><img src="${H.img.src}" width="1200" height="${H.img.h}" alt="${tr(H.img.alt)}">${komo}</div>`
     : `<div class="hero-art">${artLabel(A.heroScene())}</div>`;
-  const hero = `
-  <section class="hero hero-${L.key}">
+  main.innerHTML = `
+  <section class="banner wide"><div class="banner-in">
+    <h1>${tr(H.h[0])}<span>${tr(H.h[1])}</span></h1>
+    <p>${CLOTHS[L.key].note}</p>
+  </div></section>
+  <div class="grade">
+    <aside class="side">
+      <h2>${tr('Grade')}</h2>${levelSwitch()}
+      <h2>${tr('On this page')}</h2>
+      <nav class="part-links" aria-label="${tr('On this page')}">${L.parts.map(p => `<a href="${L.home}" data-part="${p.id}">${p.title}</a>`).join('')}</nav>
+    </aside>
     <div>
-      <h1>${tr(H.h[0])}<span>${tr(H.h[1])}</span></h1>
-      <p>${tr(H.p)} ${tr('Check your answers straight away, get hints, and see worked solutions.')}</p>
-      ${first ? `<a class="btn coral" href="#/t/${first.id}">${first.n === 'Core' ? tr('Start here →') : tr('Start with Topic {0} →', first.feature ? 1 : first.n)}</a>` : ''}
-      ${btnAdults('margin-left:6px')}
+      <section class="grade-hero">
+        ${art}
+        <div><p>${tr(H.p)} ${tr('Check your answers straight away, get hints, and see worked solutions.')}</p>
+        ${first ? `<a class="btn coral" href="#/t/${first.id}">${first.n === 'Core' ? tr('Start here →') : tr('Start with Topic {0} →', first.feature ? 1 : first.n)}</a>` : ''}
+        ${btnAdults()}</div>
+      </section>
+      ${L.parts.map(p => `<section class="part" id="part-${p.id}">
+        <div class="part-head"><span class="tag" style="background:${dye(p.color)}">${p.tag || tr('Part {0}', p.id)}</span><h2>${p.title}</h2><p>${p.blurb}</p></div>
+        ${L.units.filter(u => u.part === p.id).map(u => `
+        <section class="unit" style="--u:${dye(u.color)}">
+          <div class="unit-top"><span>${A.UNIT_ICONS[u.icon]()}</span><div><small>${unitKicker(u)}</small><h3>${u.title}</h3></div></div>
+          <ol>${u.topics.map(t => topicLink({ ...t, unit: u })).join('')}</ol>
+        </section>`).join('')}</section>`).join('')}
     </div>
-    ${art}
-  </section>`;
-  main.innerHTML = `${levelSwitch()}${hero}
-  ${L.parts.map(p => `
-    <div class="part-head"><span class="tag" style="background:${p.color}">${p.tag || tr('Part {0}', p.id)}</span><div><h2>${p.title}</h2><p>${p.blurb}</p></div></div>
-    <div class="units">${L.units.filter(u => u.part === p.id).map(u => `
-      <section class="unit">
-        <div class="unit-top" style="background:${u.color}">${A.UNIT_ICONS[u.icon]()}<div><small>${unitKicker(u)}</small><h3>${u.title}</h3></div></div>
-        <ol>${u.topics.map(t => topicLink({ ...t, unit: u })).join('')}</ol>
-      </section>`).join('')}</div>`).join('')}`;
+  </div>`;
+  main.querySelectorAll('.part-links a').forEach(a => a.addEventListener('click', e => { e.preventDefault(); document.getElementById('part-' + a.dataset.part).scrollIntoView(); }));
 }
 
 const WHO = {
@@ -205,7 +242,7 @@ function renderTopic(id) {
 
   main.innerHTML = `
   <div class="crumbs"><a href="${LEVELS[meta.level].home}">${LEVELS[meta.level].label}</a> › ${unitKicker(u)}: ${u.title}</div>
-  <section class="topic-hero" style="background:linear-gradient(135deg, ${u.color}, ${shade(u.color)})">
+  <section class="topic-hero" style="--u:${dye(u.color)}">
     <div>
       <div class="kicker">${label}</div>
       <h1>${bareTitle(t.title || meta.title)}</h1>
@@ -216,7 +253,7 @@ function renderTopic(id) {
   </section>
 
   <section class="section" id="explore">
-    <div class="section-title"><div class="ico" style="background:var(--sun-l)">🔍</div><h2>${t.explore.title || tr("Let's Explore")}</h2></div>
+    <div class="section-title"><div class="ico"></div><h2>${t.explore.title || tr("Let's Explore")}</h2></div>
     <div class="card"><div class="story">
       <div><p style="margin-top:0">${fmt(t.explore.setup)}</p>${t.explore.img && t.explore.art ? `<div class="art-inline setup-art">${t.explore.art()}</div>` : ''}<div class="steps" id="steps"></div>
         <div class="step-controls"><button class="btn sun" id="nextStep">${tr('Next step ▶')}</button><button class="btn alt small" id="allSteps">${tr('Show all')}</button><span class="step-count" id="stepCount"></span></div></div>
@@ -225,12 +262,12 @@ function renderTopic(id) {
   </section>
 
   <section class="section" id="keys">
-    <div class="section-title"><div class="ico" style="background:var(--grape-l)">💡</div><h2>${tr('Remember')}</h2></div>
-    <div class="keys">${t.keys.map((k, j) => { const c = ['#0f9d94', '#ff6b5b', '#7b61ff', '#f2a516'][j % 4]; return `<div class="key" style="border-color:${c};background:${c}10"><h4 style="color:${c}">${k.title}</h4><p>${fmt(k.text)}</p></div>`; }).join('')}</div>
+    <div class="section-title"><div class="ico"></div><h2>${tr('Remember')}</h2></div>
+    <div class="keys">${t.keys.map((k, j) => { const c = ['#26395c', '#a8452b', '#6b2f4d', '#8a5a12'][j % 4]; return `<div class="key" style="border-color:${c}"><h4 style="color:${c}">${k.title}</h4><p>${fmt(k.text)}</p></div>`; }).join('')}</div>
   </section>
 
   <section class="section" id="practice">
-    <div class="section-title"><div class="ico" style="background:var(--leaf-l)">✏️</div><h2>${tr('Practise')}</h2></div>
+    <div class="section-title"><div class="ico"></div><h2>${tr('Practise')}</h2></div>
     <div class="card score-card" id="score" style="margin-bottom:18px"></div>
     <div class="qlist" id="qlist"></div>
   </section>
@@ -274,12 +311,6 @@ function renderTopic(id) {
 
 // AI illustration: { src, alt, w, h }
 const pic = p => `<img src="${p.src}" alt="${p.alt}" width="${p.w || 1200}" height="${p.h || 676}" loading="lazy" decoding="async">`;
-
-function shade(hex) {
-  const n = parseInt(hex.slice(1), 16);
-  const f = c => Math.max(0, Math.round(c * 0.72)).toString(16).padStart(2, '0');
-  return '#' + f(n >> 16) + f((n >> 8) & 255) + f(n & 255);
-}
 
 function renderProgress() {
   document.title = tr('My Stars · ID Maths Thinkers');

@@ -35,7 +35,7 @@ function jug(level, cap = 1000, { label = '', step = 200 } = {}) {
   g += `<rect x="${x + 2}" y="${y + h - lv}" width="${w - 4}" height="${lv - 2}" fill="#9fd8f5"/>`;
   g += `<path d="M${x + w} ${y + 30} q30 0 30 40 t-30 40" fill="none" stroke="${INK}" stroke-width="3"/>`;
   for (let m = step; m <= cap; m += step) { const yy = y + h - m / cap * h; g += `<line x1="${x}" y1="${yy}" x2="${x + 14}" y2="${yy}" stroke="${INK}" stroke-width="2"/>` + T(x - 6, yy + 4, `${m}`, { size: 11, anchor: 'end' }); }
-  g += T(x - 6, y - 4, 'mL', { size: 11, anchor: 'end', fill: '#4a5670' });
+  g += T(x - 6, y - 10, 'mL', { size: 11, anchor: 'end', fill: '#4a5670' });
   return svg(`0 0 170 ${h + 40}`, g, label || `A measuring jug filled with water to ${level} mL`, 'style="max-width:170px"');
 }
 

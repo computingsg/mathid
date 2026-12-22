@@ -168,3 +168,10 @@ Elements: Bilangan, Aljabar, Pengukuran, Geometri, Analisis Data dan Peluang.
   of cylinders/cones, mean/median/mode as formal statistics (SMP), ratio problems beyond unit rates, speed formulas
   (SMP), permutations and combinations, pigeonhole principle, chickens-and-rabbits supposition, clock-hand angles, work
   rates, defined operations, inequalities. They stay as HOTS enrichment: say so in `adult` and the table.
+
+## The batik look
+
+- Colours, fonts and layout live in `css/style.css`. The palette follows Javanese batik dyes: cream cloth, sogan brown, terracotta, indigo, turmeric, leaf green and plum. Headings use Laila and text uses Andika, a typeface made for new readers.
+- Each grade has its own cloth in `img/batik/`: kawung (1), truntum (2), mega mendung (3), parang (4), ceplok (5) and tambal (6). `CLOTHS` in `js/app.js` holds the names and notes.
+- Diagram colours are changed only in shade by the rules at the end of `css/style.css`, so a bar that a question calls red is still red.
+- Pictures drawn in the batik style have names ending in `-batik.webp`. Any other picture gets a light brown wash from the stylesheet.
