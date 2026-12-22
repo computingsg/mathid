@@ -86,7 +86,7 @@ const t03 = {
   title: 'Recurring Decimals to Fractions',
   intro: 'Some decimals never end: 0.272727… goes on forever. Yet every recurring decimal is secretly a fraction. Learn the multiply-and-subtract trick that makes the endless tail vanish.',
   skills: ['Recurring decimals', 'Multiply and subtract', 'Simplest form'],
-  img: { src: 'img/p6/t03-banner.webp', alt: 'Sari at a stone table in the open ground-floor lobby of her block of flats, delighted as a never-ending rainbow ribbon streams out of her calculator' },
+  img: { src: 'img/p6/t03-banner.webp', alt: 'Sari sits in a pendopo, delighted as a never-ending ribbon with a repeating batik pattern streams out of a little box.' },
   explore: {
     setup: 'Sari is doing homework at the study corner in the ground-floor lobby of her block of flats (rusun) in Surabaya. She works out 3 ÷ 11 on her calculator and the screen shows <b>0.27272727…</b> The 27 repeats forever. We write it as ' + R('0.(27)') + ', with dots over the first and last digit of the repeating block.',
     img: { src: 'img/p6/t03-explore.webp', alt: 'Sari and Made doing homework together at a stone table in a sunny ground-floor lobby, with worksheets and a calculator' },
@@ -391,7 +391,7 @@ const S2 = {
   title: 'The Knotted Rope at the Community Garden',
   intro: 'How do you mark a perfect square corner with no set square? Pak Slamet\'s community garden needs one, and a simple knotted rope holds the secret of one of the most famous facts in maths.',
   skills: ['Right angles', 'Squares on the sides', 'a² + b² = c²'],
-  img: { src: 'img/p6/s2-banner.webp', alt: 'Residents of all ages tend chilli, vegetables and climbing gourds in raised planter beds at the foot of a block of flats' },
+  img: { src: 'img/p6/s2-banner.webp', alt: 'Neighbours of all ages tend chilli, kangkung and climbing gourds in a kampung community garden.' },
   explore: {
     setup: 'Pak Slamet is building a new rectangular planter bed at the community garden of their housing estate (kompleks perumahan) in Depok. Its corners must be perfect right angles, but no set square is big enough. Komo hands Sari and Hendra a rope with knots tied at <b>12 equal gaps</b>.',
     img: { src: 'img/p6/s2-explore.webp', alt: 'Pak Slamet, Sari and Hendra stretch a knotted rope into a right-angled triangle on the grass beside an unfinished planter frame' },

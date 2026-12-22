@@ -70,7 +70,7 @@ const t15 = {
   title: 'Clock Hands on the Move',
   intro: 'The two hands of a clock are like two runners on a round track. The minute hand is faster, so it keeps <b>catching up</b> with the hour hand. Use speed, distance and time to find exactly when the hands meet, form a right angle or make a straight line.',
   skills: ['Speeds of the hands', 'Catching up', 'Overlap, right angle, straight line'],
-  img: { src: 'img/p6/t15-banner.webp', alt: 'Pupils in football kits do drills with cones and balls on the school field while their coach blows a whistle; a big round clock hangs on the school building behind them.' },
+  img: { src: 'img/p6/t15-banner.webp', alt: 'Children run round the garden of Jam Gadang, the clock tower of Bukittinggi in West Sumatra.' },
   explore: {
     setup: 'Made\'s football training starts at <b>3 o\'clock</b>. Coach says, "We stop for a drink when the two hands of the clock <b>first overlap</b>." At exactly what time is the drink break?',
     img: { src: 'img/p6/t15-explore.webp', alt: 'Made and his football coach look up at the clock in the sports pavilion; the hour hand points to 3 and the minute hand points straight up.' },

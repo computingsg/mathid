@@ -63,7 +63,7 @@ const t01 = {
   img: { src: 'img/p1/t01-banner.webp', alt: 'In a Grade 1 classroom, children bundle ice-cream sticks into tens with rubber bands while their teacher smiles.' },
   explore: {
     setup: 'Rina\'s block of flats (rusun) in Pontianak is Block <b>66</b>. "The two 6s look the same," she says. "Do they mean the same thing?"',
-    img: { src: 'img/p1/t01-explore.webp', alt: 'Rina, in a yellow dress, points up at her block of flats. Bicycles and a stone table stand on the ground floor.' },
+    img: { src: 'img/p1/t01-explore.webp', alt: 'Rina points up at her block of flats (rusun) in Pontianak, with laundry on the balconies, parked motorbikes and a small warung below.' },
     art: () => blocks(0, 6, 6, { label: '66 in base-ten blocks: 6 tens rods and 6 ones cubes' }),
     steps: [
       { who: 'chloe', mood: 'think', text: 'They are both 6. So they must be the same… right?' },

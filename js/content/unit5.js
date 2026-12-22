@@ -364,7 +364,7 @@ const t15 = {
   title: 'Trains Crossing Bridges',
   intro: 'A train is long! So when it crosses a bridge, it has to travel further than the bridge itself. Learn to follow the front of the train and you\'ll never be fooled.',
   skills: ['Speed', 'Length and distance', 'Diagrams'],
-  img: { src: 'img/p4/t15-banner.webp', alt: 'A train crossing a long bridge over a river near a park and apartment blocks' },
+  img: { src: 'img/p4/t15-banner.webp', alt: 'A long train crosses a tall steel viaduct over a valley of rice terraces in West Java.' },
   art: () => svg('0 0 360 220', panel(360, 220, `
     <circle cx="300" cy="36" r="18" fill="#ffd45c"/>${A.cloud(30, 16, .7)}${A.cloud(170, 30, .5)}
     <path d="M0 132 V96 q30 -14 70 -4 V132z" fill="#8edb9f" ${S} stroke-width="2.4"/>
@@ -380,7 +380,7 @@ const t15 = {
     ${tx(180, 200, 'a long railway bridge', { size: 16, fill: '#fff', b: true })}`, '#e3f4ff'), 'A train crossing a long railway bridge over the water'),
   explore: {
     setup: 'Made and Rina are at a park beside a river. A KRL Commuter Line train <b>140 m</b> long is about to cross a bridge <b>160 m</b> long. It travels at <b>20 m/s</b>, which means 20 metres every second. Made has his stopwatch ready!',
-    img: { src: 'img/p4/t15-explore.webp', alt: 'Made with a stopwatch and Rina watching a train cross a bridge' },
+    img: { src: 'img/p4/t15-explore.webp', alt: 'Made, with a stopwatch, and Rina watch a KRL train cross a bridge from a riverside park.' },
     svgArt: () => svg('0 0 340 300', panel(340, 300, `
       ${A.cloud(16, 14, .6)}${A.cloud(200, 8, .5)}
       ${A.hdb(14, 40, 54, 80, '#ffd2cc', 5)}${A.hdb(270, 30, 56, 90, '#cdeee0', 6)}

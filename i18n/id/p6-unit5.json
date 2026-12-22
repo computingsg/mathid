@@ -4,7 +4,7 @@
  "p6t15|skills.0": "Kecepatan kedua jarum",
  "p6t15|skills.1": "Mengejar",
  "p6t15|skills.2": "Berimpit, siku-siku, garis lurus",
- "p6t15|img.alt": "Murid-murid berseragam sepak bola berlatih dengan kerucut dan bola di lapangan sekolah sementara pelatih meniup peluit; sebuah jam dinding bundar besar tergantung di gedung sekolah di belakang mereka.",
+ "p6t15|img.alt": "Anak-anak berlari mengelilingi taman Jam Gadang, menara jam di Bukittinggi, Sumatera Barat.",
  "p6t15|explore.setup": "Latihan sepak bola Made dimulai <b>pukul 3 tepat</b>. Pelatih berkata, \"Kita istirahat minum saat kedua jarum jam <b>pertama kali berimpit</b>.\" Pukul berapa tepatnya istirahat minum itu?",
  "p6t15|explore.img.alt": "Made dan pelatih sepak bolanya menatap jam di paviliun olahraga; jarum jam menunjuk angka 3 dan jarum menit menunjuk lurus ke atas.",
  "p6t15|explore.steps.0.text": "Pukul 3 tepat, kedua jarum terpisah 90°. Jarum menit harus mengejar 90°. Tapi jarum jam juga terus bergerak!",

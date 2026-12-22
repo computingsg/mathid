@@ -129,7 +129,7 @@ const t23 = {
   title: 'Page Number Problems',
   intro: 'How many digits does it take to number every page of a book? Instead of counting one by one, split the pages into groups, count each group, and <b>add</b>. That is the <b>addition principle</b>!',
   skills: ['Splitting into cases', 'Place value', 'Working backwards'],
-  img: { src: 'img/p4/t23-banner.webp', alt: 'Rows of letterboxes on the ground floor of a block of flats' },
+  img: { src: 'img/p4/t23-banner.webp', alt: 'Children read on woven mats around a motorbike library (pustaka keliling) under a banyan tree.' },
   art: t23art,
   explore: {
     setup: 'At a block of flats (rusun) in Surabaya, the ground-floor lobby has <b>128</b> new letterboxes, numbered 1 to 128. Pak Hasan from the RT (neighbourhood association) will number them with digit stickers, one sticker for each digit. So letterbox 7 needs 1 sticker, and letterbox 25 needs 2 stickers.',

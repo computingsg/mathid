@@ -237,7 +237,7 @@ const t04 = {
   title: 'Prime and Composite Numbers',
   intro: 'Some numbers can be arranged into neat rectangles in many ways. Others refuse to be anything but one long line! Meet the <b>primes</b>, the building blocks of every whole number.',
   skills: ['Primes', 'Composites', 'Odd and even'],
-  img: { src: 'img/p5/t04-banner.webp', alt: 'Pupils racing to the finish line at a school sports day while classmates cheer' },
+  img: { src: 'img/p5/t04-banner.webp', alt: 'A kue seller arranges onde-onde and klepon in neat rows on banana leaves at a morning market while two children look on.' },
   art: () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" fill="#fff6e4"/>
     <g transform="translate(22 30)">${kuehArray(3, 4, '12 = 3 × 4 ✓ rectangle', '#ff8fb1')}</g>
     <g transform="translate(22 140)">${kuehArray(1, 7, '7: only 1 row!', '#3dbb6b')}</g>

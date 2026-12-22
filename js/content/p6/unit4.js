@@ -49,7 +49,7 @@ const t13 = {
   title: 'Arrangements',
   intro: 'How many ways can 5 friends line up for a photo? When the <b>order matters</b>, fill the places one at a time and multiply. Then learn two clever tricks: <b>tie together</b> things that must stay side by side, and <b>use the gaps</b> for things that must stay apart.',
   skills: ['Order matters', 'Tie together', 'Use the gaps'],
-  img: { src: 'img/p6/t13-banner.webp', alt: 'A teacher sets up a camera on a tripod while five pupils in school uniform line up in a row for a class photo in the school courtyard.' },
+  img: { src: 'img/p6/t13-banner.webp', alt: 'Young Saman dancers from Aceh kneel shoulder to shoulder in one long row, clapping in rhythm.' },
   explore: {
     setup: 'For the Gerakan Literasi Sekolah (school reading movement) display at the school library, Rina must arrange <b>5 different books</b> on a shelf in a row. <b>2</b> of them are Indonesian picture books, and the librarian wants those two <b>next to each other</b>.',
     img: { src: 'img/p6/t13-explore.webp', alt: 'A girl arranges a row of picture books on a low shelf in the school library while her teacher watches; two of the books are tied together with a red ribbon.' },

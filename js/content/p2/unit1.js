@@ -31,7 +31,7 @@ const t01 = {
   title: 'Odd and Even Numbers',
   intro: 'A number is <b>even</b> if you can put that many things into <b>pairs</b> with none left over: 2, 4, 6, 8, 10, … A number is <b>odd</b> if there is always <b>1 left over</b>: 1, 3, 5, 7, 9, … To check a big number, look at its <b>ones digit</b>.',
   skills: ['Pair them up', 'Look at the ones digit', 'Odd and even rules'],
-  img: { src: 'img/p2/t01-banner.webp', alt: 'A class of pupils walks in pairs, holding hands, along a school corridor behind their teacher.' },
+  img: { src: 'img/p2/t01-banner.webp', alt: 'Pupils in red-and-white uniforms walk to school in pairs along a path between rice fields, with a volcano in the distance.' },
   explore: {
     setup: 'Hendra is setting the table for dinner. He finds <b>11</b> chopsticks in the drawer. Can he give every person a <b>pair</b>?',
     img: { src: 'img/p2/t01-explore.webp', alt: 'In his family\'s flat in Medan, Hendra sets chopsticks beside four bowls on a round table while his mother brings steamed fish and his grandmother brings a pot of soup.' },

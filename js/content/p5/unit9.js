@@ -64,7 +64,7 @@ const t22 = {
   title: 'Counting Shortest Routes',
   intro: 'How many different shortest ways are there to walk from home to school on a grid of streets? Too many to draw one by one, but a clever <b>adding trick</b> counts them all.',
   skills: ['Addition principle', 'Labelling points', 'Grids'],
-  img: { src: 'img/p5/t22-banner.webp', alt: 'A grid of streets between colourful blocks of flats in a housing estate (kompleks perumahan), seen from above' },
+  img: { src: 'img/p5/t22-banner.webp', alt: 'A town seen from above, with straight streets between red-tiled roofs, a mosque, a church, a school and a market.' },
   explore: {
     img: { src: 'img/p5/t22-explore.webp', alt: 'Two pupils tracing routes with their fingers on a big street map on a classroom table' },
     setup: 'Sari walks from her block <b>A</b> to the MRT station <b>B</b>. The paths make a grid, 4 blocks across and 2 blocks up. She always walks <b>right</b> or <b>up</b>, so every route is a shortest route. How many different shortest routes are there?',
@@ -132,7 +132,7 @@ const t23 = {
   title: 'Shortest Routes on Tricky Maps',
   intro: 'Real maps are not perfect rectangles. There are ponds, staircases, closed roads and shortcuts. The adding trick still works: you just have to be careful at the tricky corners.',
   skills: ['Irregular grids', 'Closed roads', 'Shortcuts'],
-  img: { src: 'img/p5/t23-banner.webp', alt: 'Children walking along a path around a park pond with a wooden bridge and blocks of flats behind' },
+  img: { src: 'img/p5/t23-banner.webp', alt: 'Children choose their way through the stairways and alleys of a rainbow-coloured hillside kampung in Malang.' },
   explore: {
     img: { src: 'img/p5/t23-explore.webp', alt: 'A boy climbing wide stone steps in a park' },
     setup: 'The wide stone steps in the park have tiles that make a grid shaped like a staircase. Hendra starts at the bottom-left corner <b>A</b> and climbs to the top-right corner <b>B</b>, always moving <b>right</b> or <b>up</b> along the lines. How many shortest routes are there?',

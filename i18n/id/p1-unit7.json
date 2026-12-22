@@ -63,7 +63,7 @@
  "p1t20|skills.0": "Mulai dari setiap titik",
  "p1t20|skills.1": "Hitung dengan urutan",
  "p1t20|skills.2": "Temukan pola 1 + 2 + 3 …",
- "p1t20|img.alt": "Sebuah minibus kuning penuh anak yang melambai melaju di jalan melewati halte dan gedung rusun.",
+ "p1t20|img.alt": "Angkot hijau berisi anak-anak yang melambai melaju di jalan rindang di Bandung, dengan gunung di belakangnya.",
  "p1t20|explore.setup": "Sebuah bus antar-jemput melewati jalan lurus di Bogor dengan <b>4</b> halte: A, B, C, dan D. Sopirnya perlu satu kartu tarif untuk setiap perjalanan <b>di antara dua halte</b> (A ke B sama dengan B ke A). Ada berapa perjalanan yang berbeda?",
  "p1t20|explore.img.alt": "Made dan Rina menunggu di halte di samping jalan lurus yang panjang dan dinaungi pepohonan.",
  "p1t20|explore.steps.0.text": "A ke B, B ke C, C ke D… hanya 3 perjalanan?",
