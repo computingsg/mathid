@@ -34,13 +34,13 @@ const t02 = {
   intro: 'When things can be arranged in equal rows with nothing left over, factors are at work. Learn to find <b>every</b> factor of a number, quickly and without missing any.',
   skills: ['Factors', 'Multiples', 'Factor pairs'],
   art: () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" fill="#dff3ff"/>
-    ${A.cloud(250, 18, .6)}${A.hdb(14, 30, 70, 130, '#ffe3b3', 6)}
+    ${A.cloud(250, 18, .6)}${A.house(14, 30, 70, 130, '#ffe3b3')}
     <path d="M0 150 h360 v50 a20 20 0 0 1 -20 20 h-320 a20 20 0 0 1 -20 -20z" fill="#bfe8c9"/>
     <rect x="132" y="66" width="214" height="146" rx="14" fill="#fff8ea" stroke="${INK}" stroke-width="2.5"/>
     ${[0, 1, 2].map(r => [0, 1, 2, 3].map(c => pot(166 + c * 48, 98 + r * 40, ['#3dbb6b', '#2fa35b', '#58c97c'][r])).join('')).join('')}
     <rect x="150" y="16" width="190" height="36" rx="18" fill="#0f9d94"/>
     ${T(245, 40, 0, '3 rows of 4 = 12', { size: 18, fill: '#fff', font: 'Baloo 2, sans-serif' })}
-    ${kid('arjun', { x: 70, y: 96, s: .8, pose: 'wave' })}`, 'Made beside 12 potted plants arranged in 3 rows of 4 at a rooftop garden'),
+    ${kid('arjun', { x: 70, y: 96, s: .8, pose: 'wave' })}`, 'Made beside 12 potted plants arranged in 3 rows of 4 in a garden'),
   explore: {
     setup: 'It\'s the school\'s Sumpah Pemuda (Youth Pledge Day) concert! Bu Ani needs <b>36 chairs</b> in the school hall for the parents watching the dances. She wants <b>equal rows</b>, with no chair left over.',
     img: { src: 'img/p5/t02-explore.webp', alt: 'Pupils helping a teacher arrange chairs into equal rows in a school hall, with children in traditional costumes in the background' },

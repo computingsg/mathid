@@ -182,7 +182,7 @@ const bannerArt = () => {
 const exploreArt = () => {
   const sec = [61, 170, 279];
   return svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#e6f4ff"/>
-    ${A.hdb(26, 52, 86, 110, '#cdeee0', 5)}${A.hdb(220, 44, 96, 118, '#ffd2cc', 5)}${A.cloud(120, 46, .7)}
+    ${A.house(26, 52, 86, 110, '#cdeee0')}${A.house(220, 44, 96, 118, '#ffd2cc')}${A.cloud(120, 46, .7)}
     <rect x="0" y="0" width="340" height="30" fill="#dfe6ee"/><path d="M0 30 h340" ${S}/>
     <rect x="0" y="236" width="340" height="64" fill="#e8dcc8"/>
     <rect x="0" y="160" width="340" height="76" fill="#f4efe6" ${S}/>
@@ -193,7 +193,7 @@ const exploreArt = () => {
     <path d="M0 236 h340" ${S}/>
     ${kid('arjun', { x: 52, y: 230, s: .58, pose: 'think', mood: 'think' })}
     ${kid('aisyah', { x: 296, y: 230, s: .58, pose: 'wave', flip: true })}`,
-  'A corridor on the 9th floor of a block of flats: pillars split the railing into sections A, B and C. Four pigeons rest on it, two of them in section C. Made and Sari watch.');
+  'A station footbridge: posts split the railing into sections A, B and C. Four pigeons rest on it, two of them in section C. Made and Sari watch.');
 };
 
 const bagStep = () => {

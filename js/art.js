@@ -115,14 +115,19 @@ export function tree(x, y, s = 1) {
    <path d="M-52 -46 q-6 -26 22 -30 q8 -22 34 -16 q24 -12 40 8 q26 2 18 30 q-4 10 -20 10 h-80 q-14 0 -14 -2z" fill="#3dbb6b" ${S}/>
    <path d="M-30 -60 q10 -8 20 -4 M14 -66 q12 -4 22 6" fill="none" stroke="#2c9654" stroke-width="3" stroke-linecap="round"/></g>`;
 }
-export function hdb(x, y, w, h, c, floors) {
-  let win = '';
-  const fh = h / floors;
-  for (let f = 0; f < floors - 1; f++) for (let i = 0; i < Math.floor(w / 18); i++)
-    win += `<rect x="${x + 8 + i * 18}" y="${y + 10 + f * fh}" width="10" height="${fh * .45}" rx="2" fill="#cfe9ff"/>`;
-  return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" fill="${c}" ${S}/>${win}
-    <rect x="${x - 4}" y="${y - 8}" width="${w + 8}" height="12" rx="4" fill="#fff" ${S}/>
-    <rect x="${x + w / 2 - 12}" y="${y + h - 24}" width="24" height="24" fill="#5d6b88"/>`;
+// A red-roofed kampung house that fills the box x, y, w, h.
+export function house(x, y, w, h, c) {
+  const top = y + h * .42, wall = h * .58, ww = w * .16, wh = Math.min(wall * .4, ww * 1.3);
+  const win = k => `<rect x="${x + w * k}" y="${top + wall * .24}" width="${ww}" height="${wh}" rx="2" fill="#cfe9ff" ${S} stroke-width="2"/>`;
+  return `<rect x="${x + w * .07}" y="${top}" width="${w * .86}" height="${wall}" fill="${c}" ${S}/>
+    <path d="M${x - w * .06} ${top + 3} L${x + w * .22} ${y + h * .2} L${x + w * .36} ${y + h * .16} L${x + w * .5} ${y} L${x + w * .64} ${y + h * .16} L${x + w * .78} ${y + h * .2} L${x + w * 1.06} ${top + 3}z" fill="#d9694a" ${S}/>
+    ${win(.16)}${win(.68)}<rect x="${x + w * .41}" y="${top + wall * .28}" width="${w * .18}" height="${wall * .72}" fill="#8a5a3c" ${S} stroke-width="2"/>`;
+}
+// A coconut palm; (x, y) is the foot of the trunk.
+export function palm(x, y, s = 1) {
+  return `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-5 0 q-4 -50 8 -96 l8 2 q-10 44 -5 94z" fill="#a9764a" ${S}/>
+    ${[[-50, -84], [-44, -116], [-8, -136], [34, -130], [62, -104], [54, -76]].map(([a, b]) => `<path d="M7 -96 Q${a * .5} ${b - 14} ${a} ${b} Q${a * .5} ${b + 8} 7 -96z" fill="#3dbb6b" ${S} stroke-width="2.4"/>`).join('')}
+    <circle cx="2" cy="-92" r="6" fill="#8a5a3c"/><circle cx="13" cy="-90" r="6" fill="#8a5a3c"/></g>`;
 }
 export function mrt(x, y, s = 1) {
   const car = cx => `<rect x="${cx}" y="0" width="96" height="36" rx="12" fill="#f4f6fb" ${S}/>
@@ -140,21 +145,21 @@ export function heroScene() {
   <rect width="520" height="400" rx="28" fill="url(#${g})"/>
   <circle cx="440" cy="70" r="34" fill="#ffd45c"/><circle cx="440" cy="70" r="46" fill="#ffd45c" opacity=".25"/>
   ${cloud(40, 50, 1.1)}${cloud(250, 30, .8)}${cloud(330, 100, .7)}
-  ${hdb(30, 120, 90, 170, '#ffe3b3', 8)}${hdb(132, 90, 80, 200, '#cdeee0', 9)}${hdb(380, 130, 100, 160, '#ffd2cc', 7)}
-  <rect x="0" y="246" width="520" height="16" fill="#c9cfdc" ${S}/>
-  <rect x="80" y="262" width="16" height="40" fill="#c9cfdc" ${S}/><rect x="300" y="262" width="16" height="40" fill="#c9cfdc" ${S}/>
-  ${mrt(150, 212, .72)}
+  <path d="M150 262 L262 104 q12 -12 24 0 L420 262z" fill="#8fa3d8" ${S}/><path d="M236 141 L262 104 q12 -12 24 0 L313 137 q-14 12 -24 0 q-14 16 -26 2 q-14 12 -27 2z" fill="#c9d3f2"/>
+  <path d="M0 252 q130 -26 260 0 t260 0 v148 h-520z" fill="#b9e6a2"/>
+  <path d="M0 268 q130 -26 260 0 t260 0 M0 284 q130 -26 260 0 t260 0" fill="none" stroke="#7cc47f" stroke-width="4"/>
+  ${palm(26, 300, 1.15)}${palm(500, 300, 1.1)}
+  ${house(52, 176, 128, 122, '#ffe3b3')}${house(350, 184, 118, 114, '#cdeee0')}
   <path d="M0 300 q130 -20 260 0 t260 0 v100 h-520z" fill="#8edb9f"/>
   <path d="M0 330 q130 -14 260 0 t260 0 v70 h-520z" fill="#6fcf87"/>
-  ${tree(470, 330, .8)}${tree(46, 335, .7)}
   ${kid('aisyah', { x: 72, y: 250, s: .95, pose: 'wave' })}
   ${kid('weiming', { x: 166, y: 258, s: .9, pose: 'cheer' })}
   ${kid('arjun', { x: 362, y: 254, s: .92, pose: 'think', mood: 'think' })}
   ${kid('chloe', { x: 452, y: 260, s: .88, pose: 'wave', flip: true })}
   <g class="float">${leo({ x: 264, y: 246, s: .98, pose: 'wave' })}</g>
   <g font-family="Baloo 2, sans-serif" font-weight="800">
-    <text x="230" y="150" font-size="34" fill="#ff6b5b">+</text><text x="330" y="150" font-size="30" fill="#7b61ff">×</text>
-    <text x="20" y="110" font-size="30" fill="#0f9d94">½</text><text x="292" y="120" font-size="34" fill="#ffb000">?</text>
+    <text x="180" y="130" font-size="34" fill="#ff6b5b">+</text><text x="352" y="180" font-size="30" fill="#7b61ff">×</text>
+    <text x="20" y="110" font-size="30" fill="#0f9d94">½</text><text x="130" y="160" font-size="34" fill="#e08a00">?</text>
     <text x="455" y="150" font-size="26" fill="#4aa8ff">0.5</text>
   </g>`, 'Pupils and Komo the Komodo dragon in an Indonesian neighbourhood');
 }

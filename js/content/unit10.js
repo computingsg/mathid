@@ -226,7 +226,7 @@ const t24 = {
       hint: 'Pick a snack first. How many drinks can go with <b>each</b> snack?',
       solution: ['Step 1: choose a snack. There are 5 choices.', 'Step 2: choose a drink. Each snack can go with any of the 3 drinks.', 'So there are 5 lots of 3: 5 × 3 = <b>15</b> snack sets.'] },
     { id: 'b', level: 1, type: 'mcq', prompt: 'Siti is going from her home in Bekasi to Kebun Raya Bogor, changing at the Manggarai KRL interchange on the way. From her home to the interchange she can travel in <b>3</b> ways (A, B or C). From the interchange to the garden she can travel in <b>2</b> ways (1 or 2). How many different ways can she make the whole trip?',
-      art: svg('0 0 400 170', `${A.hdb(14, 50, 52, 76, '#ffe3b3', 4)}
+      art: svg('0 0 400 170', `${A.house(14, 50, 52, 76, '#ffe3b3')}
         <path d="M68 88 Q119 30 170 88" fill="none" stroke="${CORAL}" stroke-width="5" stroke-linecap="round"/><path d="M68 88 H170" fill="none" stroke="${SUN}" stroke-width="5" stroke-linecap="round"/><path d="M68 88 Q119 146 170 88" fill="none" stroke="${GRAPE}" stroke-width="5" stroke-linecap="round"/>
         ${[['A', 59, CORAL], ['B', 88, SUN], ['C', 117, GRAPE]].map(([t, y, c]) => `<circle cx="119" cy="${y}" r="12" fill="#fff" stroke="${c}" stroke-width="3"/><text x="119" y="${y + 5}" text-anchor="middle" ${BODY} font-size="14" fill="${INK}">${t}</text>`).join('')}
         <rect x="170" y="64" width="62" height="48" rx="10" fill="#f4f6fb" ${S}/><rect x="170" y="64" width="62" height="13" rx="5" fill="#e1484b"/><text x="201" y="102" text-anchor="middle" ${HEAD} font-size="18" fill="${INK}">KRL</text>

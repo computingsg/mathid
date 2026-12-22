@@ -420,7 +420,7 @@ const S1 = {
   img: { src: 'img/p4/s1-banner-id.webp', alt: 'Pupils in red and blue team T-shirts run a relay race on a grassy school field under coconut palms.' },
   art: () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" fill="#e6f5ff"/>
     ${A.cloud(150, 50, .7)}${A.cloud(250, 62, .55)}
-    ${A.hdb(14, 58, 60, 70, '#ffe3b3', 5)}${A.hdb(286, 48, 60, 80, '#d9e8ff', 6)}
+    ${A.house(14, 58, 60, 70, '#ffe3b3')}${A.house(286, 48, 60, 80, '#d9e8ff')}
     ${bunting(12)}
     <text x="180" y="70" text-anchor="middle" ${HEAD} font-size="24" fill="${BLU}">SPORTS DAY</text>
     <rect x="0" y="118" width="360" height="102" fill="#8edb9f"/>
@@ -430,7 +430,7 @@ const S1 = {
     <rect x="296" y="96" width="6" height="52" fill="#9aa4b5" stroke="${A.ink}" stroke-width="2"/><path d="M299 100 l28 -6 v14 l-28 6z" fill="#fff" stroke="${A.ink}" stroke-width="2"/><text x="313" y="109" text-anchor="middle" ${NUM} font-size="9" fill="${A.ink}">FINISH</text>
     ${speedLines(98, 116, .9)}<g transform="rotate(8 128 125)">${kid(RUNNER.hafiz, { x: 128, y: 92, s: .52, pose: 'wave' })}${baton(150, 95)}</g>
     ${speedLines(198, 140, .9)}<g transform="rotate(8 228 149)">${kid(RUNNER.daniel, { x: 228, y: 116, s: .52, pose: 'wave', mood: 'think' })}${baton(250, 119)}</g>
-    ${leo({ x: 40, y: 152, s: .4, pose: 'wave' })}`, 'Sports Day: a Blue Team runner and a Red Team runner race with batons on a school track, with blocks of flats, bunting and Komo cheering'),
+    ${leo({ x: 40, y: 152, s: .4, pose: 'wave' })}`, 'Sports Day: a Blue Team runner and a Red Team runner race with batons on a school track, with houses, bunting and Komo cheering'),
   explore: {
     title: 'The Story',
     setup: 'It is Sports Day at SD Negeri Sukamaju! The last event is the <b>Grade 4 Team Relay</b>. Each team sends <b>3 runners</b>, one for each 100 m leg. The timekeepers time every leg, and on each leg the team with the <b>faster</b> runner wins that leg. Win <b>2 of the 3 legs</b> and your team takes the trophy. Hendra is the <b>Blue Team</b> captain. The <b>Red Team</b> captain, Dewi, has already pinned her running order on the board.',

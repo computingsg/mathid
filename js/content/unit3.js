@@ -513,7 +513,7 @@ const L2 = {
       <rect x="0" y="0" width="340" height="40" rx="20" fill="#d4dbe8"/><rect x="0" y="28" width="340" height="14" fill="#c2cadb" ${S}/>
       <rect x="22" y="42" width="34" height="168" fill="#f3e3c3" ${S}/><rect x="284" y="42" width="34" height="168" fill="#f3e3c3" ${S}/>
       ${hexPatch(0, 205, 340, 95, 22, ['#86dca0', '#c9f0d4', '#e9f9ee'])}
-      ${kid('aisyah', { x: 115, y: 105, s: .82, pose: 'wave' })}${kid('arjun', { x: 225, y: 108, s: .8, pose: 'think', mood: 'think' })}`, 'Sari and Made in an apartment lobby with a hexagon-tiled floor'),
+      ${kid('aisyah', { x: 115, y: 105, s: .82, pose: 'wave' })}${kid('arjun', { x: 225, y: 108, s: .8, pose: 'think', mood: 'think' })}`, 'Sari and Made on a park path laid with hexagon paving blocks'),
     steps: [
       { who: 'aisyah', text: 'The tiles cover the whole floor. There are no gaps between them and none of them overlap. How do they fit so well?' },
       { who: 'leo', text: 'A pattern of shapes that covers a flat surface with <b>no gaps and no overlaps</b> is called a <b>tessellation</b>. The secret is at the <b>corners</b>. Look at a point where tiles meet: square tiles have 4 corners of 90° meeting there.',
