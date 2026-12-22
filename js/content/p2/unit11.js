@@ -68,7 +68,7 @@ const K1 = {
   title: 'Bundles of Ten',
   intro: 'Counting a big pile one by one is slow. Tie the sticks in <b>tens</b> and you can see the number straight away!',
   skills: ['Tens and ones', 'Compare numbers to 100', 'Number order'],
-  img: { src: 'img/p2/k1-banner.webp', alt: 'Two girls tie thin palm-leaf sticks into bundles on a woven mat on a village house veranda' },
+  img: { src: 'img/p2/k1-batik.webp', alt: 'Two girls tie thin palm-leaf sticks into bundles on a woven mat on a village house veranda' },
   explore: {
     setup: 'Bu Ani asks the class to bring <b>lidi</b>, the thin sticks inside a coconut leaf. Sari and Rina tip theirs into one pile. How many sticks do they have?',
     art: () => lidi(4, 7, '4 bundles of ten sticks and 7 single sticks'),
@@ -112,7 +112,7 @@ const K2 = {
   title: 'Congklak Seeds: + and − to 20',
   intro: 'Congklak is a game of counting seeds. Let\'s use the seeds to add and take away in a clever way: <b>make a ten</b> first!',
   skills: ['Make a ten', 'Add and take away to 20', 'Missing numbers'],
-  img: { src: 'img/p2/k2-banner.webp', alt: 'A boy and a girl play congklak with small shells on a carved wooden board, sitting on a terrace' },
+  img: { src: 'img/p2/k2-batik.webp', alt: 'A boy and a girl play congklak with small shells on a carved wooden board, sitting on a terrace' },
   explore: {
     setup: 'Made and Sari are playing <b>congklak</b>. Made has <b>8</b> seeds in his store. He wins <b>5</b> more. How many seeds does he have now?',
     art: () => frames(8, 5, '8 green seeds and 5 orange seeds in two ten-frames'),
@@ -249,7 +249,7 @@ const K5 = {
   title: 'Our Favourite Fruit Graph',
   intro: 'What fruit should the class buy? Ask everyone, make <b>tally marks</b> and draw a <b>picture graph</b>. Then the answer is easy to see!',
   skills: ['Tally marks', 'Picture graphs', 'More and fewer'],
-  img: { src: 'img/p2/k5-banner.webp', alt: 'Children in a classroom look at baskets of mangoes, bananas, papayas and rambutans on a table' },
+  img: { src: 'img/p2/k5-batik.webp', alt: 'Children in a classroom look at baskets of mangoes, bananas, papayas and rambutans on a table' },
   explore: {
     setup: 'Class 2 will have a fruit day. Each child chooses <b>one</b> favourite fruit. Rina asks everyone and makes a picture graph. Each face stands for <b>1 child</b>.',
     art: fruitGraph,

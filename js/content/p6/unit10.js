@@ -11,7 +11,7 @@ const L5 = {
   title: 'Weton, the 35-Day Birthday',
   intro: 'Many Javanese families follow two weeks at once: the ordinary <b>7-day</b> week and a <b>5-day</b> market week called <b>pasaran</b>. Your day in both weeks together is your <b>weton</b>. How often does it come round? The least common multiple knows!',
   skills: ['Least common multiple (KPK)', 'Cycles and remainders', 'Reading a two-cycle calendar'],
-  img: { src: 'img/p6/l5-banner-id.webp', alt: 'A busy traditional market morning in a Javanese village, with sellers of vegetables, clay pots and batik under big trees' },
+  img: { src: 'img/p6/l5-batik.webp', alt: 'A busy traditional market morning in a Javanese village, with sellers of vegetables, clay pots and batik under big trees' },
   art: () => grid(),
   explore: {
     setup: 'Sari\'s baby cousin was born on a <b>Monday Legi</b>. The market week always runs <b>Legi, Pahing, Pon, Wage, Kliwon</b> and then starts again. The family will hold a thanksgiving meal, the <b>selapanan</b>, when Monday Legi comes round for the first time. How many days is that?',

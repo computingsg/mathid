@@ -32,7 +32,7 @@ const L5 = {
   title: 'The Rings of Borobudur',
   intro: 'Borobudur, a Buddhist temple in Central Java, is more than 1,000 years old. Its top has <b>three round terraces</b> with rings of bell-shaped stone <b>stupas</b>. The builders used numbers with a beautiful pattern. Can you find it?',
   skills: ['Number patterns', 'Groups of 8', 'Adding in a smart order'],
-  img: { src: 'img/p3/l5-banner-id.webp', alt: 'Borobudur temple at sunrise, with stepped terraces, bell-shaped stupas and volcanoes in the mist' },
+  img: { src: 'img/p3/l5-batik.webp', alt: 'Borobudur temple at sunrise, with stepped terraces, bell-shaped stupas and volcanoes in the mist' },
   art: () => rings([32, 24, 16], { label: 'Three rings of stupas seen from above, with one large stupa in the centre' }),
   explore: {
     setup: 'Sari takes Rina to Borobudur, not far from her home in Yogyakarta. The lowest round terrace has <b>32</b> small stupas, the middle one has <b>24</b> and the top one has <b>16</b>. One very large stupa stands in the centre. How many small stupas are there altogether?',

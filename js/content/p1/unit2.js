@@ -204,7 +204,7 @@ const S1 = {
   title: 'Maths Story: Weighing the Baby Elephant',
   intro: 'Sometimes a thing is too big to weigh. The trick is to <b>swap</b> it for many small things that weigh <b>the same</b>, then weigh the small things one by one.',
   skills: ['Swap for equal things', 'Count in tens', 'Make a fair test'],
-  img: { src: 'img/p1/s1-banner.webp', alt: 'At Ragunan Zoo in Jakarta, a mother elephant and her baby splash in a pool while two keepers watch from the fence.' },
+  img: { src: 'img/p1/s1-batik.webp', alt: 'At Ragunan Zoo in Jakarta, a mother elephant and her baby splash in a pool while two keepers watch from the fence.' },
   explore: {
     title: 'The Floating Raft',
     setup: 'At Ragunan Zoo in Jakarta, the keepers want to know how heavy the baby elephant is. Their scale only weighs things up to <b>20 kg</b>! Hendra has an idea. The baby elephant steps onto a wooden raft in the pool, and the raft sinks down to a red line. The elephant steps off. The keepers load sacks of rice, <b>10 kg</b> each, until the raft sinks to the <b>same red line</b>. It takes <b>15</b> sacks. How heavy is the baby elephant?',

@@ -11,7 +11,7 @@ const K1 = {
   title: 'Big Numbers at the Port',
   intro: 'A cargo ship can carry hundreds of thousands of kilograms. To compare numbers up to <b>one million</b>, look at the place of each digit, starting from the left.',
   skills: ['Place value to 1,000,000', 'Compare and round', 'Large calculations'],
-  img: { src: 'img/p6/k1-banner.webp', alt: 'Workers load sacks onto a wooden cargo ship at a busy Indonesian harbour in the early morning' },
+  img: { src: 'img/p6/k1-batik.webp', alt: 'Workers load sacks onto a wooden cargo ship at a busy Indonesian harbour in the early morning' },
   explore: {
     setup: 'Two ships are loading rice at Tanjung Perak port in Surabaya. In this story, Ship A carries <b>348,500 kg</b> and Ship B carries <b>384,050 kg</b>. Which ship carries more, and by how much?',
     art: () => tbl(['Place', 'Ship A', 'Ship B'], [['Hundred thousands', 3, 3], ['Ten thousands', 4, 8], ['Thousands', 8, 4], ['Hundreds', 5, 0], ['Tens', 0, 5], ['Ones', 0, 0]]),
@@ -152,7 +152,7 @@ const K4 = {
   title: 'Ratio in the Batik Dye Pot',
   intro: 'To get the same blue every time, a batik maker must keep the <b>ratio</b> of indigo to water the same. Ratios help with recipes, prices and patterns too.',
   skills: ['Ratio in simplest form', 'Amount for one unit', 'Missing numbers and patterns'],
-  img: { src: 'img/p6/k4-banner.webp', alt: 'A batik maker lifts blue cloth from an indigo dye pot in a workshop yard while two pupils watch' },
+  img: { src: 'img/p6/k4-batik.webp', alt: 'A batik maker lifts blue cloth from an indigo dye pot in a workshop yard while two pupils watch' },
   explore: {
     setup: 'Sari\'s aunt dyes batik in Imogiri, near Yogyakarta. In this story she mixes <b>2 cups</b> of indigo with <b>5 cups</b> of water. Today she needs a bigger pot and uses <b>6 cups</b> of indigo. How much water should she add?',
     art: () => cups(2, 5, '2 cups of indigo and 5 cups of water'),
@@ -203,7 +203,7 @@ const K5 = {
   title: 'Floor Plan of a Joglo',
   intro: 'A <b>joglo</b> is a traditional Javanese house with a tall roof. To plan one, builders need lengths, areas, angles and time.',
   skills: ['Perimeter and area', 'Cutting shapes into parts', 'Angles and time'],
-  img: { src: 'img/p6/k5-banner.webp', alt: 'A carpenter shows two pupils the wooden frame of a new joglo house with a tall roof in a green village' },
+  img: { src: 'img/p6/k5-batik.webp', alt: 'A carpenter shows two pupils the wooden frame of a new joglo house with a tall roof in a green village' },
   explore: {
     setup: 'Pak Slamet is planning a joglo with a veranda. The floor is a big rectangle, <b>10 m</b> by <b>8 m</b>, with a <b>4 m</b> by <b>3 m</b> corner left open for a garden. How much floor must he tile?',
     art: () => ell(10, 8, 4, 3, { label: 'An L-shaped floor plan: 10 metres by 8 metres with a 4 metre by 3 metre corner missing' }),
@@ -272,7 +272,7 @@ const K6 = {
   title: 'Boxes and Maps at the Harbour',
   intro: 'At the harbour, workers must picture a stack of boxes from the <b>front</b>, the <b>top</b> and the <b>side</b>. Visitors must find their way with a <b>grid map</b>. Both need good spatial sense!',
   skills: ['Front, top and side views', 'Counting cubes', 'Places on a grid map'],
-  img: { src: 'img/p6/k6-banner.webp', alt: 'Two children look at stacked wooden crates on a harbour pier beside a phinisi sailing ship' },
+  img: { src: 'img/p6/k6-batik.webp', alt: 'Two children look at stacked wooden crates on a harbour pier beside a phinisi sailing ship' },
   explore: {
     setup: 'Hendra and Rina see a stack of boxes at Paotere harbour in Makassar. They stand in different places and each draws what they see. No box is hidden. Why are their drawings different?',
     art: () => isoCubes(STACK, { label: 'A stack of boxes: the back row is 3, 2 and 1 high, and the front row is 1, 1 and 0 high', maxw: 250 }),

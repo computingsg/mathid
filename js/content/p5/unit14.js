@@ -26,7 +26,7 @@ const L4 = {
   title: 'One Country, Three Clocks',
   intro: 'When pupils in Jakarta start school at 7 in the morning, it is already 9 o\'clock in Jayapura! Indonesia is so wide that it has <b>three time zones</b>: <b>WIB</b> in the west, <b>WITA</b> in the middle and <b>WIT</b> in the east.',
   skills: ['Changing between time zones', 'Finding how long a trip takes', 'Working with hours and minutes'],
-  img: { src: 'img/p5/l4-banner-id.webp', alt: 'A passenger plane flies over green Indonesian islands and blue sea in the early morning' },
+  img: { src: 'img/p5/l4-batik.webp', alt: 'A passenger plane flies over green Indonesian islands and blue sea in the early morning' },
   art: () => clocks(7, 0, { label: CLOCK }),
   explore: {
     setup: 'Sari\'s uncle, Om Yusuf, flies from Jakarta to Jayapura in Papua. His plane takes off at <b>07:15 WIB</b> and the flight lasts <b>5 h 20 min</b>. Sari wants to video-call him as soon as he lands. What time will the clocks in <b>Jayapura</b> show then?',

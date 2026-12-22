@@ -162,7 +162,7 @@ const s3 = {
   title: 'Maths Story: Counting Across the River',
   intro: 'Two groups of friends at a riverside park in Surabaya shout to each other across the river. "Send one over and we\'ll be equal!" Can you find how many are in each group?',
   skills: ['Giving and taking', 'Ages', 'Two unknowns'],
-  img: { src: 'img/p5/s3-banner-id.webp', alt: 'Two groups of children wave to each other across the river in Surabaya, with a footbridge between them and colourful kampung houses along the water.' },
+  img: { src: 'img/p5/s3-batik.webp', alt: 'Two groups of children wave to each other across the river in Surabaya, with a footbridge between them and colourful kampung houses along the water.' },
   explore: {
     img: { src: 'img/p5/s3-explore.webp', alt: 'Two groups of children waving to each other from opposite banks of a park river, with a footbridge behind' },
     setup: 'Ketut\'s group and Nona\'s group are on opposite banks. Ketut calls: "If one of you crosses the bridge to us, our groups will be <b>equal</b>!" Nona replies: "If one of <i>you</i> crosses to us, we\'ll have <b>twice as many</b> as you!" How many are in each group?',
