@@ -8,10 +8,10 @@ const t25 = {
   title: 'Undoing Number Sentences',
   intro: 'If you know the <b>end</b> of a story but not the start, work <b>backwards</b>. Undo each step in reverse order: the opposite of <b>+</b> is <b>−</b>, and the opposite of <b>−</b> is <b>+</b>. Then check by going forwards.',
   skills: ['Start at the end', '+ undoes −, − undoes +', 'Check forwards'],
-  img: { src: 'img/p1/t25-banner.webp', alt: 'Children work with tangram pieces and pictures of animals made from shapes.' },
+  img: { src: 'img/p1/t25-banner-batik.webp', alt: 'Children work with tangram pieces and pictures of animals made from shapes.' },
   explore: {
     setup: 'Hendra thinks of a number. He <b>adds 5</b>, then <b>takes away 3</b>, and gets <b>10</b>. What number did he think of?',
-    img: { src: 'img/p1/t25-explore.webp', alt: 'Hendra scratches his head over a workbook while Sari points to a page.' },
+    img: { src: 'img/p1/t25-explore-batik.webp', alt: 'Hendra scratches his head over a workbook while Sari points to a page.' },
     art: () => flow([['+ 5', '− 5'], ['− 3', '+ 3']], 10, { label: 'Flow chart: a number, add 5, take away 3, gives 10; undo by adding 3 then taking away 5' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'Guess and check? Maybe 6? 6 + 5 = 11, 11 − 3 = 8. No…' },

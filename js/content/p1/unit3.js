@@ -28,10 +28,10 @@ const t07 = {
   title: 'Using + and − Signs',
   intro: '<b>+</b> means put together, so the answer gets <b>bigger</b>. <b>−</b> means take away, so the answer gets <b>smaller</b>. <b>&gt;</b> means "is greater than", <b>&lt;</b> means "is less than" and <b>=</b> means "is the same as". To choose a sign, ask: did the number go <b>up</b> or <b>down</b>?',
   skills: ['Up means +, down means −', 'Work out both sides first', 'Try and check'],
-  img: { src: 'img/p1/t07-banner.webp', alt: 'A teacher holds up a plus card and a minus card while Grade 1 pupils raise their hands.' },
+  img: { src: 'img/p1/t07-banner-batik.webp', alt: 'A teacher holds up a plus card and a minus card while Grade 1 pupils raise their hands.' },
   explore: {
     setup: 'In class, Bu Ani holds up two missing-sign cards: <b>4 ○ 5 = 9</b> and <b>7 ○ 2 = 5</b>. Then she writes <b>7 + 5 ○ 11</b>. Which signs go in the circles?',
-    img: { src: 'img/p1/t07-explore.webp', alt: 'A smiling teacher holds up a card in front of a whiteboard. Made and Rina raise their hands at their desk.' },
+    img: { src: 'img/p1/t07-explore-batik.webp', alt: 'A smiling teacher holds up a card in front of the board. Made and Rina raise their hands at their desk.' },
     art: () => cards([4, '○', 5, '=', 9]) + cards([7, '○', 2, '=', 5]),
     steps: [
       { who: 'arjun', mood: 'think', text: '4 and 5 make 9. The answer is bigger than both numbers…' },
@@ -82,7 +82,7 @@ const t08 = {
   title: 'Filling In with > and <',
   intro: 'In <b>3 + □ &lt; 8</b>, many numbers could go in the box. Find the number that makes the two sides <b>equal</b> first: 3 + 5 = 8. To be <b>less than</b> 8, the box must be <b>smaller</b> than 5. Then list the numbers that work.',
   skills: ['Find the "equal" number first', 'Then go smaller or bigger', 'Count the numbers that work'],
-  img: { src: 'img/p1/t08-banner.webp', alt: 'Four pupils in the school canteen laugh over picture cards of fruit and animals.' },
+  img: { src: 'img/p1/t08-banner-batik.webp', alt: 'Four pupils in the school canteen laugh over picture cards of fruit and animals.' },
   explore: {
     setup: 'Hendra plays a card game. He needs <b>3 + □ &lt; 8</b>. Which cards from <b>1</b> to <b>9</b> can he put in the box? What is the <b>biggest</b> card he can use?',
     art: () => numberLine(0, 10, { points: [1, 2, 3, 4].map(v => ({ v, color: '#3dbb6b' })).concat([{ v: 5, color: '#ff6b5b', label: '= 8' }]), label: 'Number line from 0 to 10: 1, 2, 3 and 4 marked green, 5 marked red because 3 + 5 = 8' }),

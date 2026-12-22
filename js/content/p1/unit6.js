@@ -49,10 +49,10 @@ const t16 = {
   title: 'Number Patterns',
   intro: 'In a number pattern, look at how each number <b>changes</b> to the next one. Does it go up by the same amount each time? Down? Does the jump get bigger? Write the jumps between the numbers, and the rule will pop out.',
   skills: ['Find the jump', 'Jumps that grow', 'Two patterns mixed together'],
-  img: { src: 'img/p1/t16-banner-id.webp', alt: 'A batik workshop in Pekalongan: women draw repeating motifs with a canting while two children watch and finished cloths dry in rows.' },
+  img: { src: 'img/p1/t16-banner-batik.webp', alt: 'A batik workshop in Pekalongan: women draw repeating motifs with a canting while two children watch and finished cloths dry in rows.' },
   explore: {
     setup: 'Made walks along a row of old shophouses (ruko) in Kesawan, Medan. The door numbers on his side go <b>1, 4, 7, 10, …</b> What is the number on the <b>next</b> door?',
-    img: { src: 'img/p1/t16-explore.webp', alt: 'Made walks along the patterned tiles in front of a row of shophouses with carved doors.' },
+    img: { src: 'img/p1/t16-explore-batik.webp', alt: 'Made walks along the patterned tiles in front of a row of shophouses with carved doors.' },
     art: () => svg('0 0 330 70', [1, 4, 7, 10].map((n, i) => `<rect x="${10 + i * 64}" y="12" width="48" height="40" rx="6" fill="#fff" stroke="${INK}" stroke-width="2"/>` + T(34 + i * 64, 40, n, { size: 20, font: 'Baloo 2, sans-serif' })).join('') + `<rect x="266" y="12" width="48" height="40" rx="6" fill="#fff4d1" stroke="#ff6b5b" stroke-width="2" stroke-dasharray="5 4"/>` + T(290, 40, '?', { size: 20, fill: '#ff6b5b' }), 'Door numbers 1, 4, 7, 10 and a missing next number', 'style="max-width:340px"'),
     steps: [
       { who: 'arjun', mood: 'think', text: '1, 4, 7, 10… they skip some numbers.' },
@@ -97,10 +97,10 @@ const t17 = {
   title: 'Shape Patterns',
   intro: 'A <b>repeating</b> pattern has a part that repeats again and again, like ○ △ ○ △. Find the part that repeats, and you can say what comes at <b>any</b> place. A <b>growing</b> pattern gets bigger each step; count how much is added each time.',
   skills: ['Find the repeating part', 'What is in the 10th place?', 'Growing patterns'],
-  img: { src: 'img/p1/t17-banner.webp', alt: 'On Hari Kartini, children in traditional clothes make bead bracelets around a low table.' },
+  img: { src: 'img/p1/t17-banner-batik.webp', alt: 'On Hari Kartini, children in traditional clothes make bead bracelets around a low table.' },
   explore: {
     setup: 'Rina makes a bead bracelet for Hari Kartini, like the Dayak beadwork her grandmother makes in Pontianak: red, blue, blue, red, blue, blue, … What colour is the <b>10th</b> bead?',
-    img: { src: 'img/p1/t17-explore.webp', alt: 'Rina threads red and blue beads onto a string at a table, with bowls of beads beside her.' },
+    img: { src: 'img/p1/t17-explore-batik.webp', alt: 'Rina threads red and blue beads onto a string at a table, with bowls of beads beside her.' },
     art: () => tokens('ccccccccc?', { colors: ['#ff6b5b', '#4aa8ff', '#4aa8ff', '#ff6b5b', '#4aa8ff', '#4aa8ff', '#ff6b5b', '#4aa8ff', '#4aa8ff'], label: 'Beads: red, blue, blue, red, blue, blue, red, blue, blue, then a missing 10th bead' }),
     steps: [
       { who: 'chloe', mood: 'think', text: 'I could keep drawing beads until I get to 10…' },
@@ -145,10 +145,10 @@ const t18 = {
   title: 'Missing Digits in + and −',
   intro: 'Some digits in a column sum are hidden. Start with the <b>ones</b> column: what digit makes it work? Then do the <b>tens</b>. Watch out for <b>carrying</b> (when the ones make 10 or more) and <b>borrowing</b> (when you subtract a bigger ones digit). Always check by working out the whole sum.',
   skills: ['Ones column first', 'Carry and borrow', 'Check the whole sum'],
-  img: { src: 'img/p1/t18-banner.webp', alt: 'Two children do their homework at a kitchen table set with sandwiches and cups of tea.' },
+  img: { src: 'img/p1/t18-banner-batik.webp', alt: 'Two children do their homework at a kitchen table set with sandwiches and cups of tea.' },
   explore: {
     setup: 'Rina spilled srikaya jam on her homework. She wipes it up and does not give up. Two digits are hidden: <b>3A + B4 = 59</b>. What are A and B?',
-    img: { src: 'img/p1/t18-explore.webp', alt: 'Rina holds her face in dismay: a blob of green srikaya jam has landed on her open homework book.' },
+    img: { src: 'img/p1/t18-explore-batik.webp', alt: 'Rina holds her face in dismay: a blob of green srikaya jam has landed on her open homework book.' },
     art: () => column(['3A', 'B4', '59'], '+', { label: 'Column addition: 3 A plus B 4 equals 59' }),
     steps: [
       { who: 'chloe', mood: 'think', text: 'Two hidden digits! Where do I start?' },

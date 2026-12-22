@@ -51,10 +51,10 @@ const t19 = {
   title: 'Counting Shapes',
   intro: 'A picture can hide shapes made of <b>more than one piece</b>. Count in an <b>order</b> so you don\'t miss any: first the shapes made of 1 piece, then 2 pieces, then 3 pieces, and so on. Add up all your counts.',
   skills: ['Count 1-piece, 2-piece, 3-piece shapes', 'Don\'t forget the biggest one', 'Use a pattern'],
-  img: { src: 'img/p1/t19-banner.webp', alt: 'In class, pupils point at triangles and squares drawn on a whiteboard, with shape tiles on the floor mat.' },
+  img: { src: 'img/p1/t19-banner-batik.webp', alt: 'In class, pupils point at triangles and squares drawn on a whiteboard, with shape tiles on the floor mat.' },
   explore: {
     setup: 'Hendra draws a big triangle and two lines from the top. "I see 3 triangles," he says. Sari says there are more. How many triangles are there?',
-    img: { src: 'img/p1/t19-explore.webp', alt: 'Hendra holds up his drawing of a triangle and Sari points at it, smiling.' },
+    img: { src: 'img/p1/t19-explore-batik.webp', alt: 'Hendra holds up his drawing of a triangle and Sari points at it, smiling.' },
     art: () => fan(4, { label: 'A big triangle split by 2 lines from the top into 3 small triangles side by side' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'I can see 3 small triangles. That\'s all, isn\'t it?' },
@@ -97,10 +97,10 @@ const t20 = {
   title: 'Counting Line Segments',
   intro: 'A <b>line segment</b> is a straight piece of line between two points. With points A, B, C on a line, the segments are AB, AC and BC. Count in order: all the segments that start at A, then all that start at B, and so on.',
   skills: ['Start at each point', 'Count in order', 'Spot the pattern 1 + 2 + 3 …'],
-  img: { src: 'img/p1/t20-banner-id.webp', alt: 'A green angkot full of waving children drives along a leafy street in Bandung, with mountains behind.' },
+  img: { src: 'img/p1/t20-banner-batik.webp', alt: 'A green angkot full of waving children drives along a leafy street in Bandung, with mountains behind.' },
   explore: {
     setup: 'A shuttle bus runs along a straight road in Bogor with <b>4</b> stops: A, B, C and D. The driver needs one fare card for every trip <b>between two stops</b> (A to B is the same as B to A). How many different trips are there?',
-    img: { src: 'img/p1/t20-explore.webp', alt: 'Made and Rina wait at a bus shelter beside a long, straight road lined with trees.' },
+    img: { src: 'img/p1/t20-explore-batik.webp', alt: 'Made and Rina wait at a bus shelter beside a long, straight road lined with trees.' },
     art: () => pointsLine(4, { label: '4 bus stops A, B, C, D on a straight road' }),
     steps: [
       { who: 'arjun', mood: 'think', text: 'A to B, B to C, C to D… only 3 trips?' },
@@ -143,10 +143,10 @@ const t21 = {
   title: 'Making Numbers with Cards',
   intro: 'To make every number from some digit cards, fill the places <b>in order</b>. Choose the <b>tens</b> digit first (it can\'t be 0!), then the ones digit from the cards that are left. Making a list in order means you never miss one or count one twice.',
   skills: ['Fill the biggest place first', 'Zero can\'t go first', 'List in order'],
-  img: { src: 'img/p1/t21-banner.webp', alt: 'Four children sit on a round rug, sorting coloured paper squares into piles.' },
+  img: { src: 'img/p1/t21-banner-batik.webp', alt: 'Four children sit on a round rug, sorting coloured paper squares into piles.' },
   explore: {
     setup: 'Sari has three digit cards: <b>0</b>, <b>4</b> and <b>5</b>. How many different <b>3-digit</b> numbers can she make, using each card once?',
-    img: { src: 'img/p1/t21-explore.webp', alt: 'Sari thinks hard over three blank cards on a table while Made and Rina lean in to watch.' },
+    img: { src: 'img/p1/t21-explore-batik.webp', alt: 'Sari thinks hard over three blank cards on a table while Made and Rina lean in to watch.' },
     art: () => cards([0, 4, 5], { label: 'Three digit cards: 0, 4 and 5' }),
     steps: [
       { who: 'aisyah', mood: 'think', text: 'Can 0 go first? 045 is just 45, not a 3-digit number.' },
@@ -189,10 +189,10 @@ const L4 = {
   title: 'Maths in Life: How Many Games?',
   intro: 'In a <b>round robin</b>, every player plays every other player <b>once</b>. To count the games, draw each player as a dot and join every pair with a line. Each line is one game. It is the same as counting line segments: 1 + 2 + 3 + …',
   skills: ['Draw dots and lines', 'Each pair plays once', 'Spot the pattern'],
-  img: { src: 'img/p1/l4-banner.webp', alt: 'At the community hall (balai warga), children cheer as two of them play carrom (karambol) on a wooden board.' },
+  img: { src: 'img/p1/l4-banner-batik.webp', alt: 'At the community hall (balai warga), children cheer as two of them play carrom (karambol) on a wooden board.' },
   explore: {
     setup: 'At the balai warga (community hall) in their kompleks perumahan, <b>6</b> children enter a carrom (karambol) competition. Every pair of children plays each other <b>once</b>. How many games will be played?',
-    img: { src: 'img/p1/l4-explore.webp', alt: 'Children gather round a carrom board at a low table, watching a game.' },
+    img: { src: 'img/p1/l4-explore-batik.webp', alt: 'Children gather round a carrom board at a low table, watching a game.' },
     art: () => roundRobin(6, { label: '6 players in a circle, every pair joined by a line: 15 lines' }),
     steps: [
       { who: 'chloe', mood: 'think', text: 'Each child plays 5 others. So is it 6 × 5 = 30 games?' },

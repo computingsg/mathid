@@ -10,10 +10,10 @@ const t22 = {
   title: 'Queue Problems',
   intro: 'In a queue, draw each person as a circle. "4th from the front" means 3 people are in front. If you count from the front <b>and</b> from the back, the person in the middle gets counted <b>twice</b>, so take 1 away.',
   skills: ['Draw the queue', 'In front and behind', 'Don\'t count anyone twice'],
-  img: { src: 'img/p1/t22-banner-id.webp', alt: 'Children and neighbours queue at a bakso cart in a kampung lane while the seller ladles out steaming soup.' },
+  img: { src: 'img/p1/t22-banner-batik.webp', alt: 'Children and neighbours queue at a bakso cart in a kampung lane while the seller ladles out steaming soup.' },
   explore: {
     setup: 'At the es puter (ice-cream) cart, Rina waits patiently for her turn. She is <b>4th from the front</b> and <b>3rd from the back</b> of the queue. How many people are in the queue?',
-    img: { src: 'img/p1/t22-explore.webp', alt: 'Six children queue at an ice-cream cart in the shade of the trees. The seller cuts a block of ice cream.' },
+    img: { src: 'img/p1/t22-explore-batik.webp', alt: 'Six children queue at an ice-cream cart in the shade of the trees. The seller cuts a block of ice cream.' },
     art: () => queue(6, { hl: [4], label: 'A queue of 6 people; the 4th from the front, Rina, is in red' }),
     steps: [
       { who: 'chloe', mood: 'think', text: '4 + 3 = 7 people?' },
@@ -59,10 +59,10 @@ const t23 = {
   title: 'Give and Make Equal',
   intro: 'If one person has <b>more</b> and wants to share so that both have the <b>same</b>, they do not give away all the extra. They give away <b>half of the difference</b>. Draw two bars to see it: cut the extra part into two equal halves.',
   skills: ['Find the difference', 'Give half of the difference', 'Check both are the same'],
-  img: { src: 'img/p1/t23-banner.webp', alt: 'A girl shares sweets from a jar with a younger boy on the living-room floor.' },
+  img: { src: 'img/p1/t23-banner-batik.webp', alt: 'A girl shares sweets from a jar with a younger boy on the living-room floor.' },
   explore: {
     setup: 'Made has <b>12</b> sweets. His sister has <b>6</b> sweets. How many sweets should Made give her so that they have the <b>same</b>?',
-    img: { src: 'img/p1/t23-explore.webp', alt: 'Made sits on the floor sharing sweets with his little sister, with a tin of sweets between them.' },
+    img: { src: 'img/p1/t23-explore-batik.webp', alt: 'Made sits on the floor sharing sweets with his little sister, with a tin of sweets between them.' },
     art: () => bars([{ name: 'Sister', segs: [U(6, '#4aa8ff', '6')] }, { name: 'Made', segs: [U(6, '#4aa8ff', '6'), U(3, '#ff6b5b', '3'), U(3, '#ffd27a', '3')] }], { u: 20, braces: [{ row: 1, from: 6, to: 12, text: '6 more' }], label: 'Bar model: sister 6; Made 12, with his extra 6 split into 3 and 3' }),
     steps: [
       { who: 'arjun', mood: 'think', text: 'I have 6 more than her. Do I give her all 6?' },
@@ -107,10 +107,10 @@ const t24 = {
   title: 'Sum and Difference',
   intro: 'If you know how many two people have <b>altogether</b> (the sum) and how many <b>more</b> one has (the difference), draw two bars. Take away the extra part: what is left is <b>two equal parts</b>. Halve it to find the smaller amount, then add the extra for the bigger amount.',
   skills: ['Draw two bars', 'Take away the extra', 'Halve, then add back'],
-  img: { src: 'img/p1/t24-banner-id.webp', alt: 'Children play marbles in a chalk circle under a mango tree in a kampung yard.' },
+  img: { src: 'img/p1/t24-banner-batik.webp', alt: 'Children play marbles in a chalk circle under a mango tree in a kampung yard.' },
   explore: {
     setup: 'Rina and Made have <b>10</b> marbles altogether. Rina has <b>2 more</b> than Made. How many marbles does each of them have?',
-    img: { src: 'img/p1/t24-explore.webp', alt: 'Rina and Made kneel on the floor, each with a heap of marbles.' },
+    img: { src: 'img/p1/t24-explore-batik.webp', alt: 'Rina and Made kneel on the floor, each with a heap of marbles.' },
     art: () => bars([{ name: 'Made', segs: [U(4, '#4aa8ff', '?')] }, { name: 'Rina', segs: [U(4, '#4aa8ff', '?'), U(2, '#ff6b5b', '2')] }], { u: 26, braces: [{ row: 1, from: 4, to: 6, text: '2 more', top: true }], label: 'Bar model: Made one part; Rina one part and 2 more; 10 altogether' }),
     steps: [
       { who: 'chloe', mood: 'think', text: '10 altogether… 5 and 5? But then I wouldn\'t have 2 more.' },

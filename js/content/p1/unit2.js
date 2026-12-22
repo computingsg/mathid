@@ -57,10 +57,10 @@ const t04 = {
   title: 'Longer or Shorter?',
   intro: 'To compare lengths fairly, line things up at <b>one end</b> and see which one sticks out further at the other end. If you can\'t line them up, count how many <b>squares</b> or <b>paper clips</b> long each one is. More squares means longer.',
   skills: ['Line up one end', 'Count squares', 'Taller than, shorter than'],
-  img: { src: 'img/p1/t04-banner.webp', alt: 'Four children at a table compare the lengths of pencils, rulers, paper strips and a ribbon.' },
+  img: { src: 'img/p1/t04-banner-batik.webp', alt: 'Four children at a table compare the lengths of pencils, rulers, paper strips and a ribbon.' },
   explore: {
     setup: 'Hendra, Sari and Made each think their own pencil is the <b>longest</b>. Each of them holds the pencil up high. How can they find out fairly, without quarrelling?',
-    img: { src: 'img/p1/t04-explore.webp', alt: 'Hendra, Sari and Made hold their pencils up high side by side, laughing.' },
+    img: { src: 'img/p1/t04-explore-batik.webp', alt: 'Hendra, Sari and Made hold their pencils up high side by side, laughing.' },
     art: () => rods([{ name: 'Hendra', len: 8 }, { name: 'Sari', len: 10 }, { name: 'Made', len: 7 }], { n: 11, label: 'Three pencils on squared paper, lined up at the left: Hendra 8 squares, Sari 10 squares, Made 7 squares' }),
     steps: [
       { who: 'arjun', mood: 'think', text: 'Mine looks longest when I hold it up high!' },
@@ -105,10 +105,10 @@ const t05 = {
   title: 'Heavier or Lighter?',
   intro: 'On a balance, the <b>heavier</b> side goes <b>down</b> and the lighter side goes up. When the two sides are <b>level</b>, they weigh the same. Then you can <b>swap</b> one side for the other: if 1 pineapple balances 3 apples, a pineapple can be swapped for 3 apples.',
   skills: ['Heavier side goes down', 'Level means equal', 'Swap equal things'],
-  img: { src: 'img/p1/t05-banner.webp', alt: 'A smiling fruit seller at a market stands behind a balance scale, with durians, mangoes, pineapples, apples, mangosteens and rambutans.' },
+  img: { src: 'img/p1/t05-banner-batik.webp', alt: 'A smiling fruit seller at a market stands behind a balance scale, with durians, mangoes, pineapples, apples, mangosteens and rambutans.' },
   explore: {
     setup: 'At the market, Sari sees a balance. <b>1 pineapple</b> balances <b>3 apples</b>. Then <b>1 durian</b> balances <b>2 pineapples</b>. How many apples would balance the durian?',
-    img: { src: 'img/p1/t05-explore.webp', alt: 'Sari watches the fruit seller at a hanging balance: one durian on one pan and two pineapples on the other.' },
+    img: { src: 'img/p1/t05-explore-batik.webp', alt: 'Sari watches the fruit seller at a hanging balance: one durian on one pan and two pineapples on the other.' },
     art: () => balance([IT.pine], many('apple', 3), { label: 'A level balance: 1 pineapple on the left, 3 apples on the right' }) + balance([IT.durian], many('pine', 2), { label: 'A level balance: 1 durian on the left, 2 pineapples on the right' }),
     steps: [
       { who: 'aisyah', mood: 'think', text: 'There are no apples next to the durian. How can I tell?' },
@@ -156,10 +156,10 @@ const t06 = {
   title: 'Faster or Slower?',
   intro: 'Two ways to tell who is faster. If two people go the <b>same distance</b>, the one who takes <b>less time</b> is faster. If two people move for the <b>same time</b>, the one who goes <b>further</b> is faster.',
   skills: ['Same distance: less time wins', 'Same time: further wins', 'Making a fair comparison'],
-  img: { src: 'img/p1/t06-banner.webp', alt: 'On school sports day, four children race along a red track towards the finish ribbon while classmates cheer with pom-poms and flags.' },
+  img: { src: 'img/p1/t06-banner-batik.webp', alt: 'On school sports day, four children race along a red track towards the finish ribbon while classmates cheer with pom-poms and flags.' },
   explore: {
     setup: 'At the school sports day (lomba olahraga), Made and Hendra both run <b>50 m</b>. Made takes <b>10 seconds</b>. Hendra takes <b>12 seconds</b>. Who is faster? Then Rina and Sari each cycle for <b>5 minutes</b>: Rina goes <b>3</b> laps and Sari goes <b>4</b> laps. Who is faster?',
-    img: { src: 'img/p1/t06-explore.webp', alt: 'Made and Hendra race to the white finishing tape, neck and neck, with Made just ahead. A teacher holds the tape and a stopwatch.' },
+    img: { src: 'img/p1/t06-explore-batik.webp', alt: 'Made and Hendra race to the white finishing tape, neck and neck, with Made just ahead. A teacher holds the tape and a stopwatch.' },
     art: () => rods([{ name: 'Made', len: 10 }, { name: 'Hendra', len: 12 }], { n: 12, label: 'Time bars for a 50 m race: Made 10 seconds, Hendra 12 seconds' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'My number is bigger, 12. Doesn\'t that mean I won?' },
@@ -208,7 +208,7 @@ const S1 = {
   explore: {
     title: 'The Floating Raft',
     setup: 'At Ragunan Zoo in Jakarta, the keepers want to know how heavy the baby elephant is. Their scale only weighs things up to <b>20 kg</b>! Hendra has an idea. The baby elephant steps onto a wooden raft in the pool, and the raft sinks down to a red line. The elephant steps off. The keepers load sacks of rice, <b>10 kg</b> each, until the raft sinks to the <b>same red line</b>. It takes <b>15</b> sacks. How heavy is the baby elephant?',
-    img: { src: 'img/p1/s1-explore.webp', alt: 'The baby elephant stands on a wooden raft in the pool. Two keepers and Hendra watch, with a pile of sacks on the rocks nearby.' },
+    img: { src: 'img/p1/s1-explore-batik.webp', alt: 'The baby elephant stands on a wooden raft in the pool. Two keepers and Hendra watch, with a pile of sacks on the rocks nearby.' },
     art: () => rafts(15, { label: 'Two rafts sinking to the same red line: one carries the baby elephant, the other carries 15 sacks of rice' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'The raft sank to the same line both times. So the sacks push it down just as much as the elephant did.' },
@@ -253,11 +253,11 @@ const S2 = {
   title: 'Maths Story: Breakfast in Record Time',
   intro: 'When you have many jobs to do, look for jobs that can happen <b>at the same time</b>. While the kettle is boiling, your hands are free for other jobs. Planning the order can save lots of time!',
   skills: ['Do jobs at the same time', 'Find the longest job', 'Draw a time line'],
-  img: { src: 'img/p1/s2-banner.webp', alt: 'A kitchen counter with roti bakar srikaya, two cups of kopi, a kettle on the stove and some oranges.' },
+  img: { src: 'img/p1/s2-banner-batik.webp', alt: 'A kitchen counter with roti bakar srikaya, two cups of kopi, a kettle on the stove and some oranges.' },
   explore: {
     title: 'Making Milo for Grandpa',
     setup: 'On Saturday morning, Rina wants to make Milo for Grandpa. The jobs are: fill the kettle (<b>1</b> min), boil the water (<b>8</b> min), wash the cup (<b>2</b> min), find the Milo tin (<b>1</b> min), stir the Milo with hot water (<b>1</b> min). Doing them one by one takes 13 minutes. Can she be faster?',
-    img: { src: 'img/p1/s2-explore.webp', alt: 'Rina stands on a stool to wash a cup at the kitchen sink while Grandpa reads the newspaper at the table beside a teapot.' },
+    img: { src: 'img/p1/s2-explore-batik.webp', alt: 'Rina stands on a stool to wash a cup at the kitchen sink while Grandpa reads the newspaper at the table beside a teapot.' },
     art: () => timeline([{ name: 'fill kettle', from: 0, len: 1 }, { name: 'boil water', from: 1, len: 8 }, { name: 'wash cup', from: 1, len: 2 }, { name: 'find Milo', from: 3, len: 1 }, { name: 'stir', from: 9, len: 1 }], { n: 10, label: 'Time line: fill kettle 0 to 1, boil water 1 to 9, wash cup 1 to 3, find Milo 3 to 4, stir 9 to 10' }),
     steps: [
       { who: 'chloe', mood: 'think', text: '1 + 8 + 2 + 1 + 1 = 13 minutes. That\'s a long wait for Grandpa.' },

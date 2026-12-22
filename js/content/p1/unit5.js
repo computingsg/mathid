@@ -91,10 +91,10 @@ const t11 = {
   title: 'Points, Lines, Faces and Solids',
   intro: 'A <b>point</b> is a tiny dot. When a point moves, it draws a <b>line</b>. When a line moves, it sweeps out a flat <b>face</b>. When a face moves, it makes a <b>solid</b>. A cube is a solid with 6 flat faces, 12 straight edges and 8 corners.',
   skills: ['Point, line, face, solid', 'Faces, edges and corners', 'Flat and curved faces'],
-  img: { src: 'img/p1/t11-banner.webp', alt: 'In the art room, one child draws wavy lines, one paints colour squares and two build a cardboard box.' },
+  img: { src: 'img/p1/t11-banner-batik.webp', alt: 'In the art room, one child draws wavy lines, one paints colour squares and two build a cardboard box.' },
   explore: {
     setup: 'Rina touches her pencil on paper and makes a dot. Then she drags it to draw a line. Made says, "If we keep moving things, we can build a whole solid!" What does he mean?',
-    img: { src: 'img/p1/t11-explore.webp', alt: 'Rina draws shapes with a ruler while Made holds up a small wooden cube and smiles.' },
+    img: { src: 'img/p1/t11-explore-batik.webp', alt: 'Rina draws shapes with a ruler while Made holds up a small wooden cube and smiles.' },
     art: () => pointToSolid(),
     steps: [
       { who: 'chloe', mood: 'think', text: 'A dot is a <b>point</b>. When I drag it, I get a <b>line</b>.' },
@@ -137,10 +137,10 @@ const t12 = {
   title: 'Solid Shapes',
   intro: 'Solid shapes are all around us. A dice is a <b>cube</b>. A tissue box is a <b>cuboid</b>. A Milo tin is a <b>cylinder</b>. A ball is a <b>sphere</b>. An ice-cream cone is a <b>cone</b>. Shapes with curved faces can <b>roll</b>; shapes with flat faces can <b>stack</b>.',
   skills: ['Name the solids', 'Roll or stack?', 'Spot solids around you'],
-  img: { src: 'img/p1/t12-banner.webp', alt: 'A family shops in a supermarket aisle: Mum and Dad push a trolley and a boy points at the oranges, near cans, juice cartons and party hats.' },
+  img: { src: 'img/p1/t12-banner-batik.webp', alt: 'A family shops in a supermarket aisle: Mum and Dad push a trolley and a boy points at the oranges, near cans, juice cartons and party hats.' },
   explore: {
     setup: 'Back home from the supermarket, Hendra unpacks the shopping while Sari watches: a box of orange juice, a can of soup, an orange and a party hat. Which ones will <b>roll</b> off the table? Which ones can he <b>stack</b>?',
-    img: { src: 'img/p1/t12-explore.webp', alt: 'In the kitchen, Hendra unpacks a juice box, a can and a party hat from a shopping bag. An orange lies on the table and Sari watches.' },
+    img: { src: 'img/p1/t12-explore-batik.webp', alt: 'In the kitchen, Hendra unpacks a juice box, a can and a party hat from a shopping bag. An orange lies on the table and Sari watches.' },
     art: () => solids(['cuboid', 'cylinder', 'sphere', 'cone'], { names: true, label: 'A cuboid, a cylinder, a sphere and a cone' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'The juice box is a <b>cuboid</b>, the soup can is a <b>cylinder</b>, the orange is a <b>sphere</b> and the party hat is a <b>cone</b>.' },
@@ -183,10 +183,10 @@ const t13 = {
   title: 'Counting Cubes',
   intro: 'To count the cubes in a stack, count <b>one tower at a time</b> or <b>one layer at a time</b>. Remember the cubes you <b>can\'t see</b>: a cube on top must be sitting on another cube underneath!',
   skills: ['Count tower by tower', 'Count layer by layer', 'Find the hidden cubes'],
-  img: { src: 'img/p1/t13-banner.webp', alt: 'Four children build with wooden cubes on a playmat: a tall tower, some steps and a pile of blocks.' },
+  img: { src: 'img/p1/t13-banner-batik.webp', alt: 'Four children build with wooden cubes on a playmat: a tall tower, some steps and a pile of blocks.' },
   explore: {
     setup: 'Made builds stairs with cubes for his toy cars. When he finishes playing, he will pack every cube back into the box. How many cubes did he use? (No cubes are hidden behind.)',
-    img: { src: 'img/p1/t13-explore.webp', alt: 'Made builds a stepped wall of wooden blocks for his toy cars while Rina watches with her chin in her hand.' },
+    img: { src: 'img/p1/t13-explore-batik.webp', alt: 'Made builds a stepped wall of wooden blocks for his toy cars while Rina watches with her chin in her hand.' },
     art: () => isoCubes(wall([3, 2, 1]), { label: 'A staircase of cubes in one row: towers 3, 2 and 1 high', maxw: 200 }),
     steps: [
       { who: 'arjun', mood: 'think', text: 'I can see lots of faces. Do I count the faces?' },
@@ -229,10 +229,10 @@ const t14 = {
   title: 'Flat Shapes',
   intro: 'Flat shapes have <b>sides</b> and <b>corners</b>. A <b>triangle</b> has 3 sides and 3 corners. A <b>square</b> has 4 equal sides. A <b>rectangle</b> has 4 sides, with opposite sides equal. A <b>circle</b> has no straight sides and no corners. Each face of a solid is a flat shape: trace around a box and you get a rectangle!',
   skills: ['Sides and corners', 'Square or rectangle?', 'Faces of solids'],
-  img: { src: 'img/p1/t14-banner.webp', alt: 'Children in the art room print rings, squares and stars on a long sheet of paper with paint, tins and blocks.' },
+  img: { src: 'img/p1/t14-banner-batik.webp', alt: 'Children in the art room print rings, squares and stars on a long sheet of paper with paint, tins and blocks.' },
   explore: {
     setup: 'In art class, Sari dips the ends of different blocks into paint and stamps them on paper. The cube makes one shape, the Milo tin another, and the cuboid another. What shapes appear?',
-    img: { src: 'img/p1/t14-explore.webp', alt: 'Sari presses a tin into paint to print rings on paper, with wooden stamping blocks and paint trays beside her.' },
+    img: { src: 'img/p1/t14-explore-batik.webp', alt: 'Sari presses a tin into paint to print rings on paper, with wooden stamping blocks and paint trays beside her.' },
     art: () => flats(['square', 'circle', 'rectangle', 'triangle'], { label: 'A square, a circle, a rectangle and a triangle' }),
     steps: [
       { who: 'aisyah', mood: 'think', text: 'The cube stamps a shape with 4 equal sides: a <b>square</b>.' },
@@ -276,10 +276,10 @@ const t15 = {
   title: 'Cutting and Joining Shapes',
   intro: 'Shapes can be <b>cut</b> into smaller shapes and <b>joined</b> to make new ones. Cut a square along its diagonal and you get <b>2 triangles</b>. Two squares side by side make a <b>rectangle</b>. Two half circles make a whole circle.',
   skills: ['Cut a shape into parts', 'Join parts into a new shape', 'Count the pieces'],
-  img: { src: 'img/p1/t15-banner.webp', alt: 'Three children make paper crafts at a round table: a frog, a boat and a star are folded from coloured squares.' },
+  img: { src: 'img/p1/t15-banner-batik.webp', alt: 'Three children make paper crafts at a round table: a frog, a boat and a star are folded from coloured squares.' },
   explore: {
     setup: 'Rina has a square piece of origami paper. She cuts it in half from corner to corner. What shapes does she get? What new shapes can she make by joining them again?',
-    img: { src: 'img/p1/t15-explore.webp', alt: 'Rina cuts an orange square of paper from corner to corner while Made holds up a blue triangle and a yellow triangle.' },
+    img: { src: 'img/p1/t15-explore-batik.webp', alt: 'Rina cuts an orange square of paper from corner to corner while Made holds up a blue triangle and a yellow triangle.' },
     art: () => gridShape([], 6, 2, { s: 44, half: [tri(0, 0, 'tl'), tri(0, 0, 'br'), tri(2, 0, 'tr'), tri(3, 0, 'tl'), tri(5, 0, 'bl'), tri(5, 1, 'tl')], label: 'A square cut into two triangles, then the same two triangles joined in two other ways to make a bigger triangle' }),
     steps: [
       { who: 'chloe', mood: 'think', text: 'Corner to corner… I get 2 <b>triangles</b>, the same size!' },
@@ -323,10 +323,10 @@ const L2 = {
   title: 'Maths in Life: Why Are Wheels Round?',
   intro: 'Every point on the edge of a circle is the <b>same distance</b> from its centre. So when a round wheel rolls, its centre (where the axle is) stays at the <b>same height</b>, and the ride is smooth. A square wheel\'s centre would bump up and down at every corner!',
   skills: ['The centre of a circle', 'Same distance all round', 'Shapes that roll'],
-  img: { src: 'img/p1/l2-banner.webp', alt: 'Children ride bikes and scooters along a riverside path under frangipani trees, past a wooden footbridge and a kingfisher on the railing.' },
+  img: { src: 'img/p1/l2-banner-batik.webp', alt: 'Children ride bikes and scooters along a riverside path under frangipani trees, past a wooden footbridge and a kingfisher on the railing.' },
   explore: {
     setup: 'Made draws a bicycle with <b>square</b> wheels for fun. "Why not?" he asks. "A square has 4 equal sides!" Why are real wheels round?',
-    img: { src: 'img/p1/l2-explore.webp', alt: 'Made holds up his drawing of a bicycle with square wheels and Rina laughs beside him. A real bicycle with round wheels stands nearby.' },
+    img: { src: 'img/p1/l2-explore-batik.webp', alt: 'Made holds up his drawing of a bicycle with square wheels and Rina laughs beside him. A real bicycle with round wheels stands nearby.' },
     art: () => wheels(),
     steps: [
       { who: 'arjun', mood: 'think', text: 'Square wheels would look cool. What\'s the problem?' },
@@ -369,10 +369,10 @@ const L3 = {
   title: 'Maths in Life: The Strong Triangle',
   intro: 'Make a square frame from 4 sticks and push a corner: it <b>leans over</b>. Make a triangle from 3 sticks and push: it <b>stays firm</b>. Once its 3 sides are fixed, a triangle cannot change shape. That is why bridges, cranes and roofs are full of triangles.',
   skills: ['Triangles stay firm', 'A brace makes triangles', 'Count triangles in frames'],
-  img: { src: 'img/p1/l3-banner.webp', alt: 'A red steel bridge criss-crossed with triangles spans a wide river where wooden boats sail, with a crane and a mosque on the far bank.' },
+  img: { src: 'img/p1/l3-banner-batik.webp', alt: 'A red steel bridge criss-crossed with triangles spans a wide river where wooden boats sail, with a crane and a mosque on the far bank.' },
   explore: {
     setup: 'Hendra and Sari build frames with ice-cream sticks and split pins. Hendra\'s square frame wobbles and leans over. Sari\'s triangle frame stays firm. How can Hendra fix his square?',
-    img: { src: 'img/p1/l3-explore.webp', alt: 'Hendra frowns at his wobbly square frame of ice-cream sticks while Sari smiles and holds up a firm triangle frame.' },
+    img: { src: 'img/p1/l3-explore-batik.webp', alt: 'Hendra frowns at his wobbly square frame of ice-cream sticks while Sari smiles and holds up a firm triangle frame.' },
     art: () => frames(),
     steps: [
       { who: 'weiming', mood: 'think', text: 'My square keeps squashing into a slanted shape. The sticks didn\'t change, so why does it move?' },

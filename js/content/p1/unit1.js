@@ -60,10 +60,10 @@ const t01 = {
   title: 'Tens and Ones: Place Value',
   intro: 'In a number, <b>where</b> a digit sits tells you what it is worth. In <b>36</b>, the 3 is in the <b>tens</b> place, so it means 3 tens, or 30. The 6 is in the <b>ones</b> place, so it means 6 ones. The same digit can be worth different amounts in different places!',
   skills: ['Tens and ones', 'The same digit, different values', 'Hundreds (a peek ahead)'],
-  img: { src: 'img/p1/t01-banner.webp', alt: 'In a Grade 1 classroom, children bundle ice-cream sticks into tens with rubber bands while their teacher smiles.' },
+  img: { src: 'img/p1/t01-banner-batik.webp', alt: 'In a Grade 1 classroom, children bundle ice-cream sticks into tens with rubber bands while their teacher smiles.' },
   explore: {
     setup: 'Rina\'s block of flats (rusun) in Pontianak is Block <b>66</b>. "The two 6s look the same," she says. "Do they mean the same thing?"',
-    img: { src: 'img/p1/t01-explore-id.webp', alt: 'Rina points up at her block of flats (rusun) in Pontianak, with laundry on the balconies, parked motorbikes and a small warung below.' },
+    img: { src: 'img/p1/t01-explore-batik.webp', alt: 'Rina points up at her block of flats (rusun) in Pontianak, with laundry on the balconies, parked motorbikes and a small warung below.' },
     art: () => blocks(0, 6, 6, { label: '66 in base-ten blocks: 6 tens rods and 6 ones cubes' }),
     steps: [
       { who: 'chloe', mood: 'think', text: 'They are both 6. So they must be the same… right?' },
@@ -119,7 +119,7 @@ const t02 = {
   title: 'Writing Numbers',
   intro: 'To write a number, start from the <b>biggest</b> place and work right. If a place has <b>nothing</b> in it, write a <b>0</b> there to hold the place. Without the 0, 1 hundred and 5 ones would look like 15 instead of <b>105</b>!',
   skills: ['Write from the biggest place', 'Zero holds a place', 'Numbers from an abacus'],
-  img: { src: 'img/p1/t02-banner.webp', alt: 'At a bank in Medan, Hendra hugs his piggy bank and watches his mum hand a slip to a smiling teller in a batik shirt.' },
+  img: { src: 'img/p1/t02-banner-batik.webp', alt: 'At a bank in Medan, Hendra hugs his piggy bank and watches his mum hand a slip to a smiling teller in a batik shirt.' },
   art: () => abacus(['hundreds', 'tens', 'ones'], [1, 0, 4], { label: 'Abacus showing 104: 1 bead on the hundreds rod, none on the tens rod and 4 on the ones rod' }),
   explore: {
     setup: 'At the bank, Hendra\'s mum changes money. She gets <b>1</b> Rp100,000 note, <b>no</b> Rp10,000 notes and <b>4</b> Rp1,000 notes. Hendra counts in thousands and writes the amount as <b>Rp14,000</b>. Is he right?',
@@ -169,10 +169,10 @@ const t03 = {
   title: 'Reading Numbers',
   intro: 'We read numbers from the <b>left</b>: hundreds, then tens, then ones. Say "hundred", then "<b>and</b>", then the rest: <b>245</b> is "two hundred and forty-five". A <b>0</b> is not read out: <b>307</b> is "three hundred and seven", and <b>50</b> is just "fifty".',
   skills: ['Read from the left', 'Zeros are silent', 'Number words'],
-  img: { src: 'img/p1/t03-banner.webp', alt: 'Children on a TransJakarta bus wave out of the window at another TransJakarta bus pulling into a raised bus shelter where people wait.' },
+  img: { src: 'img/p1/t03-banner-batik.webp', alt: 'Children on a TransJakarta bus wave out of the window at another TransJakarta bus pulling into a raised bus shelter where people wait.' },
   explore: {
     setup: 'On a TransJakarta bus, Sari sees the number <b>170</b> on the front of a bus. Made reads it as "one seven zero". Sari reads it as "one hundred and seventy". Who is reading it the right way?',
-    img: { src: 'img/p1/t03-explore.webp', alt: 'Made and Sari sit on a TransJakarta bus seat. Sari points out of the window at a passing bus while Made thinks.' },
+    img: { src: 'img/p1/t03-explore-batik.webp', alt: 'Made and Sari sit on a TransJakarta bus seat. Sari points out of the window at a passing bus while Made thinks.' },
     art: () => pvChart(['hundreds', 'tens', 'ones'], [1, 7, 0], { label: 'Place-value chart: 1 hundred, 7 tens, 0 ones' }),
     steps: [
       { who: 'arjun', mood: 'think', text: 'I just say each digit. One, seven, zero.' },

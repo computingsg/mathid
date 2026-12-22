@@ -54,10 +54,10 @@ const t09 = {
   title: 'How Adding Works',
   intro: 'To add two 2-digit numbers, add <b>tens to tens</b> and <b>ones to ones</b>, then put them together. 35 + 22: 30 + 20 = 50 and 5 + 2 = 7, so the answer is 57. In <b>column addition</b>, line up the ones under the ones and the tens under the tens, and start adding from the <b>ones</b>.',
   skills: ['Split into tens and ones', 'Line up the places', 'Start from the ones'],
-  img: { src: 'img/p1/t09-banner.webp', alt: 'In the school garden, pupils put plastic bottles into blue recycling bins beside the vegetable beds.' },
+  img: { src: 'img/p1/t09-banner-batik.webp', alt: 'In the school garden, pupils put plastic bottles into blue recycling bins beside the vegetable beds.' },
   explore: {
     setup: 'Sari\'s class collects <b>35</b> plastic bottles for recycling on Monday and <b>22</b> on Tuesday. How many bottles is that altogether?',
-    img: { src: 'img/p1/t09-explore.webp', alt: 'Sari and Made carry bags of plastic bottles along a path towards a blue recycling bin.' },
+    img: { src: 'img/p1/t09-explore-batik.webp', alt: 'Sari and Made carry bags of plastic bottles along a path towards a blue recycling bin.' },
     art: () => blocks(0, 3, 5, { label: '35 as 3 tens and 5 ones' }) + blocks(0, 2, 2, { label: '22 as 2 tens and 2 ones' }),
     steps: [
       { who: 'aisyah', mood: 'think', text: '35 + 22… that is a big sum for me.' },
@@ -104,10 +104,10 @@ const t10 = {
   title: 'Making Tens',
   intro: 'Ten is a friendly number. Look for pairs that <b>make 10</b>: 1 + 9, 2 + 8, 3 + 7, 4 + 6, 5 + 5. Add those first. To work out 9 + 6, borrow <b>1</b> from the 6 to turn 9 into 10: 10 + 5 = 15.',
   skills: ['Number bonds to 10', 'Pair numbers that make 10', 'Borrow to make a ten'],
-  img: { src: 'img/p1/t10-banner-id.webp', alt: 'A lively school canteen: pupils in red-and-white uniforms buy fritters and drinks and eat on long benches under a big tree.' },
+  img: { src: 'img/p1/t10-banner-batik.webp', alt: 'A lively school canteen: pupils in red-and-white uniforms buy fritters and drinks and eat on long benches under a big tree.' },
   explore: {
     setup: 'At recess, Made buys snacks. He pays <b>7</b> coins, <b>8</b> coins, <b>3</b> coins and <b>2</b> coins at four stalls. Each time, he says, "Thank you, Bu!" Rina says she can add up his coins in her head in one go. How?',
-    img: { src: 'img/p1/t10-explore.webp', alt: 'Made holds out his coins to a smiling canteen lady (ibu kantin) at a fruit and snack stall, with Rina beside him.' },
+    img: { src: 'img/p1/t10-explore-batik.webp', alt: 'Made holds out his coins to a smiling canteen lady (ibu kantin) at a fruit and snack stall, with Rina beside him.' },
     art: () => tenFrames([[7, 3], [8, 2]], { label: 'Two full ten-frames: 7 red and 3 blue make 10; 8 red and 2 blue make 10' }),
     steps: [
       { who: 'arjun', mood: 'think', text: '7 + 8 = 15, then 15 + 3 = 18, then 18 + 2 = 20. Phew!' },
@@ -152,7 +152,7 @@ const L1 = {
   title: 'Maths in Life: Why Is There No Rp3,000 Coupon?',
   intro: 'On Canteen Day at school, every stall takes coupons worth <b>Rp1,000</b>, <b>Rp2,000</b> and <b>Rp5,000</b>, but there is no Rp3,000 or Rp4,000 coupon. Why not? Because with <b>Rp1,000, Rp2,000 and Rp5,000</b> you can already make <b>every</b> amount from Rp1,000 to Rp10,000 using just a few pieces. An Rp3,000 coupon would not be needed! Our Rp100, Rp200 and Rp500 coins follow the same 1-2-5 idea.',
   skills: ['Make amounts with Rp1,000, Rp2,000 and Rp5,000', 'Use as few pieces as possible', 'Count the ways'],
-  img: { src: 'img/p1/l1-banner.webp', alt: 'A school bookshop (koperasi sekolah) with shelves of exercise books, pencil cases and paints, and a smiling shopkeeper at the till.' },
+  img: { src: 'img/p1/l1-banner-batik.webp', alt: 'A school bookshop (koperasi sekolah) with shelves of exercise books, pencil cases and paints, and a smiling shopkeeper at the till.' },
   explore: {
     setup: 'On Canteen Day, Rina wants to buy a pencil for <b>Rp3,000</b> at the school bookshop stall. Every stall takes coupons worth Rp1,000, Rp2,000 and Rp5,000. "Why isn\'t there a Rp3,000 coupon?" she asks. Can she pay exactly Rp3,000 with the coupons in her purse?',
     art: () => money(['Rp1,000', 'Rp2,000', 'Rp5,000']),
