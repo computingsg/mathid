@@ -28,7 +28,7 @@ const t01 = {
   title: 'Decimals That Stop and Decimals That Go On',
   intro: 'Some divisions finish neatly. Others go on and on forever! Learn to spot the difference and write never-ending decimals the smart way.',
   skills: ['Division', 'Decimals', 'Patterns'],
-  img: { src: 'img/p4/t01-banner-id.webp', alt: 'A mother pours pink syrup milk (susu sirup merah) into a row of equal glasses in her kitchen while her children watch.' },
+  img: { src: 'img/p4/t01-banner-batik.webp', alt: 'A mother pours pink syrup milk (susu sirup merah) into a row of equal glasses in her kitchen while her children watch.' },
   art: () => svg('0 0 360 210', `
     <rect width="360" height="210" rx="20" fill="#fff0f5"/>
     ${A.bottle(24, 50, { label: '1 L' })}
@@ -40,7 +40,7 @@ const t01 = {
     <text x="262" y="190" font-family="Nunito, sans-serif" font-weight="800" font-size="15" fill="#d6453a">0.333… L ∞</text>`, 'A 1-litre bottle of pink syrup milk shared among 4 cups and among 3 cups'),
   explore: {
     setup: 'Bu Sri makes <b>1 litre</b> of susu sirup merah (pink syrup milk) and shares it equally among her children.',
-    img: { src: 'img/p4/t01-explore.webp', alt: 'Sari and Hendra at a dining table looking at a big bottle of pink syrup milk and some empty glasses' },
+    img: { src: 'img/p4/t01-explore-batik.webp', alt: 'Sari and Hendra at a dining table looking at a big bottle of pink syrup milk and some empty glasses' },
     svgArt: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#eef8ff"/>
       ${A.bottle(150, 40, { label: '1 L' })}
       ${kid('aisyah', { x: 70, y: 150, s: .8, pose: 'wave' })}${kid('weiming', { x: 270, y: 150, s: .8, mood: 'think', pose: 'think' })}`, 'Sari and Hendra with the syrup-milk bottle'),
@@ -106,11 +106,11 @@ const t02 = {
   title: 'Comparing Recurring Decimals',
   intro: 'Which is bigger, [[r:0.(3)]] or 0.33? It\'s a closer race than you think! Learn a sure-fire way to compare decimals that go on forever.',
   skills: ['Place value', 'Comparing', 'Ordering'],
-  img: { src: 'img/p4/t02-banner.webp', alt: 'Pupils in a classroom holding up cards to compare them while their teacher smiles' },
+  img: { src: 'img/p4/t02-banner-batik.webp', alt: 'Pupils in a classroom holding up cards to compare them while their teacher smiles' },
   art: () => svg('-10 0 340 250', `<rect x="-10" width="340" height="250" rx="20" fill="#f1edff"/>${A.balance('0.33', '0.333…', 7)}`, 'A balance scale comparing 0.33 and 0.333…'),
   explore: {
     setup: 'In a class game, each pupil draws a number card. <b>The bigger number wins!</b> Rina draws [[r:0.(3)]] and Made draws 0.33.',
-    img: { src: 'img/p4/t02-explore.webp', alt: 'Rina and Made each holding up a card in a classroom game' },
+    img: { src: 'img/p4/t02-explore-batik.webp', alt: 'Rina and Made each holding up a card in a classroom game' },
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#fff6e4"/>
       <g transform="translate(40 20) rotate(-6)"><rect width="110" height="70" rx="12" fill="#fff" stroke="${A.ink}" stroke-width="3"/><text x="55" y="48" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="30" fill="#ff6b5b">0.3̇</text></g>
       <g transform="translate(190 20) rotate(5)"><rect width="110" height="70" rx="12" fill="#fff" stroke="${A.ink}" stroke-width="3"/><text x="55" y="48" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="30" fill="#0f9d94">0.33</text></g>
@@ -179,11 +179,11 @@ const t03 = {
   title: 'Proper Fractions, Improper Fractions and Mixed Numbers',
   intro: 'At the warung Aceh, every roti cane is cut into equal pieces. What happens when you eat <i>more</i> than one whole roti cane? Meet improper fractions and mixed numbers!',
   skills: ['Fractions', 'Mixed numbers', 'Converting'],
-  img: { src: 'img/p4/t03-banner.webp', alt: 'A cook at a warung Aceh flipping roti cane on a griddle, with plates of roti cane and curry' },
+  img: { src: 'img/p4/t03-banner-batik.webp', alt: 'A cook at a warung Aceh flipping roti cane on a griddle, with plates of roti cane and curry' },
   art: prataArt,
   explore: {
     setup: 'At a warung Aceh in Medan, Pak Teuku cuts every roti cane (a flaky Acehnese flatbread eaten with curry) into <b>4 equal pieces</b>. Each piece is [[f:1/4]] of a roti cane.',
-    img: { src: 'img/p4/t03-explore.webp', alt: 'Sari and Hendra at a food-stall table with roti cane cut into quarters' },
+    img: { src: 'img/p4/t03-explore-batik.webp', alt: 'Sari and Hendra at a food-stall table with roti cane cut into quarters' },
     svgArt: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#fff4dd"/>
       <rect x="0" y="0" width="340" height="60" rx="20" fill="#ffd8a8"/><path d="M0 40 h340" stroke="#ff6b5b" stroke-width="10" stroke-dasharray="26 14"/>
       ${kid('aisyah', { x: 85, y: 110, s: .9, pose: 'wave' })}${kid('weiming', { x: 255, y: 110, s: .9, pose: 'cheer' })}
@@ -257,11 +257,11 @@ const t04 = {
   title: 'Using Letters to Stand for Numbers',
   intro: 'What if you don\'t know a number yet? Give it a letter! Letters let us write rules that work for <i>any</i> number.',
   skills: ['Patterns', 'Expressions', 'Substitution'],
-  img: { src: 'img/p4/t04-banner.webp', alt: 'A warung kopi owner serving sets of roti srikaya (toast with coconut jam), soft-boiled eggs and kopi' },
+  img: { src: 'img/p4/t04-banner-batik.webp', alt: 'A warung kopi owner serving sets of roti srikaya (toast with coconut jam), soft-boiled eggs and kopi' },
   art: toastArt,
   explore: {
     setup: 'At a warung kopi in Pontianak, one roti srikaya set (toast with srikaya coconut jam, soft-boiled eggs and a drink) costs <b>Rp40,000</b>.',
-    img: { src: 'img/p4/t04-explore.webp', alt: 'Rina at a warung kopi table thinking about a roti srikaya set with eggs and kopi' },
+    img: { src: 'img/p4/t04-explore-batik.webp', alt: 'Rina at a warung kopi table thinking about a roti srikaya set with eggs and kopi' },
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#eafaf0"/>
       <rect x="40" y="18" width="260" height="56" rx="12" fill="#fff" stroke="${A.ink}" stroke-width="3"/>
       <text x="170" y="44" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="18" fill="#0f9d94">WARUNG KOPI MENU</text>
@@ -342,7 +342,7 @@ const L1 = {
   art: L1art,
   explore: {
     setup: 'After a kue-making class at the balai warga (community hall), Hendra, Sari and Made have made <b>12 onde-onde</b>, <b>12 pieces of kue lapis</b> and <b>12 nastar</b> (pineapple tarts). They will share them equally among their <b>3 families</b>. It has just rained (it is the rainy season, musim hujan), and the path home is slippery!',
-    img: { src: 'img/p4/l1-explore-id.webp', alt: 'Hendra, Sari and Made carrying boxes of kue along a wet kampung lane after rain' },
+    img: { src: 'img/p4/l1-explore-batik.webp', alt: 'Hendra, Sari and Made carrying boxes of kue along a wet kampung lane after rain' },
     svgArt: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#e2f3ff"/>
       ${A.cloud(30, 20, .9)}${A.cloud(220, 34, .7)}
       <path d="M0 200 q170 -30 340 0 v100 h-340z" fill="#9edcaa"/><path d="M60 300 q60 -80 140 -100 q60 -10 140 -4 v104z" fill="#e9d8b8"/>

@@ -93,11 +93,11 @@ const t05 = {
   title: 'Smart Multiplication with the Distributive Law',
   intro: 'Can you work out 15 × 104 in your head? Break a tricky number into friendly parts, and big multiplications become easy!',
   skills: ['Multiplication', 'Mental maths', 'Number sense'],
-  img: { src: 'img/p4/t05-banner.webp', alt: 'Pupils in team-colour T-shirts cheering at the stands of a running track on the school sports day (class meet)' },
+  img: { src: 'img/p4/t05-banner-batik.webp', alt: 'Pupils in team-colour T-shirts cheering at the stands of a running track on the school sports day (class meet)' },
   art: t05art,
   explore: {
     setup: 'For the school sports day (class meet), the school orders plain team-colour T-shirts in bulk for the Grade 4 pupils. Each T-shirt costs <b>Rp15,000</b>, that is <b>15 thousand</b> rupiah. Hendra is helping Bu Ani check the bills, but nobody has a calculator!',
-    img: { src: 'img/p4/t05-explore.webp', alt: 'Hendra helping Bu Ani sort piles of new team-colour T-shirts in the school office' },
+    img: { src: 'img/p4/t05-explore-batik.webp', alt: 'Hendra helping Bu Ani sort piles of new team-colour T-shirts in the school office' },
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#fff6e4"/>
       <path d="M0 0 h340 v52 h-340z" fill="#ffe0a3"/><path d="M14 52 h312" stroke="#ff6b5b" stroke-width="8" stroke-dasharray="22 12"/>
       <text x="170" y="36" text-anchor="middle" ${HEAD} font-size="22" fill="${INK}">SPORTS DAY</text>
@@ -188,11 +188,11 @@ const t06 = {
   title: 'Place Value Puzzles',
   intro: 'A 7 can be worth 7, 70, 700 or even 7000. It all depends on where it sits! Use place value to crack number tricks and digit puzzles.',
   skills: ['Place value', 'Digit puzzles', 'Reasoning'],
-  img: { src: 'img/p4/t06-banner.webp', alt: 'A family fun day in a housing estate (kompleks perumahan), with game booths, bunting, balloons and an es cendol cart' },
+  img: { src: 'img/p4/t06-banner-batik.webp', alt: 'A family fun day in a housing estate (kompleks perumahan), with game booths, bunting, balloons and an es cendol cart' },
   art: t06art,
   explore: {
     setup: 'At the family fun day in their kompleks perumahan (housing estate), Made runs a "Maths Magic" booth. He asks Rina to choose <b>three different digit cards</b>.',
-    img: { src: 'img/p4/t06-explore.webp', alt: 'Made showing cards at his Maths Magic booth while Rina watches, amazed' },
+    img: { src: 'img/p4/t06-explore-batik.webp', alt: 'Made showing cards at his Maths Magic booth while Rina watches, amazed' },
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#eafaf0"/>
       <rect x="70" y="14" width="200" height="40" rx="10" fill="#7b61ff" ${S}/><text x="170" y="41" text-anchor="middle" ${HEAD} font-size="20" fill="#fff">MATHS MAGIC ✨</text>
       <rect x="78" y="76" width="184" height="36" rx="18" fill="#fff" ${S}/>
