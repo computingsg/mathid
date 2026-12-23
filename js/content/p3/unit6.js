@@ -57,7 +57,7 @@ const t14 = {
   title: 'Meeting Problems',
   intro: 'When two people walk <b>towards each other</b>, the gap between them shrinks by <b>both</b> their distances every minute. So: time to meet = distance apart ÷ (what they cover together each minute).',
   skills: ['Add the two distances per minute', 'Time to meet', 'How far each one walks'],
-  img: { src: 'img/p3/t14-banner-id.webp', alt: 'Sari and Made wave as they walk towards each other from opposite ends of a lakeside path in Palembang.' },
+  img: { src: 'img/p3/t14-banner-batik.webp', alt: 'Sari and Made wave as they walk towards each other from opposite ends of a lakeside path in Palembang.' },
   explore: {
     setup: 'Sari and Made stand at opposite ends of an <b>800 m</b> path at Kambang Iwak (a lake park in Palembang). They start walking towards each other at the same time. Sari walks <b>45 m</b> each minute and Made walks <b>55 m</b> each minute. When do they meet?',
     art: () => path({ ends: ['Sari', 'Made'], walkers: [{ at: 0.06, dir: 1, text: '45 m each min' }, { at: 0.94, dir: -1, text: '55 m each min', color: BLUE }], spans: [{ from: 0, to: 1, text: '800 m' }], label: 'An 800 m path with Sari at the left end walking right at 45 m a minute and Made at the right end walking left at 55 m a minute' }),
@@ -114,10 +114,10 @@ const t15 = {
   title: 'Catching Up',
   intro: 'When a faster person <b>chases</b> a slower one in the same direction, the gap shrinks by the <b>difference</b> in their distances each minute. So: time to catch up = head start ÷ (difference each minute).',
   skills: ['Find the head start', 'Take away the two distances per minute', 'Time to catch up'],
-  img: { src: 'img/p3/t15-banner.webp', alt: 'School sports day on a running track, with a boy in a yellow vest pulling ahead of a girl in blue on the bend while classmates cheer with team flags' },
+  img: { src: 'img/p3/t15-banner-batik.webp', alt: 'School sports day on a running track, with a boy in a yellow vest pulling ahead of a girl in blue on the bend while classmates cheer with team flags' },
   explore: {
     setup: 'Hendra leaves home for school, walking <b>60 m</b> each minute. <b>5 minutes</b> later, his sister sees his water bottle on the table. She cycles after him at <b>160 m</b> each minute. How long does she take to catch him?',
-    img: { src: 'img/p3/t15-explore.webp', alt: 'Hendra\'s sister cycling along a covered walkway in a housing complex holding out his water bottle, as Hendra walks ahead with his school bag' },
+    img: { src: 'img/p3/t15-explore-batik.webp', alt: 'Hendra\'s sister cycling along a covered walkway in a housing complex holding out his water bottle, as Hendra walks ahead with his school bag' },
     art: () => path({ ends: ['home', 'school'], walkers: [{ at: 0.04, dir: 1, text: 'sister 160 m/min', color: BLUE }, { at: 0.42, dir: 1, text: 'Hendra 60 m/min' }], spans: [{ from: 0, to: 0.4, text: '300 m head start' }], label: 'A path from home to school: Hendra is 300 m ahead walking at 60 m a minute, and his sister starts from home cycling at 160 m a minute' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'I had a 5-minute head start. How far ahead was I?' },
@@ -171,7 +171,7 @@ const t16 = {
   title: 'Overlapping Lengths',
   intro: 'When strips, ropes or sticks are joined with an <b>overlap</b>, the total length is less than all the pieces added up. In a straight line, the number of overlaps is <b>one less</b> than the number of pieces.',
   skills: ['Overlaps = pieces − 1', 'Total = all pieces − all overlaps', 'Rings are different'],
-  img: { src: 'img/p3/t16-banner.webp', alt: 'Pupils on a classroom floor gluing coloured paper strips end to end into a long banner, while their teacher measures it with a long ruler' },
+  img: { src: 'img/p3/t16-banner-batik.webp', alt: 'Pupils on a classroom floor gluing coloured paper strips end to end into a long banner, while their teacher measures it with a long ruler' },
   explore: {
     setup: 'For the class banner, Made glues <b>6</b> paper strips in a line. Each strip is <b>50 cm</b> long, and each join overlaps by <b>5 cm</b>. How long is the banner?',
     art: () => strips([50, 50, 50, 50, 50, 50], 5, { unit: 1.4, text: '6 strips of 50 cm, overlapping 5 cm at each join', label: 'Six 50 cm strips in a line, each overlapping the next by 5 cm' }),
@@ -231,7 +231,7 @@ const L3 = {
   title: 'The Counting-Off Game',
   intro: 'Children sit in a ring and count off "1, 2, 1, 2, …" round and round. Whoever says <b>2</b> leaves the ring. The last one left wins. Where should you sit to win? Try small rings first and look for a pattern.',
   skills: ['Try small cases', 'Spot the pattern', 'Use the pattern for a big ring'],
-  img: { src: 'img/p3/l3-banner.webp', alt: 'Children sitting in a ring on a play mat at a birthday party at home, with balloons and a cake, as some children get up and leave the ring laughing' },
+  img: { src: 'img/p3/l3-banner-batik.webp', alt: 'Children sitting in a ring on a play mat at a birthday party at home, with balloons and a cake, as some children get up and leave the ring laughing' },
   explore: {
     setup: 'At Rina\'s birthday party, <b>10</b> children sit in a ring with name cards <b>1 to 10</b>. Starting from child 1, they count "1, 2, 1, 2, …" round and round. Everyone who says "2" leaves. Which card wins?',
     art: () => ring(10, { out: [2, 4, 6, 8, 10, 3, 7, 1, 9], win: 5, label: '10 children in a ring numbered 1 to 10. Children 1, 2, 3, 4, 6, 7, 8, 9 and 10 are crossed out and child 5 is the winner' }),

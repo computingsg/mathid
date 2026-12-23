@@ -36,7 +36,7 @@ const t22 = {
   title: 'Fixing Mistakes in × and ÷',
   intro: 'When someone makes a mistake in a calculation, work <b>backwards</b> from their wrong answer to find the original number. Then do the <b>correct</b> calculation. To undo × use ÷; to undo + use −.',
   skills: ['Undo each step', 'Find the starting number', 'Then do it the right way'],
-  img: { src: 'img/p3/t22-banner.webp', alt: 'A teacher marks books at her desk while a boy holding his exercise book scratches his head and other pupils queue behind him' },
+  img: { src: 'img/p3/t22-banner-batik.webp', alt: 'A teacher marks books at her desk while a boy holding his exercise book scratches his head and other pupils queue behind him' },
   explore: {
     setup: 'Made\'s homework says "multiply a number by <b>6</b>". By mistake he <b>divided</b> by 6 and got <b>7</b>. He spots his own mistake when he checks his work. What is the correct answer?',
     art: () => flow([['÷ 6 (mistake)', '× 6']], 7, { label: 'Flow chart: an unknown number divided by 6 gives 7; undo by multiplying 7 by 6' }),
@@ -93,7 +93,7 @@ const S3 = {
   title: 'The Monkeys and the Rambutans',
   intro: 'A famous old puzzle about monkeys sharing fruit has puzzled grown-ups for a hundred years. Here is a smaller, Indonesian version. Working backwards gets very messy — but a clever trick of <b>borrowing</b> some fruit makes it easy.',
   skills: ['Work backwards', 'Borrow and give back', 'Spot the pattern'],
-  img: { src: 'img/p3/s3-banner.webp', alt: 'Three macaques sit on the grass under a full moon around a big pile of rambutans on a leaf, with smaller piles nearby' },
+  img: { src: 'img/p3/s3-banner-batik.webp', alt: 'Three macaques sit on the grass under a full moon around a big pile of rambutans on a leaf, with smaller piles nearby' },
   explore: {
     setup: 'Hendra and Komo hide behind a tree at Kebun Raya Bogor and watch three long-tailed macaques with a pile of rambutans. The <b>first</b> monkey splits the pile into <b>3 equal piles</b> with <b>1 left over</b>. It eats the extra one, hides one pile, and pushes the other two piles back together. Then the <b>second</b> monkey comes along and does exactly the same, and then the <b>third</b>. What is the <b>smallest</b> number of rambutans the pile could have had?',
     art: () => piles([8, 8, 8], 1, { hide: 2, label: 'Rambutans in three equal piles of 8, with 1 left over; the third pile is dashed to show it is hidden' }),

@@ -33,7 +33,7 @@ const t24 = {
   title: 'Counting Shapes',
   intro: 'How many rectangles hide in a grid? Counting them one by one is easy to get wrong. A rectangle is fixed by choosing its <b>side-to-side</b> part and its <b>up-and-down</b> part. Count the choices for each and <b>multiply</b>.',
   skills: ['Count segments: 1 + 2 + 3 + …', 'Rectangles = across × up', 'Rectangles through a marked square'],
-  img: { src: 'img/p3/t24-banner.webp', alt: 'A boy draws coloured rectangles on squared paper while a girl beside him points at a chocolate bar divided into squares' },
+  img: { src: 'img/p3/t24-banner-batik.webp', alt: 'A boy draws coloured rectangles on squared paper while a girl beside him points at a chocolate bar divided into squares' },
   explore: {
     setup: 'Rina\'s classroom window has <b>3</b> panes across and <b>2</b> panes up. How many rectangles (including squares) can she find in the window?',
     art: () => grid(3, 2, { hl: [1, 0, 3, 1], label: 'A grid 3 squares wide and 2 tall, with one 2 by 1 rectangle shaded' }),
@@ -92,7 +92,7 @@ const t25 = {
   title: 'Making Numbers with Rules',
   intro: 'How many numbers can you make with some digit cards? Fill the places one at a time: count the choices for each place and <b>multiply</b>. Watch out for the rules: a number cannot <b>start with 0</b>, and a card cannot be used twice.',
   skills: ['Choices for each place', 'Multiply the choices', 'Fill the hardest place first'],
-  img: { src: 'img/p3/t25-banner.webp', alt: 'Pupils at a round table with rows of blank cards; a boy cheers with both arms up while a teacher watches and smiles' },
+  img: { src: 'img/p3/t25-banner-batik.webp', alt: 'Pupils at a round table with rows of blank cards; a boy cheers with both arms up while a teacher watches and smiles' },
   explore: {
     setup: 'Made has number cards <b>1</b>, <b>3</b> and <b>5</b>. How many different <b>2-digit</b> numbers can he make, using each card at most once?',
     art: () => cards([1, 3, 5]),

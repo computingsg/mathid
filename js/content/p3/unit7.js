@@ -61,7 +61,7 @@ const t17 = {
   title: 'Draw to Solve Tricky Sums',
   intro: 'What if a mystery number is multiplied <b>and</b> divided in the same sum, like □ × 5 − □ ÷ 3 = 42? Draw □ as a bar cut into <b>equal parts</b>, enough parts that every ÷ comes out exactly. Then turn each piece of the sum into "how many parts", and you can find one part.',
   skills: ['Cut □ into equal parts', 'Count parts for × and ÷', 'Find one part, then □'],
-  img: { src: 'img/p3/t17-banner.webp', alt: 'Pupils in school uniform at a classroom noticeboard covered in colourful puzzle cards; a girl points at one while the others think' },
+  img: { src: 'img/p3/t17-banner-batik.webp', alt: 'Pupils in school uniform at a classroom noticeboard covered in colourful puzzle cards; a girl points at one while the others think' },
   explore: {
     setup: 'Rina finds a puzzle on the class noticeboard: <b>□ × 2 + □ ÷ 3 = 35</b>. What number is □?',
     art: () => bars([{ name: '□', segs: parts(3) }, { name: '□ × 2', segs: parts(6) }, { name: '□ ÷ 3', segs: parts(1) }], { braces: [{ row: 0, from: 0, to: 3, text: '3 parts' }], label: 'A bar for the mystery number cut into 3 equal parts; □ × 2 is 6 parts and □ ÷ 3 is 1 part' }),
@@ -119,10 +119,10 @@ const t18 = {
   title: 'Sum, Difference and Times',
   intro: 'When one amount is a number of <b>times</b> another, draw the smaller amount as <b>1 unit</b> and the bigger one as that many units. If you know the <b>total</b>, divide by the number of units altogether. If you know the <b>difference</b>, divide by the difference in units.',
   skills: ['Smaller = 1 unit', 'Total ÷ units altogether', 'Difference ÷ units more'],
-  img: { src: 'img/p3/t18-banner-id.webp', alt: 'At a neighbourhood waste bank, a woman weighs a sack of bottles on a hanging scale while children bring cans and newspapers.' },
+  img: { src: 'img/p3/t18-banner-batik.webp', alt: 'At a neighbourhood waste bank, a woman weighs a sack of bottles on a hanging scale while children bring cans and newspapers.' },
   explore: {
     setup: 'Sari and Hendra collect <b>96</b> cans for recycling at the bank sampah (waste bank) altogether. Hendra collects <b>3 times</b> as many as Sari. How many cans does each of them collect?',
-    img: { src: 'img/p3/t18-explore.webp', alt: 'Sari holds a small bag of cans and Hendra holds a much bigger bag of cans beside a blue recycling bin' },
+    img: { src: 'img/p3/t18-explore-batik.webp', alt: 'Sari holds a small bag of cans and Hendra holds a much bigger bag of cans beside a blue recycling bin' },
     art: () => bars([{ name: 'Sari', segs: parts(1, '', '#ffd27a') }, { name: 'Hendra', segs: parts(3, '', '#9fd8ff') }], { u: 46, braces: [{ row: 1, from: 0, to: 3, text: '96 cans altogether' }], label: 'Bar model: Sari has 1 unit and Hendra has 3 units; together 96 cans' }),
     steps: [
       { who: 'aisyah', mood: 'think', text: 'I have the smaller amount, so I\'m <b>1 unit</b>. Hendra is 3 units.' },
@@ -179,10 +179,10 @@ const t19 = {
   title: 'Age Problems',
   intro: 'The big secret of age problems: the <b>difference</b> between two people\'s ages <b>never changes</b>. Every year both get 1 year older. So draw the difference as a fixed gap and slide both bars together.',
   skills: ['The age gap stays the same', 'Both grow by the same years', 'Times + gap together'],
-  img: { src: 'img/p3/t19-banner.webp', alt: 'A three-generation family birthday party: grandparents, parents and children smile around a cake with candles and a plate of peach-shaped longevity buns' },
+  img: { src: 'img/p3/t19-banner-batik.webp', alt: 'A three-generation family birthday party: grandparents, parents and children smile around a cake with candles and a plate of peach-shaped longevity buns' },
   explore: {
     setup: 'Rina is <b>9</b>. Her aunt laughs: "When you are as old as I am now, I will be <b>51</b>!" How old is her aunt now?',
-    img: { src: 'img/p3/t19-explore.webp', alt: 'Rina and her aunt laugh together on a sofa as they look through a photo album' },
+    img: { src: 'img/p3/t19-explore-batik.webp', alt: 'Rina and her aunt laugh together on a sofa as they look through a photo album' },
     art: () => bars([{ name: 'ages', segs: [{ n: 3, text: '9', fill: '#fff' }, { n: 6, text: 'gap', fill: '#ffd27a' }, { n: 6, text: 'gap', fill: '#9fd8ff' }] }], { u: 18, braces: [{ row: 0, from: 0, to: 15, text: '51' }, { row: 0, from: 3, to: 15, text: '2 gaps = 42', top: true }], label: 'A bar from 0 to 51: Rina\'s age 9, then two equal age gaps' }),
     steps: [
       { who: 'chloe', mood: 'think', text: 'Two different times, two different ages… this is confusing.' },
@@ -238,7 +238,7 @@ const t20 = {
   title: 'Repeating Patterns',
   intro: 'In a pattern that <b>repeats</b>, find one <b>group</b> (one full repeat). Then divide by the size of the group: the <b>remainder</b> tells you where you are inside the next group.',
   skills: ['Find one repeat', 'Divide and look at the remainder', 'Remainder 0 means the end of a group'],
-  img: { src: 'img/p3/t20-banner.webp', alt: 'Pupils in kebaya, batik and peci make crafts for Hari Kartini (21 April): bead strings, paper flowers and paper chains on a table under bunting' },
+  img: { src: 'img/p3/t20-banner-batik.webp', alt: 'Pupils in kebaya, batik and peci make crafts for Hari Kartini (21 April): bead strings, paper flowers and paper chains on a table under bunting' },
   explore: {
     setup: 'For Hari Kartini, Sari strings beads in the pattern <b>red, yellow, blue, red, yellow, blue, …</b> What colour is the <b>50th</b> bead?',
     art: () => beads(RYB, 12, { mark: true, label: 'A string of beads repeating red, yellow, blue, with dashed lines after every group of 3' }),
@@ -295,7 +295,7 @@ const t21 = {
   title: 'Gaps and Intervals',
   intro: 'Trees along a path, posts in a fence, floors in a tall building: count the <b>gaps</b>, not just the things. In a line with things at <b>both ends</b>, there is <b>one more thing than gaps</b>. In a <b>ring</b>, things and gaps are equal.',
   skills: ['Things = gaps + 1 (both ends)', 'Things = gaps (a ring)', 'Floors and clock chimes'],
-  img: { src: 'img/p3/t21-banner-id.webp', alt: 'Tall penjor stand at even distances along a Balinese village street at Galungan as two children look up at them.' },
+  img: { src: 'img/p3/t21-banner-batik.webp', alt: 'Tall penjor stand at even distances along a Balinese village street at Galungan as two children look up at them.' },
   explore: {
     setup: 'The Pontianak city council plants trees along one side of a <b>60 m</b> path in a park. There is a tree at <b>both ends</b>, and the trees are <b>10 m</b> apart. How many trees are planted?',
     art: () => trees(7, { gap: '10 m', label: '7 trees along a path with a 10 m gap between each pair' }),

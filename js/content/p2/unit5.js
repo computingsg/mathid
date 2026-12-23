@@ -236,7 +236,7 @@ const L2 = {
   img: { src: 'img/p2/l2-banner-batik.webp', alt: 'On the school stage at a talent show, Made holds up a sheet of paper with a dragon drawing while classmates in the audience clap and cheer.' },
   explore: {
     setup: 'At a school talent show, Made cuts a <b>square hole</b> in a sheet of paper. He holds up a metal ring that is <b>wider</b> than the hole. "I will pass this ring through the hole without tearing the paper!" How can he do it?',
-    img: { src: 'img/p2/l2-explore.webp', alt: 'On stage, Made holds up a metal ring in one hand and a sheet of paper with a small square hole in the other, while Sari in the audience looks puzzled.' },
+    img: { src: 'img/p2/l2-explore-batik.webp', alt: 'On stage, Made holds up a metal ring in one hand and a sheet of paper with a small square hole in the other, while Sari in the audience looks puzzled.' },
     steps: [
       { who: 'aisyah', mood: 'think', text: 'The ring is wider than every side of the hole. It can\'t possibly fit!' },
       { who: 'leo', mood: 'teach', text: 'Watch the trick. Made folds the paper in half along a line through two corners of the square. The hole becomes a triangle on the fold.' },

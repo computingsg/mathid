@@ -156,7 +156,7 @@ const t19 = {
   img: { src: 'img/p2/t19-banner-batik.webp', alt: 'Young scouts set up camp among tents in a green park: one hammers in a tent peg, one carries firewood to a stone fire ring, and a stack of logs waits nearby.' },
   explore: {
     setup: 'For a school Pramuka (scouts) campfire, a scout leader saws a log into <b>4</b> pieces. Each cut takes <b>3</b> minutes. How long does she spend sawing?',
-    img: { src: 'img/p2/t19-explore.webp', alt: 'At a campsite a woman scout leader saws a log on a sawhorse while Sari and Made, in scout uniforms, watch; three cut pieces lie on the ground.' },
+    img: { src: 'img/p2/t19-explore-batik.webp', alt: 'At a campsite a woman scout leader saws a log on a sawhorse while Sari and Made, in scout uniforms, watch; three cut pieces lie on the ground.' },
     art: () => logCuts(3, { label: 'A log with 3 cut lines, making 4 pieces' }),
     steps: [
       { who: 'aisyah', mood: 'think', text: '4 pieces × 3 minutes = 12 minutes?' },

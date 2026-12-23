@@ -83,7 +83,7 @@ const t10 = {
   title: 'Magic Number Shapes',
   intro: 'In a <b>number shape</b>, you place numbers in circles so that every line adds up to the same total. The secret is the circle where lines <b>meet</b>: it is counted in more than one line, so find it first.',
   skills: ['Find the shared circle', 'Total of all lines', 'Pair up what is left'],
-  img: { src: 'img/p3/t10-banner.webp', alt: 'Pupils in a classroom games corner placing round cards into circles on a large mat shaped like a star and a triangle, while their teacher smiles' },
+  img: { src: 'img/p3/t10-banner-batik.webp', alt: 'Pupils in a classroom games corner placing round cards into circles on a large mat shaped like a star and a triangle, while their teacher smiles' },
   explore: {
     setup: 'For the class games corner, Made puts the number cards <b>1 to 7</b> into the circles of this Y shape. Each line of 3 circles must add up to <b>12</b>. Which card goes in the middle?',
     art: () => numShape(Y.nodes, Y.lines, ['?', '', '', '', '', '', ''], { label: 'A Y shape of 7 circles: a middle circle with three arms of 2 circles each. The middle circle is marked with a question mark' }),
@@ -157,7 +157,7 @@ const t11 = {
   title: 'Reasoning with a Table',
   intro: 'Some puzzles give clues like "Rina is not the one who…". Draw a <b>table</b> with people down the side and choices across the top. Put <b>✗</b> for every "no", and <b>✓</b> when only one choice is left. Each row and each column gets exactly one ✓.',
   skills: ['Turn clues into ✗', 'One ✓ per row and column', 'Fill in the last one'],
-  img: { src: 'img/p3/t11-banner.webp', alt: 'A busy school canteen at recess, with pupils queueing at a drinks stall for chocolate malt, pink rose milk and soya milk' },
+  img: { src: 'img/p3/t11-banner-batik.webp', alt: 'A busy school canteen at recess, with pupils queueing at a drinks stall for chocolate malt, pink rose milk and soya milk' },
   explore: {
     setup: 'At recess, Made, Rina and Hendra each buy a different drink: <b>Milo</b>, <b>rose milk</b> or <b>soya milk</b>.<br>• Rina\'s drink is not soya milk.<br>• Made sits with the rose milk drinker.<br>• Hendra walked to the canteen with the rose milk drinker.<br>• Made doesn\'t like soya milk.<br>Who bought which drink?',
     art: () => tickTable(['Made', 'Rina', 'Hendra'], ['Milo', 'rose milk', 'soya'], [['y', 'n', 'n'], ['n', 'y', 'n'], ['n', 'n', 'y']], { label: 'A reasoning table with Made, Rina and Hendra down the side and Milo, rose milk and soya across the top. Made: Milo ticked. Rina: rose milk ticked. Hendra: soya ticked. All other boxes crossed' }),
@@ -223,7 +223,7 @@ const t12 = {
   title: 'Number Patterns',
   intro: 'A <b>number pattern</b> follows a rule. Look at the jump from each number to the next. If the jumps are messy, try looking at <b>every other number</b>, or check whether each number comes from the <b>two before it</b>.',
   skills: ['Find the jump', 'Every other number', 'Add the two before'],
-  img: { src: 'img/p3/t12-banner-id.webp', alt: 'Three pupils hopping along a winding path of colourful round stepping stones of different sizes in a school garden, with a rain tree and a red-roofed school building behind' },
+  img: { src: 'img/p3/t12-banner-batik.webp', alt: 'Three pupils hopping along a winding path of colourful round stepping stones of different sizes in a school garden, with a rain tree and a red-roofed school building behind' },
   explore: {
     setup: 'Komo writes a number train on the whiteboard: <b>3, 8, 4, 10, 5, 12, ?, ?</b>. The numbers go up and down. What comes next?',
     art: () => seq([3, 8, 4, 10, 5, 12, '?', '?'], { label: 'The number train 3, 8, 4, 10, 5, 12 followed by two blank boxes' }),
@@ -287,10 +287,10 @@ const t13 = {
   title: 'Number Tables and Calendars',
   intro: 'A calendar is a <b>number table</b>. Moving one box <b>right</b> adds 1; moving one box <b>down</b> adds 7, because a week has 7 days. Know one date and its day, and you can work out the whole month.',
   skills: ['Right is +1, down is +7', 'Count in weeks', 'Patterns in a box of dates'],
-  img: { src: 'img/p3/t13-banner.webp', alt: 'A mother lifting her son on a step stool to circle a date on a blank wall calendar in the kitchen, as his little sister watches' },
+  img: { src: 'img/p3/t13-banner-batik.webp', alt: 'A mother lifting her son on a step stool to circle a date on a blank wall calendar in the kitchen, as his little sister watches' },
   explore: {
     setup: 'Hendra says, "Tell me one date and its day, and I can make the whole month\'s calendar!" Rina is counting down to Christmas, so she tests him with December: "The <b>5th</b> is a <b>Monday</b>, and the month has <b>31</b> days."',
-    img: { src: 'img/p3/t13-explore.webp', alt: 'Hendra proudly holding up a hand-drawn calendar grid in a classroom while Rina looks on, amazed' },
+    img: { src: 'img/p3/t13-explore-batik.webp', alt: 'Hendra proudly holding up a hand-drawn calendar grid in a classroom while Rina looks on, amazed' },
     art: () => calendar(3, 31, { hl: [5, 12, 19, 26], label: 'A 31-day month calendar with Monday first. The 1st falls on a Thursday, and the Mondays 5, 12, 19 and 26 are highlighted' }),
     steps: [
       { who: 'weiming', mood: 'happy', text: 'Monday 5th. Down one row is +7: Mondays are 5, 12, 19, 26.' },
@@ -347,7 +347,7 @@ const L2 = {
   title: 'The Question You Can\'t Say No To',
   intro: 'Logic is about what <b>must</b> be true. With a few clever yes/no questions, Rina gets the answer she wants every time. Then try some puzzles about people who always tell the truth and people who always lie.',
   skills: ['Yes or no logic', 'If … then …', 'Truth-tellers and liars'],
-  img: { src: 'img/p3/l2-banner.webp', alt: 'A school concert, with pupils in animal costumes playing violins and a choir singing on stage while families clap in the audience' },
+  img: { src: 'img/p3/l2-banner-batik.webp', alt: 'A school concert, with pupils in animal costumes playing violins and a choir singing on stage while families clap in the audience' },
   explore: {
     setup: 'Rina wants her brother to come to her school concert on Saturday. She says, "Answer my three questions with only <b>yes</b> or <b>no</b>, and honestly."<br>Q1: "Will you answer my next two questions honestly?" "Yes."<br>Q2: "If my third question is <i>Will you come to my concert?</i>, will your answer to it be the <b>same</b> as your answer to <b>this</b> question?"<br>Q3: "Will you come to my concert?"',
     steps: [

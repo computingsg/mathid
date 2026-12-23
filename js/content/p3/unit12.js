@@ -17,7 +17,7 @@ const CZ = {
   explore: {
     title: 'Pair Them Up',
     setup: 'The old clock at the balai warga (community hall) in our kampung strikes <b>once</b> at 1 o\'clock, <b>twice</b> at 2 o\'clock, and so on, up to <b>12</b> times at 12 o\'clock. How many times does it strike from 1 o\'clock to 12 o\'clock?',
-    img: { src: 'img/p3/cz-explore.webp', alt: 'Sari, Hendra and Rina look up at a big round clock on the wall of a community hall; Rina points at it' },
+    img: { src: 'img/p3/cz-explore-batik.webp', alt: 'Sari, Hendra and Rina look up at a big round clock on the wall of a community hall; Rina points at it' },
     steps: [
       { who: 'leo', text: '<b>1. Understand.</b> We need 1 + 2 + 3 + … + 12.' },
       { who: 'aisyah', mood: 'think', text: '<b>2. Plan.</b> Adding one by one is slow. Can we pair numbers up?' },

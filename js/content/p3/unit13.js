@@ -36,7 +36,7 @@ const L5 = {
   art: () => rings([32, 24, 16], { label: 'Three rings of stupas seen from above, with one large stupa in the centre' }),
   explore: {
     setup: 'Sari takes Rina to Borobudur, not far from her home in Yogyakarta. The lowest round terrace has <b>32</b> small stupas, the middle one has <b>24</b> and the top one has <b>16</b>. One very large stupa stands in the centre. How many small stupas are there altogether?',
-    img: { src: 'img/p3/l5-explore-id.webp', alt: 'Sari and Rina look at a curved row of bell-shaped stone stupas at Borobudur, with a volcano in the distance' },
+    img: { src: 'img/p3/l5-explore-batik.webp', alt: 'Sari and Rina look at a curved row of bell-shaped stone stupas at Borobudur, with a volcano in the distance' },
     steps: [
       { who: 'chloe', mood: 'think', text: 'There are so many! If I walk round counting, I will forget where I started.' },
       { who: 'aisyah', text: 'Look at the three numbers: 32, 24, 16. Each ring has <b>8 fewer</b> than the ring below it.',

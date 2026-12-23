@@ -18,10 +18,10 @@ const t26 = {
   title: 'Two Overlapping Groups',
   intro: 'When some people belong to <b>two</b> groups, adding the two groups counts them <b>twice</b>. Draw two overlapping circles. Then: <b>in at least one group = A + B − both</b>.',
   skills: ['Draw a Venn diagram', 'A + B − both', 'Don\'t forget "neither"'],
-  img: { src: 'img/p3/t26-banner.webp', alt: 'Pupils in a school canteen happily taste durian and mango from trays on the long tables while a teacher looks on' },
+  img: { src: 'img/p3/t26-banner-batik.webp', alt: 'Pupils in a school canteen happily taste durian and mango from trays on the long tables while a teacher looks on' },
   explore: {
     setup: 'Pak Budi asks his class of <b>40</b>: "Who likes durian?" <b>25</b> hands go up. "Who likes mango?" <b>22</b> hands go up. Everyone put a hand up at least once. How many pupils like <b>both</b>?',
-    img: { src: 'img/p3/t26-explore.webp', alt: 'Pak Budi points at two overlapping circles drawn on the whiteboard while his pupils eagerly raise their hands' },
+    img: { src: 'img/p3/t26-explore-batik.webp', alt: 'Pak Budi points at two overlapping circles drawn on the whiteboard while his pupils eagerly raise their hands' },
     art: () => venn({ A: 'durian 25', B: 'mango 22', a: '18', both: '7', b: '15', label: 'Two overlapping circles: durian only 18, both 7, mango only 15' }),
     steps: [
       { who: 'arjun', mood: 'think', text: '25 + 22 = 47. But there are only 40 of us!' },

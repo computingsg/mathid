@@ -36,7 +36,7 @@ const t05 = {
   title: 'Group to Add and Subtract',
   intro: 'Long sums get easy when you look for <b>friendly numbers</b>: numbers that add up to a round ten or hundred. You can move a number around a sum, as long as it keeps its own <b>+</b> or <b>−</b> sign.',
   skills: ['Friendly numbers', 'Move a number with its sign', 'Pair up a pattern'],
-  img: { src: 'img/p3/t05-banner.webp', alt: 'A class charity sale in a covered school hall, with pupils running stalls of cookies, potted plants, crayons, drinks and books under coloured bunting' },
+  img: { src: 'img/p3/t05-banner-batik.webp', alt: 'A class charity sale in a covered school hall, with pupils running stalls of cookies, potted plants, crayons, drinks and books under coloured bunting' },
   explore: {
     setup: 'At the class charity sale, Made adds up the money from five stalls: <b>Rp37,000 + Rp26,000 + Rp63,000 + Rp74,000 + Rp45,000</b>. His calculator is flat. Can he do it in his head?',
     art: () => pairArcs([37, 26, 63, 74, 45], [[0, 2], [1, 3]], { ops: ['+', '+', '+', '+'], label: '37 + 26 + 63 + 74 + 45 (thousands of rupiah) with arcs joining 37 with 63 and 26 with 74' }),
@@ -102,10 +102,10 @@ const t06 = {
   title: 'Group to Multiply and Divide',
   intro: 'In multiplication, some numbers are best friends: <b>2 × 5 = 10</b>, <b>4 × 25 = 100</b>, <b>8 × 125 = 1000</b>. Find them, group them, and the rest is easy. You can also <b>split</b> a number to make a friend appear.',
   skills: ['Multiplying friends', 'Split to make a friend', 'Dividing in steps'],
-  img: { src: 'img/p3/t06-banner.webp', alt: 'Two schoolchildren with backpacks at a toko kelontong (corner shop) counter watching the shopkeeper stack trays of eggs, with tins and rice sacks around them' },
+  img: { src: 'img/p3/t06-banner-batik.webp', alt: 'Two schoolchildren with backpacks at a toko kelontong (corner shop) counter watching the shopkeeper stack trays of eggs, with tins and rice sacks around them' },
   explore: {
     setup: 'Om Liem packs eggs for his toko kelontong (corner shop) in Medan, and Hendra drops by after school to help him count. There are <b>25</b> trays, each with <b>4</b> rows of <b>17</b> eggs. How many eggs are there?',
-    img: { src: 'img/p3/t06-explore.webp', alt: 'A smiling shopkeeper lifting a tray of eggs from a stack of egg trays as Hendra points at the rows of eggs' },
+    img: { src: 'img/p3/t06-explore-batik.webp', alt: 'A smiling shopkeeper lifting a tray of eggs from a stack of egg trays as Hendra points at the rows of eggs' },
     steps: [
       { who: 'weiming', mood: 'think', text: '25 × 4 × 17… 25 × 4 first? Or 4 × 17?' },
       { who: 'leo', mood: 'teach', text: 'Look for friends! <b>25 × 4 = 100</b>. So 25 × 4 × 17 = 100 × 17 = <b>1700</b> eggs. Easy!' },
@@ -167,7 +167,7 @@ const t07 = {
   title: 'Pick a Base Number',
   intro: 'When numbers are all <b>close to one round number</b>, pick that number as a <b>base</b>. Add up the base many times, then fix the small differences above and below it.',
   skills: ['Choose a base', 'Ups and downs', 'Finding an average'],
-  img: { src: 'img/p3/t07-banner-id.webp', alt: 'Children play lompat karet, jumping over a rope of linked rubber bands in a kampung yard while friends cheer.' },
+  img: { src: 'img/p3/t07-banner-batik.webp', alt: 'Children play lompat karet, jumping over a rope of linked rubber bands in a kampung yard while friends cheer.' },
   explore: {
     setup: 'Hafiz skips rope every day for a week. His counts are <b>152, 148, 151, 149, 153, 147</b> and <b>150</b>. He writes down every count honestly, even on the days he did fewer. How many skips is that altogether?',
     steps: [
@@ -231,7 +231,7 @@ const S2 = {
   title: 'The Sudoku Corner',
   intro: 'In a <b>Sudoku</b>, each row, each column and each box must contain every number exactly once. There\'s no adding or taking away, just careful reasoning. Komo shows the class two clever tricks.',
   skills: ['Only one gap left', 'Rule out a row, column or box', 'Careful reasoning'],
-  img: { src: 'img/p3/s2-banner.webp', alt: 'Pupils in a school library filling in grid puzzles with pencils, with a large blank grid poster on the wall' },
+  img: { src: 'img/p3/s2-banner-batik.webp', alt: 'Pupils in a school library filling in grid puzzles with pencils, with a large blank grid poster on the wall' },
   explore: {
     setup: 'In the library, Hendra finds a 4 × 4 Sudoku in the class newsletter: every row, every column and each 2 × 2 box must have the numbers <b>1, 2, 3</b> and <b>4</b> exactly once. Where should he start?',
     art: () => sudoku(['1..3', '.2..', '43..', '...4'], { mark: [{ r: 0, c: 1, label: 'A' }, { r: 1, c: 3, label: 'B' }], label: 'A 4 by 4 Sudoku. Row 1: 1, A, blank, 3. Row 2: blank, 2, blank, B. Row 3: 4, 3, blank, blank. Row 4: blank, blank, blank, 4' }),

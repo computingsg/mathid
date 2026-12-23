@@ -49,10 +49,10 @@ const t01 = {
   title: 'Meet Decimals',
   intro: 'Race times like <b>18.5 s</b> and heights like <b>1.35 m</b> use a <b>decimal point</b>. The digits after the point are <b>tenths</b> and <b>hundredths</b>. To compare decimals, line them up in a place-value table and compare from the left.',
   skills: ['Tenths and hundredths', 'Place-value table', 'Compare from the left'],
-  img: { src: 'img/p3/t01-banner.webp', alt: 'Four pupils racing on a school running track while classmates cheer from the stands and a scoreboard stands beside the track' },
+  img: { src: 'img/p3/t01-banner-batik.webp', alt: 'Four pupils racing on a school running track while classmates cheer from the stands and a scoreboard stands beside the track' },
   explore: {
     setup: 'At the school sports day (lomba olahraga), three friends check their 100 m times on the scoreboard: Hendra <b>18.59 s</b>, Sari <b>18.61 s</b> and Made <b>17.50 s</b>. The <b>shortest</b> time wins. Who won? (Whoever it is, the other two will cheer for them!)',
-    img: { src: 'img/p3/t01-explore.webp', alt: 'Sari, Made and Hendra at the finish line of a running track, looking up at a blank electronic scoreboard' },
+    img: { src: 'img/p3/t01-explore-batik.webp', alt: 'Sari, Made and Hendra at the finish line of a running track, looking up at a blank electronic scoreboard' },
     steps: [
       { who: 'weiming', mood: 'think', text: '18.61 has more… Wait, is a bigger number better or worse in a race?' },
       { who: 'leo', mood: 'teach', text: 'In a race, a <b>smaller</b> time is faster. Let\'s put the three times in a place-value table so the points line up.',
@@ -116,10 +116,10 @@ const t02 = {
   title: 'Fractions: Meet and Compare',
   intro: 'A fraction is part of a whole cut into <b>equal</b> parts. ' + F(3, 5) + ' means 3 of 5 equal parts. To compare fractions, check whether they have the <b>same bottom</b> (denominator) or the <b>same top</b> (numerator).',
   skills: ['Equal parts', 'Same denominator', 'Same numerator'],
-  img: { src: 'img/p3/t02-banner.webp', alt: 'Rina and her mum in their kitchen with a green pandan chiffon cake and a tray of layered kue lapis cut into squares' },
+  img: { src: 'img/p3/t02-banner-batik.webp', alt: 'Rina and her mum in their kitchen with a green pandan chiffon cake and a tray of layered kue lapis cut into squares' },
   explore: {
     setup: 'Rina\'s mum bakes two same-sized pandan cakes for their neighbour Bu Maria\'s Christmas open house. One is cut into <b>6</b> equal slices and the other into <b>8</b> equal slices. Rina can take <b>one slice</b> from either cake. Which slice is bigger: ' + F(1, 6) + ' or ' + F(1, 8) + '?',
-    img: { src: 'img/p3/t02-explore.webp', alt: 'Rina watching her mum cut two same-sized pandan cakes on cake stands, one into fewer, bigger slices and one into more, smaller slices' },
+    img: { src: 'img/p3/t02-explore-batik.webp', alt: 'Rina watching her mum cut two same-sized pandan cakes on cake stands, one into fewer, bigger slices and one into more, smaller slices' },
     steps: [
       { who: 'chloe', mood: 'think', text: '8 is bigger than 6, so ' + F(1, 8) + ' must be bigger?' },
       { who: 'leo', mood: 'teach', text: 'Let\'s draw it! Two bars the same length. One cut into 6 equal parts, one into 8.',
@@ -184,7 +184,7 @@ const L1 = {
   title: 'Counting with Only 0 and 1',
   intro: 'Computers, phones and even the KRL train signals store everything using just two signals: <b>off (0)</b> and <b>on (1)</b>. Counting with only 0 and 1 is called <b>binary</b>. Instead of "full at ten", binary is <b>full at two</b>.',
   skills: ['On and off', 'Place values 1, 2, 4, 8, 16', 'Change to and from binary'],
-  img: { src: 'img/p3/l1-banner.webp', alt: 'Children at Taman Pintar, the science discovery centre in Yogyakarta, looking at a row of light bulbs, some lit and some off, as a guide explains' },
+  img: { src: 'img/p3/l1-banner-batik.webp', alt: 'Children at Taman Pintar, the science discovery centre in Yogyakarta, looking at a row of light bulbs, some lit and some off, as a guide explains' },
   explore: {
     setup: 'At Taman Pintar in Yogyakarta, Hendra sees a row of <b>4</b> light bulbs. A sign says: "Each bulb is worth a number: <b>8, 4, 2, 1</b>. Add the bulbs that are ON." Which number do the bulbs show?',
     art: () => bulbs('1101', { label: 'Four bulbs worth 8, 4, 2 and 1: the 8, 4 and 1 bulbs are on, the 2 bulb is off' }),
