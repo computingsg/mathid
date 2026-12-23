@@ -15,7 +15,7 @@ const L5 = {
   art: () => grid(),
   explore: {
     setup: 'Sari\'s baby cousin was born on a <b>Monday Legi</b>. The market week always runs <b>Legi, Pahing, Pon, Wage, Kliwon</b> and then starts again. The family will hold a thanksgiving meal, the <b>selapanan</b>, when Monday Legi comes round for the first time. How many days is that?',
-    img: { src: 'img/p6/l5-explore-id.webp', alt: 'A Javanese family gathers round a baby and a cone of yellow rice at a selapanan meal while Sari smiles at her little cousin' },
+    img: { src: 'img/p6/l5-explore-batik.webp', alt: 'A Javanese family gathers round a baby and a cone of yellow rice at a selapanan meal while Sari smiles at her little cousin' },
     steps: [
       { who: 'weiming', mood: 'think', text: 'Next Monday, surely? That is only 7 days.' },
       { who: 'aisyah', text: 'Let\'s see. 5 days after Legi it is Legi again, and 2 days more gives Pon. Next Monday is Monday <b>Pon</b>, not Legi.' },

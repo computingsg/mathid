@@ -43,7 +43,7 @@ const t02 = {
     ${kid('arjun', { x: 70, y: 96, s: .8, pose: 'wave' })}`, 'Made beside 12 potted plants arranged in 3 rows of 4 in a garden'),
   explore: {
     setup: 'It\'s the school\'s Sumpah Pemuda (Youth Pledge Day) concert! Bu Ani needs <b>36 chairs</b> in the school hall for the parents watching the dances. She wants <b>equal rows</b>, with no chair left over.',
-    img: { src: 'img/p5/t02-explore.webp', alt: 'Pupils helping a teacher arrange chairs into equal rows in a school hall, with children in traditional costumes in the background' },
+    img: { src: 'img/p5/t02-explore-batik.webp', alt: 'Pupils helping a teacher arrange chairs into equal rows in a school hall, with children in traditional costumes in the background' },
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#fff6e4"/>
       ${[0, 1, 2, 3].map(r => [0, 1, 2, 3, 4, 5, 6, 7, 8].map(c => chair(60 + c * 30, 40 + r * 34, ['#ff6b5b', '#4aa8ff', '#ffc94a', '#3dbb6b'][r])).join('')).join('')}
       ${kid('chloe', { x: 90, y: 190, s: .7, pose: 'think', mood: 'think' })}${leo({ x: 240, y: 196, s: .66, pose: 'point' })}`, 'Rina and Komo with 36 chairs in 4 rows of 9'),
@@ -148,7 +148,7 @@ const t03 = {
     <g transform="translate(196 78)"><rect width="128" height="62" rx="12" fill="#7b61ff" stroke="${INK}" stroke-width="2.5"/><rect x="10" y="10" width="26" height="20" rx="4" fill="#cfefff"/><rect x="42" y="10" width="26" height="20" rx="4" fill="#cfefff"/><rect x="74" y="10" width="26" height="20" rx="4" fill="#cfefff"/><rect x="104" y="10" width="18" height="34" rx="4" fill="#cfefff"/><circle cx="28" cy="64" r="10" fill="${INK}"/><circle cx="100" cy="64" r="10" fill="${INK}"/>${T(56, 52, 0, '63', { size: 16, fill: '#fff' })}</g>
     ${T(180, 188, 0, 'Together again in … minutes?', { size: 16, font: 'Baloo 2, sans-serif' })}`, 'Two buses at a bus terminal with different departure intervals'),
   explore: {
-    img: { src: 'img/p5/t03-explore.webp', alt: 'A teacher holding up a batik cloth with a grid of square patterns while two children paint at a community hall batik class' },
+    img: { src: 'img/p5/t03-explore-batik.webp', alt: 'A teacher holding up a batik cloth with a grid of square patterns while two children paint at a community hall batik class' },
     setup: 'At the batik class in the balai warga (community hall), Bu Euis has a piece of cloth <b>42 cm</b> long and <b>30 cm</b> wide. She wants to cut it into <b>squares that are as big as possible</b>, all the same size, with no cloth wasted.',
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#fff0f5"/>
       <g transform="translate(44 44)">${(() => { let g = ''; const k = 6; g += `<rect width="${42 * k}" height="${30 * k}" fill="#ffc94a" stroke="${INK}" stroke-width="3"/>`; for (let i = 0; i < 7; i++) for (let j = 0; j < 5; j++) if ((i + j) % 2 === 0) g += `<rect x="${i * 36}" y="${j * 36}" width="36" height="36" fill="#ff8a7a" opacity=".55"/>`; for (let i = 0; i < 7; i++) for (let j = 0; j < 5; j++) g += `<circle cx="${i * 36 + 18}" cy="${j * 36 + 18}" r="7" fill="none" stroke="#7b61ff" stroke-width="2"/>`; return g; })()}</g>
@@ -237,13 +237,13 @@ const t04 = {
   title: 'Prime and Composite Numbers',
   intro: 'Some numbers can be arranged into neat rectangles in many ways. Others refuse to be anything but one long line! Meet the <b>primes</b>, the building blocks of every whole number.',
   skills: ['Primes', 'Composites', 'Odd and even'],
-  img: { src: 'img/p5/t04-banner-id.webp', alt: 'A kue seller arranges onde-onde and klepon in neat rows on banana leaves at a morning market while two children look on.' },
+  img: { src: 'img/p5/t04-banner-batik.webp', alt: 'A kue seller arranges onde-onde and klepon in neat rows on banana leaves at a morning market while two children look on.' },
   art: () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" fill="#fff6e4"/>
     <g transform="translate(22 30)">${kuehArray(3, 4, '12 = 3 × 4 ✓ rectangle', '#ff8fb1')}</g>
     <g transform="translate(22 140)">${kuehArray(1, 7, '7: only 1 row!', '#3dbb6b')}</g>
     ${leo({ x: 286, y: 92, s: .72, pose: 'point', mood: 'happy' })}`, 'Twelve kue in a 3 by 4 rectangle and seven kue that only fit in one row'),
   explore: {
-    img: { src: 'img/p5/t04-explore.webp', alt: 'A grandmother and her granddaughter at a pasar malam kue stall with trays of kue arranged in rectangles' },
+    img: { src: 'img/p5/t04-explore-batik.webp', alt: 'A grandmother and her granddaughter at a pasar malam kue stall with trays of kue arranged in rectangles' },
     setup: 'Rina is helping at her grandma\'s kue stall at the pasar malam in Pontianak. Grandma likes every tray to be a <b>rectangle with at least 2 rows</b>, and every row the same length.',
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#eef8ff"/>
       <rect x="20" y="22" width="300" height="118" rx="12" fill="#fff" stroke="${INK}" stroke-width="2.5"/>
@@ -340,7 +340,7 @@ const t05 = {
   skills: ['Factor trees', 'Prime factors', 'Counting factors'],
   img: { src: 'img/p5/t05-banner.webp', alt: 'Pupils building a large paper factor tree in a school makerspace with their teacher' },
   explore: {
-    img: { src: 'img/p5/t05-explore-id.webp', alt: 'Three cousins of different ages at a family gathering on the veranda of their grandmother\'s house' },
+    img: { src: 'img/p5/t05-explore-batik.webp', alt: 'Three cousins of different ages at a family gathering on the veranda of their grandmother\'s house' },
     setup: 'At the family arisan at Grandmother\'s house, Cousin Farah says: "Our three ages multiplied together make <b>1001</b>. We are all older than 1." How old are the cousins?',
     steps: [
       { who: 'arjun', mood: 'think', text: '1001 is big… where do I even start? Guessing will take forever.' },
@@ -409,7 +409,7 @@ const t06 = {
     <circle cx="110" cy="150" r="34" fill="#dff3ff" stroke="${INK}" stroke-width="5"/><path d="M134 174 l30 30" stroke="${INK}" stroke-width="9" stroke-linecap="round"/>${T(110, 158, 0, '÷ 9 ?', { size: 18, fill: '#d6453a' })}
     ${leo({ x: 290, y: 120, s: .72, pose: 'point', mood: 'think' })}`, 'Number cards and a magnifying glass, with Komo the little Komodo dragon'),
   explore: {
-    img: { src: 'img/p5/t06-explore.webp', alt: 'Two children examining a smudged receipt at a neighbourhood toko kelontong (corner shop)' },
+    img: { src: 'img/p5/t06-explore-batik.webp', alt: 'Two children examining a smudged receipt at a neighbourhood toko kelontong (corner shop)' },
     setup: 'Pak Slamet\'s toko kelontong sold <b>72 identical packets</b> of kerupuk to a school canteen. The receipt got wet: the total shows <b>Rp□67,9□0</b>, with two digits smudged. Pak Slamet wants to charge the canteen exactly the right amount, not a rupiah more. Every packet costs the same, and he remembers that one packet costs <b>less than Rp10,000</b>. What was the total?',
     steps: [
       { who: 'weiming', mood: 'think', text: 'The total is a 6-digit number □679□0. It must be a multiple of 72, because 72 packets cost the same. But I can\'t divide by 72 without knowing the digits!' },
@@ -476,9 +476,9 @@ const t07 = {
   title: 'Decimal Shortcuts',
   intro: 'Why work hard when you can work smart? Spot <b>friendly pairs</b>, take out common factors and round to easy numbers. Beat the calculator with decimals!',
   skills: ['Friendly pairs', 'Distributive law', 'Rounding and adjusting'],
-  img: { src: 'img/p5/t07-banner.webp', alt: 'A boy racing a calculator in mental sums at a school maths fair while classmates cheer' },
+  img: { src: 'img/p5/t07-banner-batik.webp', alt: 'A boy racing a calculator in mental sums at a school maths fair while classmates cheer' },
   explore: {
-    img: { src: 'img/p5/t07-explore.webp', alt: 'Sari and Rina watch a stall owner pour glasses of es jeruk for Mpok Ijah and Om Liem at a busy food court' },
+    img: { src: 'img/p5/t07-explore-batik.webp', alt: 'Sari and Rina watch a stall owner pour glasses of es jeruk for Mpok Ijah and Om Liem at a busy food court' },
     setup: 'At the food court, Mpok Ijah buys <b>8</b> glasses of es jeruk (iced orange juice) at <b>Rp4,250</b> each for her family, and Om Liem buys <b>2</b> more at the same price for his. Rina and Sari try to find the total in their heads.',
     steps: [
       { who: 'chloe', mood: 'think', text: '8 × 4,250 = … and then 2 × 4,250 = … and then add them. That\'s a lot of steps!' },
@@ -555,9 +555,9 @@ const t08 = {
   title: 'Make-Your-Own Operations',
   intro: '+, −, × and ÷ are not the only operations! Mathematicians invent new symbols with their own rules. Learn to read a new rule carefully and follow it exactly, even when it is backwards or nested.',
   skills: ['Following rules', 'Order of operations', 'Working backwards'],
-  img: { src: 'img/p5/t08-banner.webp', alt: 'Four pupils inventing their own symbols on a whiteboard' },
+  img: { src: 'img/p5/t08-banner-batik.webp', alt: 'Four pupils inventing their own symbols on a whiteboard' },
   explore: {
-    img: { src: 'img/p5/t08-explore.webp', alt: 'Children pressing buttons on a colourful code machine exhibit at Taman Pintar science park' },
+    img: { src: 'img/p5/t08-explore-batik.webp', alt: 'Children pressing buttons on a colourful code machine exhibit at Taman Pintar science park' },
     setup: 'At Taman Pintar science park in Yogyakarta, a "code machine" takes in two numbers a and b and follows a secret rule: <b>a ' + STAR + ' b = 2 × a − b + 5</b>.',
     steps: [
       { who: 'aisyah', text: 'Let me try 6 ' + STAR + ' 4. Put a = 6 and b = 4 into the rule: 2 × 6 − 4 + 5 = <b>13</b>.', art: () => machine(6, 4, '2a − b + 5', 13) },
@@ -633,9 +633,9 @@ const S1 = {
   title: 'Maths Story: Climbing the Bromo Stairs',
   intro: 'On a family trip to Mount Bromo in East Java, Hendra climbs the long stairway to the crater rim, taking one or two steps at a time. How many different ways can he do it? The answer hides one of the most famous number patterns in the world!',
   skills: ['Patterns', 'Counting ways', 'Fibonacci numbers'],
-  img: { src: 'img/p5/s1-banner.webp', alt: 'Pupils and their teacher admiring the spiral pattern of a giant sunflower and pine cones in a glass-house garden' },
+  img: { src: 'img/p5/s1-banner-batik.webp', alt: 'Pupils and their teacher admiring the spiral pattern of a giant sunflower and pine cones in a glass-house garden' },
   explore: {
-    img: { src: 'img/p5/s1-explore-id.webp', alt: 'Hendra climbing the stone stairway up Mount Bromo while Sari counts his steps from a resting place above' },
+    img: { src: 'img/p5/s1-explore-batik.webp', alt: 'Hendra climbing the stone stairway up Mount Bromo while Sari counts his steps from a resting place above' },
     setup: 'The stairway up Bromo has places to rest along the way, so Hendra tackles it one short flight at a time. Each time, he climbs either <b>1 step</b> or <b>2 steps</b>. Sari wonders: "How many different ways can you climb a flight of <b>10 steps</b>?"',
     steps: [
       { who: 'weiming', mood: 'think', text: 'Ten steps is too many to list. Let me start small. 1 step: only (1). 2 steps: (1,1) or (2), which is 2 ways. 3 steps: (1,1,1), (1,2), (2,1): 3 ways.' },

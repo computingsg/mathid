@@ -63,7 +63,7 @@ const t18 = {
   title: 'Matching Quantities',
   intro: 'Two shopping trips, two receipts, but no price list! Line the purchases up, match what is the same, and the difference tells you the price of one item.',
   skills: ['Comparing', 'Money', 'Bar models'],
-  img: { src: 'img/p4/t18-banner.webp', alt: 'Pupils queuing at the school canteen (kantin) snack stall with curry puffs (pastel) and soya milk' },
+  img: { src: 'img/p4/t18-banner-batik.webp', alt: 'Pupils queuing at the school canteen (kantin) snack stall with curry puffs (pastel) and soya milk' },
   art: () => svg('0 0 360 220', panel(360, 220, `
     <rect x="0" y="0" width="360" height="44" fill="${TEAL}"/>
     ${tx(180, 30, 'SCHOOL CO-OP', { size: 20, fill: '#fff', b: true })}
@@ -78,7 +78,7 @@ const t18 = {
     ${tx(180, 204, '3 more pens cost Rp3,600 more!', { size: 17, fill: '#d6453a', b: true })}`, '#fff8e6'), 'Two sets of pens and notebooks: 3 extra pens cost Rp3,600 more'),
   explore: {
     setup: 'It rained during recess and the price list at the canteen snack stall got smudged! Four friends still have their receipts. Can they work out the price of <b>one curry puff</b> and <b>one packet of soya milk</b>?',
-    img: { src: 'img/p4/t18-explore.webp', alt: 'Sari and Hendra comparing receipts at a canteen table on a rainy day' },
+    img: { src: 'img/p4/t18-explore-batik.webp', alt: 'Sari and Hendra comparing receipts at a canteen table on a rainy day' },
     art: () => svg('0 0 340 300', panel(340, 300, `
       <rect x="0" y="0" width="340" height="40" fill="${CORAL}"/>
       ${tx(170, 28, 'SNACKS &amp; DRINKS', { size: 19, fill: '#fff', b: true })}
@@ -262,7 +262,7 @@ const t19 = {
   title: 'Number Patterns with a Common Difference',
   intro: 'Seats in a hall, cans in a stack, money saved each week: when the same amount is added every time, a few clever rules tell you any number in the pattern, and even the total, without listing them all!',
   skills: ['Number patterns', 'Counting jumps', 'Adding in pairs'],
-  img: { src: 'img/p4/t19-banner.webp', alt: 'A school hall with rows of chairs set up for the National Children\'s Day (Hari Anak Nasional) concert' },
+  img: { src: 'img/p4/t19-banner-batik.webp', alt: 'A school hall with rows of chairs set up for the National Children\'s Day (Hari Anak Nasional) concert' },
   art: () => {
     const st = canStack([3, 4, 5, 6, 7], { W: 230, cw: 26, ch: 28 });
     return svg('0 0 360 220', panel(360, 220, `
@@ -275,7 +275,7 @@ const t19 = {
   },
   explore: {
     setup: 'The school hall is being set up for the National Children\'s Day (Hari Anak Nasional) concert. Row 1 has <b>12</b> seats, and each row has <b>2 more</b> seats than the row in front of it. There are <b>15</b> rows.',
-    img: { src: 'img/p4/t19-explore.webp', alt: 'Rina and Made arranging rows of chairs in the school hall' },
+    img: { src: 'img/p4/t19-explore-batik.webp', alt: 'Rina and Made arranging rows of chairs in the school hall' },
     art: () => {
       let chairs = '';
       for (let r = 0; r < 5; r++) {

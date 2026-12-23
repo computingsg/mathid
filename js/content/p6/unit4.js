@@ -49,10 +49,10 @@ const t13 = {
   title: 'Arrangements',
   intro: 'How many ways can 5 friends line up for a photo? When the <b>order matters</b>, fill the places one at a time and multiply. Then learn two clever tricks: <b>tie together</b> things that must stay side by side, and <b>use the gaps</b> for things that must stay apart.',
   skills: ['Order matters', 'Tie together', 'Use the gaps'],
-  img: { src: 'img/p6/t13-banner-id.webp', alt: 'Young Saman dancers from Aceh kneel shoulder to shoulder in one long row, clapping in rhythm.' },
+  img: { src: 'img/p6/t13-banner-batik.webp', alt: 'Young Saman dancers from Aceh kneel shoulder to shoulder in one long row, clapping in rhythm.' },
   explore: {
     setup: 'For the Gerakan Literasi Sekolah (school reading movement) display at the school library, Rina must arrange <b>5 different books</b> on a shelf in a row. <b>2</b> of them are Indonesian picture books, and the librarian wants those two <b>next to each other</b>.',
-    img: { src: 'img/p6/t13-explore.webp', alt: 'A girl arranges a row of picture books on a low shelf in the school library while her teacher watches; two of the books are tied together with a red ribbon.' },
+    img: { src: 'img/p6/t13-explore-batik.webp', alt: 'A girl arranges a row of picture books on a low shelf in the school library while her teacher watches; two of the books are tied together with a red ribbon.' },
     steps: [
       { who: 'chloe', mood: 'think', text: 'First, with no rule at all: how many ways can 5 books stand in a row?' },
       { who: 'leo', mood: 'teach', text: 'Fill the places from left to right. The 1st place has <b>5</b> choices. Then 4 books are left for the 2nd place, 3 for the 3rd, 2 for the 4th and 1 for the last. Multiply: 5 × 4 × 3 × 2 × 1 = <b>120</b> ways.',
@@ -120,10 +120,10 @@ const t14 = {
   title: 'Choosing Groups',
   intro: 'Picking a team of 3 is different from lining up 3 people: in a group, the <b>order does not matter</b>. Count the arrangements, then divide away the repeats.',
   skills: ['Order doesn\'t matter', 'Divide away repeats', 'Sharing with at least one each'],
-  img: { src: 'img/p6/t14-banner.webp', alt: 'A fruit stall with a striped awning and boxes of watermelons, pineapples, papayas, mangoes and dragon fruit, with six cups of mixed cut fruit on the counter.' },
+  img: { src: 'img/p6/t14-banner-batik.webp', alt: 'A fruit stall with a striped awning and boxes of watermelons, pineapples, papayas, mangoes and dragon fruit, with six cups of mixed cut fruit on the counter.' },
   explore: {
     setup: 'At the fruit cart outside the school, Pak Joko has <b>5</b> kinds of fruit: mango, papaya, pineapple, watermelon and dragon fruit. A fruit cup has <b>2 different</b> kinds. How many different fruit cups can he make?',
-    img: { src: 'img/p6/t14-explore.webp', alt: 'A smiling fruit-stall uncle holds up a cup of cut fruit while a schoolboy points at the trays of mango, papaya, pineapple, watermelon and dragon fruit.' },
+    img: { src: 'img/p6/t14-explore-batik.webp', alt: 'A smiling fruit-stall uncle holds up a cup of cut fruit while a schoolboy points at the trays of mango, papaya, pineapple, watermelon and dragon fruit.' },
     steps: [
       { who: 'weiming', text: 'First fruit: 5 choices. Second fruit: 4 choices. So 5 × 4 = 20 fruit cups!' },
       { who: 'leo', mood: 'think', text: 'Careful. "Mango then papaya" and "papaya then mango" give the <b>same</b> cup. In 5 × 4 = 20, every cup was counted <b>twice</b>.' },
@@ -188,10 +188,10 @@ const L2 = {
   title: 'Seats at the Reunion Dinner',
   intro: 'On the eve of Imlek (Chinese New Year), Hendra\'s family in Medan gathers round a <b>round</b> table. A round table has no "first" seat, so seating plans that are just turned round count as the <b>same</b>.',
   skills: ['Round tables', 'Fix one person', 'Together and apart around a circle'],
-  img: { src: 'img/p6/l2-banner.webp', alt: 'A family of eight shares a reunion dinner at a round table with a steamboat in the middle, under red lanterns.' },
+  img: { src: 'img/p6/l2-banner-batik.webp', alt: 'A family of eight shares a reunion dinner at a round table with a steamboat in the middle, under red lanterns.' },
   explore: {
     setup: '<b>6</b> members of Hendra\'s family sit at a round table for the reunion dinner. Two plans are the <b>same</b> if one is just the other turned round. How many different seating plans are there?',
-    img: { src: 'img/p6/l2-explore.webp', alt: 'Two boys help their grandmother to her seat at an empty round dining table with six chairs and a bowl of mandarin oranges, in a home decorated with red lanterns.' },
+    img: { src: 'img/p6/l2-explore-batik.webp', alt: 'Two boys help their grandmother to her seat at an empty round dining table with six chairs and a bowl of mandarin oranges, in a home decorated with red lanterns.' },
     art: () => roundTable(6, ['A', 'B', 'C', 'D', 'E', 'F']),
     steps: [
       { who: 'weiming', mood: 'think', text: 'In a row, 6 people can sit in 6 × 5 × 4 × 3 × 2 × 1 = 720 ways. Is it the same round a table?' },

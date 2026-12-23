@@ -175,7 +175,7 @@ const t20 = {
   title: 'Working Backwards with Many Quantities',
   intro: 'You know how the story <i>ends</i>, but not how it began. Rewind it! Start at the end and undo every step, one by one, until you are back at the start.',
   skills: ['Working backwards', 'Inverse operations', 'Reverse tables'],
-  img: { src: 'img/p4/t20-banner-id.webp', alt: 'A busy pujasera at lunchtime, with a Padang food stall, a satay grill and families at wooden tables.' },
+  img: { src: 'img/p4/t20-banner-batik.webp', alt: 'A busy pujasera at lunchtime, with a Padang food stall, a satay grill and families at wooden tables.' },
   art: () => svg('0 0 360 220', panel(360, 220, `
     ${A.cloud(250, 4, .55)}
     ${[[12, 'start'], [134, 'at the market'], [256, 'end']].map(([x, c]) => `<rect x="${x}" y="14" width="92" height="110" rx="14" fill="#fff" ${S}/>` + tx(x + 46, 116, c, { size: 13, fill: '#56627a' })).join('')}
@@ -191,7 +191,7 @@ const t20 = {
   'A story in three pictures: a purse with an unknown amount, a market basket bought with half the money, and Rp9,000 left; a rewind arrow goes back from the end to the start'),
   explore: {
     setup: 'Saturday lunch at the food court (pujasera) near Made\'s house in Denpasar. Made is counting the money in his wallet, while Hendra and Rina swap 17 August (Independence Day) stickers at the next table.',
-    img: { src: 'img/p4/t20-explore.webp', alt: 'Made counting his money while Hendra and Rina swap stickers at the food court' },
+    img: { src: 'img/p4/t20-explore-batik.webp', alt: 'Made counting his money while Hendra and Rina swap stickers at the food court' },
     art: () => svg('0 0 340 300', panel(340, 300, `
       <rect width="340" height="22" fill="#cfd8e6"/>${[0, 1, 2, 3, 4, 5, 6, 7].map(i => `<path d="M${i * 44 + 10} 0 v22" stroke="#b3bfd2" stroke-width="3"/>`).join('')}
       <g transform="translate(110 30)"><path d="M0 0 v8" ${S} stroke-width="2"/><circle cy="10" r="4" fill="${INK}"/><path d="M-22 10 h44" stroke="${INK}" stroke-width="3" stroke-linecap="round"/></g>

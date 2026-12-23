@@ -30,7 +30,7 @@ const L4 = {
   art: () => clocks(7, 0, { label: CLOCK }),
   explore: {
     setup: 'Sari\'s uncle, Om Yusuf, flies from Jakarta to Jayapura in Papua. His plane takes off at <b>07:15 WIB</b> and the flight lasts <b>5 h 20 min</b>. Sari wants to video-call him as soon as he lands. What time will the clocks in <b>Jayapura</b> show then?',
-    img: { src: 'img/p5/l4-explore-id.webp', alt: 'Sari in Yogyakarta makes a video call to her uncle, who is standing by Lake Sentani in Papua' },
+    img: { src: 'img/p5/l4-explore-batik.webp', alt: 'Sari in Yogyakarta makes a video call to her uncle, who is standing by Lake Sentani in Papua' },
     steps: [
       { who: 'arjun', mood: 'think', text: '07:15 and 5 h 20 min more makes 12:35. So he lands at 12:35?' },
       { who: 'aisyah', text: 'That is what <b>my</b> clock will say. But the clocks in Jayapura are different from the ones in Java.' },

@@ -28,7 +28,7 @@ const t09 = {
   intro: 'Strange shapes are easy when you <b>cut</b> them into pieces you know, or <b>fill</b> them up into a bigger shape and take away the extra. Become a shape surgeon!',
   skills: ['Cutting', 'Filling up', 'Composite figures'],
   explore: {
-    img: { src: 'img/p5/t09-explore.webp', alt: 'A grandfather and two children building a rectangular planter in a triangular corner of a community garden' },
+    img: { src: 'img/p5/t09-explore-batik.webp', alt: 'A grandfather and two children building a rectangular planter in a triangular corner of a community garden' },
     setup: 'At the community garden of his kompleks perumahan (housing estate) in Malang, Pak Slamet has a plot shaped like a <b>right-angled triangle</b>. He builds a rectangular planter in the right-angled corner so that its far corner just touches the slanted fence. The fence leaves a gap of <b>3 m</b> above the planter and <b>5 m</b> beside it. What is the area of the planter?',
     steps: [
       { who: 'arjun', mood: 'think', text: 'We don\'t know the length or the width of the planter at all! How can we find its area?', art: () => triRect(3, 5) },
@@ -120,7 +120,7 @@ const t10 = {
   title: 'Same Area, New Shape',
   intro: 'Slide the tip of a triangle along a line parallel to its base and its area <b>never changes</b>! Use this magic to find areas that look impossible.',
   skills: ['Same base, same height', 'Parallel lines', 'Half of a rectangle'],
-  img: { src: 'img/p5/t10-banner-id.webp', alt: 'Neighbours hang strings of colourful triangular bunting across a kampung lane.' },
+  img: { src: 'img/p5/t10-banner-batik.webp', alt: 'Neighbours hang strings of colourful triangular bunting across a kampung lane.' },
   explore: {
     img: { src: 'img/p5/t10-explore.webp', alt: 'Two pupils holding up triangular flags they made for Deepavali in a classroom in Medan' },
     setup: 'For Deepavali, Priya\'s class in Medan (home to many Tamil Indonesians) is making triangular bunting. Every flag must be sewn onto the same string, so every flag\'s base lies along the bottom line, and every tip just touches the same <b>dotted line</b>, which is parallel to it.',
@@ -199,7 +199,7 @@ const t11 = {
   intro: 'How much paint does a stack of cubes need? Instead of counting every little square, look at it from the <b>front</b>, the <b>top</b> and the <b>side</b>!',
   skills: ['Surface area', 'Three views', 'Hidden faces'],
   explore: {
-    img: { src: 'img/p5/t11-explore.webp', alt: 'Pupils building towers from wooden cubes and painting the outside faces' },
+    img: { src: 'img/p5/t11-explore-batik.webp', alt: 'Pupils building towers from wooden cubes and painting the outside faces' },
     setup: 'For the school art corner, Sari glues <b>6 cubes</b> (each 1 cm) into a staircase standing on the table. She wants to paint <b>every outside face</b>, including the bottom. How many square centimetres must she paint?',
     steps: [
       { who: 'aisyah', mood: 'think', text: '6 cubes have 6 × 6 = 36 faces, but where cubes touch, the faces are hidden. Counting them one by one is confusing!', art: () => isoCubes(stair3, { label: 'Staircase of 6 cubes' }) },
@@ -267,7 +267,7 @@ const L1 = {
   title: 'Maths in Life: Packing with the Least Material',
   intro: 'Delivery riders, shops and families all wrap parcels. Stack the boxes the smart way and you save paper, tape and money, and help the environment too!',
   skills: ['Surface area', 'Comparing arrangements', 'Real-life saving'],
-  img: { src: 'img/p5/l1-banner-id.webp', alt: 'A delivery rider stacking parcels on a trolley outside a red-roofed house with two children helping' },
+  img: { src: 'img/p5/l1-banner-batik.webp', alt: 'A delivery rider on a motorbike bringing parcels to a red-roofed house, with two children helping to carry them' },
   explore: {
     img: { src: 'img/p5/l1-explore.webp', alt: 'A boy and his mother wrapping three stacked gift boxes in brown paper' },
     setup: 'Made is sending three identical gift boxes to his cousins in Kupang. Each box is <b>8 cm × 5 cm × 2 cm</b>. He will stack them into one block and wrap it in brown paper. Which way uses the <b>least</b> paper?',

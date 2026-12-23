@@ -220,10 +220,10 @@ const t07 = {
   title: 'Clever Circle Perimeters I',
   intro: 'The curved parts of a shape can look messy, but they often join up into whole circles or semicircles. Spot that, and the perimeter is easy.',
   skills: ['Circumference', 'Semicircles and quarter circles', 'Arcs that join up'],
-  img: { src: 'img/p6/t07-banner.webp', alt: 'Runners in house T-shirts crouch at staggered starting lines on a curved school running track while classmates cheer' },
+  img: { src: 'img/p6/t07-banner-batik.webp', alt: 'Runners in house T-shirts crouch at staggered starting lines on a curved school running track while classmates cheer' },
   explore: {
     setup: 'The school sports day (lomba olahraga) is coming! Hendra\'s school track has two straights of <b>85 m</b> and two semicircular ends with diameter <b>50 m</b> (π = 3.14). Why do runners in the outer lane start further ahead?',
-    img: { src: 'img/p6/t07-explore.webp', alt: 'Hendra, Sari, Made and Rina in sports attire stand on the curved end of a track and point at the staggered lane lines' },
+    img: { src: 'img/p6/t07-explore-batik.webp', alt: 'Hendra, Sari, Made and Rina in sports attire stand on the curved end of a track and point at the staggered lane lines' },
     art: () => track(85, 50),
     steps: [
       { who: 'weiming', mood: 'think', text: 'One lap: two straights is 2 × 85 = 170 m. And the curved ends?' },
@@ -288,10 +288,10 @@ const t08 = {
   title: 'Clever Circle Perimeters II',
   intro: 'How much string to tie up a bundle of tins? How far does a rolling coin\'s centre travel? Split the path into straight parts and curved parts, and the curved parts always add up to whole circles.',
   skills: ['Straight parts + curved parts', 'Rope round a bundle', 'Rolling paths'],
-  img: { src: 'img/p6/t08-banner.webp', alt: 'Shelves in a toko kelontong (corner shop) stacked with plain tins tied together with string, beside rolls of string on the counter' },
+  img: { src: 'img/p6/t08-banner-batik.webp', alt: 'Shelves in a toko kelontong (corner shop) stacked with plain tins tied together with string, beside rolls of string on the counter' },
   explore: {
     setup: 'Pak Rahman at the toko kelontong (corner shop) ties Milo tins together with string for a promotion. Each tin has a diameter of <b>10 cm</b>. How much string does he need to go once round a row of <b>4 tins</b>? (π = 3.14, ignore the knot)',
-    img: { src: 'img/p6/t08-explore.webp', alt: 'Pak Rahman, in a peci, ties four green tins in a row with string at his shop counter while Rina watches' },
+    img: { src: 'img/p6/t08-explore-batik.webp', alt: 'Pak Rahman, in a peci, ties four green tins in a row with string at his shop counter while Rina watches' },
     art: () => bundle([[0, 0], [1, 0], [2, 0], [3, 0]], 10, 'Four tins in a row with a string tied tightly round them'),
     steps: [
       { who: 'chloe', mood: 'think', text: 'The string has straight bits along the top and bottom, and curvy bits at the two ends.' },
@@ -356,10 +356,10 @@ const t09 = {
   title: 'Clever Circle Areas I',
   intro: 'Many curvy shapes are just circles, semicircles or quarter circles with pieces added or taken away. Find the simple shapes hiding inside, then add or subtract.',
   skills: ['Area of a circle', 'Add and subtract shapes', 'The leaf shape'],
-  img: { src: 'img/p6/t09-banner.webp', alt: 'Four batik cloths with circle, petal, ring and leaf patterns hang on a line in a school art room' },
+  img: { src: 'img/p6/t09-banner-batik.webp', alt: 'Four batik cloths with circle, petal, ring and leaf patterns hang on a line in a school art room' },
   explore: {
     setup: 'For Hari Batik Nasional (National Batik Day, 2 October), Rina is designing a batik tile. It is a <b>10 cm</b> square with two quarter circles, centred at opposite corners. Where they overlap is a leaf shape, which she will paint green. What is the area of the leaf? (π = 3.14)',
-    img: { src: 'img/p6/t09-explore.webp', alt: 'Rina paints a green leaf shape on a square tile at a Batik Day art lesson while classmates work behind her' },
+    img: { src: 'img/p6/t09-explore-batik.webp', alt: 'Rina paints a green leaf shape on a square tile at a Batik Day art lesson while classmates work behind her' },
     art: () => leaf(10),
     steps: [
       { who: 'chloe', mood: 'think', text: 'The leaf is curvy on both sides. There is no formula for a leaf!' },
@@ -424,10 +424,10 @@ const t10 = {
   title: 'Clever Circle Areas II',
   intro: 'Some shaded areas look impossible until you move a piece, or notice that two shaded parts are equal. Then the answer falls out with almost no work.',
   skills: ['Equal shaded parts', 'Cut and move', 'Scaling circles'],
-  img: { src: 'img/p6/t10-banner-id.webp', alt: 'A curved lawn with two trees beside a rectangular flower bed in a kompleks perumahan (housing estate) garden, with residents walking on the path' },
+  img: { src: 'img/p6/t10-banner-batik.webp', alt: 'A curved lawn with two trees beside a rectangular flower bed in a kompleks perumahan (housing estate) garden, with residents walking on the path' },
   explore: {
     setup: 'Made is planning the community garden. A quarter-circle lawn of radius <b>20 m</b> and a rectangular flower bed <b>20 m</b> long share one corner. The part of the lawn outside the bed has the <b>same area</b> as the part of the bed outside the lawn. How wide is the bed? (π = 3.14)',
-    img: { src: 'img/p6/t10-explore.webp', alt: 'Made kneels with a clipboard plan beside a curved lawn and a roped-off rectangular flower bed while a resident waters plants' },
+    img: { src: 'img/p6/t10-explore-batik.webp', alt: 'Made kneels with a clipboard plan beside a curved lawn and a roped-off rectangular flower bed while a resident waters plants' },
     art: () => quarterRect(20, 15.7),
     steps: [
       { who: 'arjun', mood: 'think', text: 'Neither of those two odd-shaped parts has a formula. How can I compare them?' },
@@ -491,10 +491,10 @@ const t11 = {
   title: 'Surface Area of Cylinders and Cones',
   intro: 'Peel the label off a tin and lay it flat: it is a rectangle! A cylinder\'s surface is one rectangle and two circles. A cone\'s surface opens into a fan shape and a circle.',
   skills: ['Nets of cylinders and cones', 'Curved surface', 'Total surface area'],
-  img: { src: 'img/p6/t11-banner.webp', alt: 'A drum, pillars, tins and a party hat on a table, with one tin\'s label unrolled flat into a rectangle' },
+  img: { src: 'img/p6/t11-banner-batik.webp', alt: 'A drum, pillars, tins and a party hat on a table, with one tin\'s label unrolled flat into a rectangle' },
   explore: {
     setup: 'At the toko kelontong, Sari peels the paper label off a Milo tin. The tin has a diameter of <b>10 cm</b> and a height of <b>12 cm</b>. How big is the label, and how much metal is the whole tin made of? (π = 3.14)',
-    img: { src: 'img/p6/t11-explore.webp', alt: 'Sari peels a blue label off a tin at a toko kelontong counter while the smiling shopkeeper watches' },
+    img: { src: 'img/p6/t11-explore-batik.webp', alt: 'Sari peels a blue label off a tin at a toko kelontong counter while the smiling shopkeeper watches' },
     art: () => cylFig(10, 12, { show: 'd' }),
     steps: [
       { who: 'aisyah', text: 'Unrolled, the label is a rectangle! Its height is the tin\'s height, 12 cm.' },
@@ -558,10 +558,10 @@ const t12 = {
   title: 'Volume of Cylinders and Cones',
   intro: 'A cylinder is a stack of identical circles, so its volume is base area × height. A cone with the same base and height holds exactly one third of that. Pour and see!',
   skills: ['Volume of a cylinder', 'Cone = ' + '⅓ of cylinder', 'Pouring and reshaping'],
-  img: { src: 'img/p6/t12-banner.webp', alt: 'A bubble tea counter with a row of cylindrical cups of tea with pearls beside cone-shaped cups of popcorn' },
+  img: { src: 'img/p6/t12-banner-batik.webp', alt: 'A bubble tea counter with a row of cylindrical cups of tea with pearls beside cone-shaped cups of popcorn' },
   explore: {
     setup: 'At a bubble tea shop, Rina\'s cup is a cylinder of radius <b>4 cm</b> and height <b>15 cm</b>. The shop also sells snacks in a cone-shaped cup with the same base and the same height. How much does each hold? (π = 3.14, 1 cm³ = 1 ml)',
-    img: { src: 'img/p6/t12-explore.webp', alt: 'Rina holds a cone of popcorn in one hand and a cup of bubble tea in the other, comparing them, while Made thinks' },
+    img: { src: 'img/p6/t12-explore-batik.webp', alt: 'Rina holds a cone of popcorn in one hand and a cup of bubble tea in the other, comparing them, while Made thinks' },
     art: () => cylFig(4, 15),
     steps: [
       { who: 'chloe', mood: 'think', text: 'For a cuboid, volume = base area × height. Does that work for a round cup?' },
@@ -627,7 +627,7 @@ const L1 = {
   img: { src: 'img/p6/l1-banner-id.webp', alt: 'Long green rows of shallots in Brebes with spinning sprinklers and farmers in wide hats' },
   explore: {
     setup: 'A shallot farm in Brebes is a <b>20 m</b> by <b>10 m</b> rectangle. Pak Tarno has two sprinklers that each water a circle of radius <b>5 m</b>. (π = 3.14)',
-    img: { src: 'img/p6/l1-explore-id.webp', alt: 'Pak Tarno in a woven hat adjusts a sprinkler between rows of shallots while Hendra and Sari watch' },
+    img: { src: 'img/p6/l1-explore-batik.webp', alt: 'Pak Tarno in a woven hat adjusts a sprinkler between rows of shallots while Hendra and Sari watch' },
     art: () => farm(20, 10, [[5, 5, 5], [15, 5, 5]], { label: 'A 20 m by 10 m rooftop farm with two sprinklers, each watering a circle of radius 5 m that fits inside one half of the farm' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'Where should the sprinklers go so that the circles stay on the farm and don\'t waste water?' },

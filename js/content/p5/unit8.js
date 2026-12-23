@@ -31,9 +31,9 @@ const t20 = {
   title: 'Journey Problems with Equations',
   intro: 'When a journey problem has an unknown distance or time, give it a name: a box ▢ or a letter. Then write what you know as an equation and solve it step by step.',
   skills: ['Distance = speed × time', 'Writing an equation', 'Two-part journeys'],
-  img: { src: 'img/p5/t20-banner.webp', alt: 'An excursion bus of waving pupils driving along a winding road towards a farm' },
+  img: { src: 'img/p5/t20-banner-batik.webp', alt: 'An excursion bus of waving pupils driving along a winding road towards a farm' },
   explore: {
-    img: { src: 'img/p5/t20-explore-id.webp', alt: 'A boy cycling to his grandmother\'s house as she waves from the veranda, then walking his bicycle home' },
+    img: { src: 'img/p5/t20-explore-batik.webp', alt: 'A boy cycling to his grandmother\'s house as she waves from the veranda, then walking his bicycle home' },
     setup: 'Hendra cycles to Oma\'s house at <b>12 km/h</b> to bring her some groceries. When he is ready to leave, his tyre is flat, but he does not fuss: he walks his bicycle home along the same route at <b>4 km/h</b>. The whole trip takes <b>2 hours</b>. How far is Oma\'s house?',
     steps: [
       { who: 'chloe', mood: 'think', text: 'We know the speeds and the total time, but not the distance or each part\'s time.' },
@@ -97,7 +97,7 @@ const t21 = {
   title: 'Heads and Legs with Equations',
   intro: 'Chickens and rabbits, cars and motorcycles, right and wrong answers: two kinds of things mixed together. Name one unknown, write the total, and the equation does the rest.',
   skills: ['Supposition', 'One unknown', 'Checking both totals'],
-  img: { src: 'img/p5/t21-banner-id.webp', alt: 'A car park beside an Indonesian market with a few cars and neat rows of motorcycles' },
+  img: { src: 'img/p5/t21-banner-batik.webp', alt: 'A car park beside an Indonesian market with a few cars and neat rows of motorcycles' },
   explore: {
     img: { src: 'img/p5/t21-explore.webp', alt: 'Three pupils leaning on a fence to count the chickens and rabbits in a farm pen' },
     setup: 'At a farm in Lembang, West Java, a pen holds chickens and rabbits. Sari counts <b>20 heads</b>. Made counts <b>56 legs</b>. How many of each animal are there?',

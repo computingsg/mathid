@@ -15,10 +15,10 @@ const t02 = {
   title: 'Fraction Shortcuts',
   intro: 'A long line of fractions can shrink to almost nothing once you spot the pattern. Regroup friendly pairs, take out a common factor, split fractions so they cancel like falling dominoes, or give a repeated sum a name.',
   skills: ['Regroup and factor out', 'Split and cancel', 'Name a repeated part'],
-  img: { src: 'img/p6/t02-banner.webp', alt: 'Three excited pupils watch a long curving line of colourful dominoes topple across a classroom floor' },
+  img: { src: 'img/p6/t02-banner-batik.webp', alt: 'Three excited pupils watch a long curving line of colourful dominoes topple across a classroom floor' },
   explore: {
     setup: 'It is Maths Week. Bu Ani pins a speed challenge on the class noticeboard: work out ' + F(1, '1 × 2') + ' + ' + F(1, '2 × 3') + ' + ' + F(1, '3 × 4') + ' + … + ' + F(1, '9 × 10') + ' without a calculator.',
-    img: { src: 'img/p6/t02-explore.webp', alt: 'Hendra, Sari, Made and Rina look up at a challenge sheet pinned on the class noticeboard while Bu Ani, in an orange dress, smiles beside it' },
+    img: { src: 'img/p6/t02-explore-batik.webp', alt: 'Hendra, Sari, Made and Rina look up at a challenge sheet pinned on the class noticeboard while Bu Ani, in an orange dress, smiles beside it' },
     steps: [
       { who: 'weiming', mood: 'think', text: 'Nine fractions with different denominators? Finding a common denominator will take forever!' },
       { who: 'leo', mood: 'think', text: 'Look closely at one piece. ' + F(1, '2 × 3') + ' = ' + F(1, 6) + '. Now try ' + F(1, 2) + ' − ' + F(1, 3) + ' = ' + F(3, 6) + ' − ' + F(2, 6) + ' = ' + F(1, 6) + '. The same! When the two numbers below differ by 1, ' + F(1, 'n × (n + 1)') + ' = ' + F(1, 'n') + ' − ' + F(1, 'n + 1') + '.' },
@@ -86,10 +86,10 @@ const t03 = {
   title: 'Recurring Decimals to Fractions',
   intro: 'Some decimals never end: 0.272727… goes on forever. Yet every recurring decimal is secretly a fraction. Learn the multiply-and-subtract trick that makes the endless tail vanish.',
   skills: ['Recurring decimals', 'Multiply and subtract', 'Simplest form'],
-  img: { src: 'img/p6/t03-banner-id.webp', alt: 'Sari sits in a pendopo, delighted as a never-ending ribbon with a repeating batik pattern streams out of a little box.' },
+  img: { src: 'img/p6/t03-banner-batik.webp', alt: 'Sari sits in a pendopo, delighted as a never-ending ribbon with a repeating batik pattern streams out of a little box.' },
   explore: {
     setup: 'Sari is doing homework in the pendopo (open hall) of her kampung in Yogyakarta. She works out 3 ÷ 11 on her calculator and the screen shows <b>0.27272727…</b> The 27 repeats forever. We write it as ' + R('0.(27)') + ', with dots over the first and last digit of the repeating block.',
-    img: { src: 'img/p6/t03-explore-id.webp', alt: 'Sari and Made doing homework together at a low wooden table in a sunny pendopo, with worksheets and a calculator' },
+    img: { src: 'img/p6/t03-explore-batik.webp', alt: 'Sari and Made doing homework together at a low wooden table in a sunny pendopo, with worksheets and a calculator' },
     steps: [
       { who: 'aisyah', mood: 'think', text: 'If someone just showed me 0.272727…, could I find the fraction it came from?' },
       { who: 'leo', mood: 'teach', text: 'Yes! Call the number N. The repeating block "27" has <b>2 digits</b>, so multiply by 100 to shift the decimal point one whole block: N = 0.2727…, and 100 × N = 27.2727…' },
@@ -157,10 +157,10 @@ const t04 = {
   title: 'New Operations: Work Backwards',
   intro: 'You met made-up operations in Grade 5. Now the unknown is hidden <b>inside</b> them! Treat a bracket as one block, work backwards, and split into cases when a rule depends on which number is larger.',
   skills: ['Follow a new rule', 'Treat a bracket as a block', 'Check every case'],
-  img: { src: 'img/p6/t04-banner.webp', alt: 'Three pupils try to open a treasure chest with a lock made of shape buttons, matching it against shape clue cards on the table' },
+  img: { src: 'img/p6/t04-banner-batik.webp', alt: 'Three pupils look at a big treasure chest with a lock made of four shape buttons' },
   explore: {
     setup: 'At the Coding Club, an extracurricular activity (ekstrakurikuler), Komo writes two new rules on the whiteboard.<br><b>a ◆ b</b> = 2 × (the larger number) − (the smaller number)<br><b>a ● b</b> = 3 × a + 2 × b<br>Then he asks: <b>x</b> is a positive whole number and (5 ◆ x) ● 4 = 47. What is x?',
-    img: { src: 'img/p6/t04-explore.webp', alt: 'Hendra points at a whiteboard of coloured diamonds, circles, stars and arrows while Sari, Made and Rina think, laptops open on their desks' },
+    img: { src: 'img/p6/t04-explore-batik.webp', alt: 'Hendra points at a whiteboard of coloured diamonds, circles, stars and arrows while Sari, Made and Rina think, laptops open on their desks' },
     steps: [
       { who: 'arjun', mood: 'think', text: 'Let\'s just try x = 1, 2, 3, … until it works?' },
       { who: 'leo', mood: 'teach', text: 'That could take a while. Smarter: treat the whole bracket as one block. Call (5 ◆ x) = <b>A</b>. Then the puzzle is just A ● 4 = 47, which means 3 × A + 2 × 4 = 47.' },
@@ -227,7 +227,7 @@ const t05 = {
   img: { src: 'img/p6/t05-banner.webp', alt: 'Pupils queue with coupons between a ring-toss stall and a duck-fishing pool at a school carnival on the field' },
   explore: {
     setup: 'Hendra has <b>Rp20,000</b> to spend at the school carnival, which is raising money for a children\'s home. Entry costs <b>Rp4,000</b> and each game coupon costs <b>Rp3,000</b>. How many coupons can he buy?',
-    img: { src: 'img/p6/t05-explore.webp', alt: 'Hendra counts his rupiah notes at a carnival coupon booth while two friends wait and a parent volunteer holds a roll of coupons' },
+    img: { src: 'img/p6/t05-explore-batik.webp', alt: 'Hendra counts his rupiah notes at a carnival coupon booth while two friends wait and a parent volunteer holds a roll of coupons' },
     steps: [
       { who: 'weiming', mood: 'think', text: 'If I spend exactly Rp20,000: 4,000 + 3,000 × x = 20,000. In thousands of rupiah that is 4 + 3 × x = 20, so 3 × x = 16 and x = 5⅓. But I can\'t buy a third of a coupon!' },
       { who: 'leo', mood: 'teach', text: 'You don\'t have to spend exactly Rp20,000, just <b>at most</b> Rp20,000. Counting in thousands of rupiah, we write 4 + 3x ≤ 20. A statement with &lt;, &gt;, ≤ ("at most") or ≥ ("at least") is an <b>inequality</b>.' },
@@ -292,10 +292,10 @@ const t06 = {
   title: 'Powers',
   intro: 'Fold a sheet of paper in half again and again, and the layers multiply fast: 2 × 2 × 2 × 2 × 2. <b>Powers</b> are a short way to write repeated multiplication, with handy rules for multiplying and dividing them.',
   skills: ['Index notation', 'Multiplying and dividing powers', 'Repeated patterns'],
-  img: { src: 'img/p6/t06-banner.webp', alt: 'A sheet of paper shown folded again and again into smaller, thicker stacks, surrounded by origami cranes, boats and frogs' },
+  img: { src: 'img/p6/t06-banner-batik.webp', alt: 'A sheet of paper shown folded again and again into smaller, thicker stacks, surrounded by origami cranes, boats and frogs' },
   explore: {
     setup: 'At an origami workshop at the public library in Pontianak, Rina folds a sheet of paper in half, then in half again, five times. How many layers thick is the paper now?',
-    img: { src: 'img/p6/t06-explore.webp', alt: 'Rina carefully folds paper in half at a library origami workshop while Sari and Made fold their own sheets' },
+    img: { src: 'img/p6/t06-explore-batik.webp', alt: 'Rina carefully folds paper in half at a library origami workshop while Sari and Made fold their own sheets' },
     steps: [
       { who: 'chloe', text: 'Each fold doubles the layers: 2, 4, 8, 16, 32. That is 2 × 2 × 2 × 2 × 2 = <b>32 layers</b>.' },
       { who: 'leo', mood: 'teach', text: 'Writing 2 × 2 × 2 × 2 × 2 is long. Mathematicians write ' + P(2, 5) + ', read "2 to the power of 5". The <b>2</b> is the <b>base</b> (the number being multiplied) and the small <b>5</b> is the <b>index</b> (how many 2s are multiplied).' },
@@ -391,10 +391,10 @@ const S2 = {
   title: 'The Knotted Rope at the Community Garden',
   intro: 'How do you mark a perfect square corner with no set square? Pak Slamet\'s community garden needs one, and a simple knotted rope holds the secret of one of the most famous facts in maths.',
   skills: ['Right angles', 'Squares on the sides', 'a² + b² = c²'],
-  img: { src: 'img/p6/s2-banner-id.webp', alt: 'Neighbours of all ages tend chilli, kangkung and climbing gourds in a kampung community garden.' },
+  img: { src: 'img/p6/s2-banner-batik.webp', alt: 'Neighbours of all ages tend chilli, kangkung and climbing gourds in a kampung community garden.' },
   explore: {
     setup: 'Pak Slamet is building a new rectangular planter bed at the community garden of their housing estate (kompleks perumahan) in Depok. Its corners must be perfect right angles, but no set square is big enough. Komo hands Sari and Hendra a rope with knots tied at <b>12 equal gaps</b>.',
-    img: { src: 'img/p6/s2-explore.webp', alt: 'Pak Slamet, Sari and Hendra stretch a knotted rope into a right-angled triangle on the grass beside an unfinished planter frame' },
+    img: { src: 'img/p6/s2-explore-batik.webp', alt: 'Pak Slamet, Sari and Hendra stretch a knotted rope into a right-angled triangle on the grass beside an unfinished planter frame' },
     steps: [
       { who: 'aisyah', mood: 'think', text: 'How can a rope make a right angle?' },
       { who: 'leo', mood: 'teach', text: 'Stretch it tight into a triangle with sides of <b>3 gaps, 4 gaps and 5 gaps</b> (3 + 4 + 5 = 12). The corner between the 3-side and the 4-side is exactly a right angle!',

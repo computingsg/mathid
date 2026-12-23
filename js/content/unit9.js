@@ -129,11 +129,11 @@ const t23 = {
   title: 'Page Number Problems',
   intro: 'How many digits does it take to number every page of a book? Instead of counting one by one, split the pages into groups, count each group, and <b>add</b>. That is the <b>addition principle</b>!',
   skills: ['Splitting into cases', 'Place value', 'Working backwards'],
-  img: { src: 'img/p4/t23-banner-id.webp', alt: 'Children read on woven mats around a motorbike library (pustaka keliling) under a banyan tree.' },
+  img: { src: 'img/p4/t23-banner-batik.webp', alt: 'Children read on woven mats around a motorbike library (pustaka keliling) under a banyan tree.' },
   art: t23art,
   explore: {
     setup: 'At a rebuilt market (pasar) in Surabaya there are <b>128</b> new kiosks, numbered 1 to 128. Pak Hasan, the market manager, will number them with digit stickers, one sticker for each digit. So kiosk 7 needs 1 sticker, and kiosk 25 needs 2 stickers.',
-    img: { src: 'img/p4/t23-explore-id.webp', alt: 'Pak Hasan sticking labels on a row of new market kiosks while Made and Sari watch' },
+    img: { src: 'img/p4/t23-explore-batik.webp', alt: 'Pak Hasan sticking labels on a row of new market kiosks while Made and Sari watch' },
     art: exploreArt,
     steps: [
       { who: 'arjun', mood: 'think', text: 'How many stickers must Pak Hasan buy? Do we have to write 1, 2, 3, … all the way to 128 and count every digit?' },

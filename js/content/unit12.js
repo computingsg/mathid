@@ -290,11 +290,11 @@ const t26 = {
   title: 'The Pigeonhole Principle',
   intro: 'Four pigeons, three holes: someone has to share! This simple idea lets you be <b>100% sure</b> of things without checking. The trick is to imagine the <b>unluckiest</b> case.',
   skills: ['Worst-case thinking', 'Division with remainder', 'Finding the boxes'],
-  img: { src: 'img/p4/t26-banner-id.webp', alt: 'Pigeons flutter round a wooden pigeon house (pagupon) on a pole in a Javanese village yard.' },
+  img: { src: 'img/p4/t26-banner-batik.webp', alt: 'Pigeons flutter round a wooden pigeon house (pagupon) on a pole in a Javanese village yard.' },
   art: bannerArt,
   explore: {
     setup: 'At a railway station in Surabaya, Made and Sari are waiting on the footbridge for their train. Posts split the railing into <b>3 sections</b>, A, B and C, and pigeons like to rest there. (Remember: feeding pigeons is not allowed!)',
-    img: { src: 'img/p4/t26-explore-id.webp', alt: 'Made and Sari waiting for their train on a station footbridge while pigeons perch on the railing' },
+    img: { src: 'img/p4/t26-explore-batik.webp', alt: 'Made and Sari waiting for their train on a station footbridge while pigeons perch on the railing' },
     art: exploreArt,
     steps: [
       { who: 'arjun', mood: 'think', text: 'Look, <b>4</b> pigeons have landed on the railing, and two of them are squeezed into section C. Was that just bad luck for them?' },

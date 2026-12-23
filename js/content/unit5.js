@@ -380,7 +380,7 @@ const t15 = {
     ${tx(180, 200, 'a long railway bridge', { size: 16, fill: '#fff', b: true })}`, '#e3f4ff'), 'A train crossing a long railway bridge over the water'),
   explore: {
     setup: 'Made and Rina are at a park beside a river. A KRL Commuter Line train <b>140 m</b> long is about to cross a bridge <b>160 m</b> long. It travels at <b>20 m/s</b>, which means 20 metres every second. Made has his stopwatch ready!',
-    img: { src: 'img/p4/t15-explore-id.webp', alt: 'Made, with a stopwatch, and Rina watch a KRL train cross a bridge from a riverside park.' },
+    img: { src: 'img/p4/t15-explore-batik.webp', alt: 'Made, with a stopwatch, and Rina watch a KRL train cross a bridge from a riverside park.' },
     svgArt: () => svg('0 0 340 300', panel(340, 300, `
       ${A.cloud(16, 14, .6)}${A.cloud(200, 8, .5)}
       ${A.house(14, 40, 54, 80, '#ffd2cc')}${A.house(270, 30, 56, 90, '#cdeee0')}

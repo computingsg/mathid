@@ -255,7 +255,7 @@ const CZ = {
   title: 'Mixed Challenge Problems',
   intro: 'You have learnt many problem-solving tools. Now the problems don\'t tell you which tool to use! Read carefully, pick a strategy, and climb to the top.',
   skills: ['Choosing a strategy', 'Mixed problems', 'Checking'],
-  img: { src: 'img/p4/cz-banner.webp', alt: 'Children hiking up a forest trail at Tahura Djuanda forest park in Bandung' },
+  img: { src: 'img/p4/cz-banner-batik.webp', alt: 'Children hiking up a forest trail at Tahura Djuanda forest park in Bandung' },
   art: banner,
   explore: {
     title: 'How to Tackle a Tough Problem',

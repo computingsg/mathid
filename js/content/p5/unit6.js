@@ -40,7 +40,7 @@ const t17 = {
   title: 'Drawing Diagrams to Calculate',
   intro: 'Long sums can become easy when you <b>draw</b> them! Squares that are cut in half, L-shaped layers and rectangles turn tricky calculations into pictures you can see.',
   skills: ['Area models', 'Halving a square', 'Number patterns'],
-  img: { src: 'img/p5/t17-banner.webp', alt: 'Two pupils laying coloured tiles in L-shaped rows on the classroom floor' },
+  img: { src: 'img/p5/t17-banner-batik.webp', alt: 'Two pupils laying coloured tiles in L-shaped rows on the classroom floor' },
   explore: {
     setup: 'Komo challenges the class: "Work out ' + frac(1, 2) + ' + ' + frac(1, 4) + ' + ' + frac(1, 8) + ' + ' + frac(1, 16) + ' + ' + frac(1, 32) + ' without finding a common denominator!"',
     steps: [
@@ -109,9 +109,9 @@ const S2 = {
   title: 'Maths Story: Sharing the Rambutans',
   intro: 'Kakek\'s rambutan tree has fruited, and all his grandchildren want a share. Some ways of sharing leave fruit over, others leave someone short. Can you work out how many children and how many rambutans there are?',
   skills: ['Excess and shortage', 'Bar models', 'Comparing two plans'],
-  img: { src: 'img/p5/s2-banner.webp', alt: 'Children sharing rambutans into equal piles at a garden table under a rambutan tree' },
+  img: { src: 'img/p5/s2-banner-batik.webp', alt: 'Children sharing rambutans into equal piles at a garden table under a rambutan tree' },
   explore: {
-    img: { src: 'img/p5/s2-explore.webp', alt: 'A grandfather sharing a basket of rambutans with his grandchildren in a garden' },
+    img: { src: 'img/p5/s2-explore-batik.webp', alt: 'A grandfather sharing a basket of rambutans with his grandchildren in a garden' },
     setup: 'Kakek (Grandpa) Slamet picks a basket of rambutans. "If I give each of you <b>5</b>, there will be <b>3</b> left over. But if I give each of you <b>6</b>, I will be <b>2</b> short!" How many grandchildren and how many rambutans?',
     steps: [
       { who: 'arjun', mood: 'think', text: 'We don\'t know how many children OR how many rambutans. Two unknowns!' },

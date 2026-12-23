@@ -20,9 +20,9 @@ const t26 = {
   title: 'Planning for the Worst Case',
   intro: '"At least how many must I take to be <b>sure</b>?" To be sure, imagine you are as <b>unlucky</b> as possible. Count the worst case, then add one more.',
   skills: ['Worst case', 'Guarantees', 'Making "boxes"'],
-  img: { src: 'img/p5/t26-banner.webp', alt: 'A boy reaching into a lucky dip box of coloured balls at a school carnival while friends cheer' },
+  img: { src: 'img/p5/t26-banner-batik.webp', alt: 'A boy reaching into a lucky dip box of coloured balls at a school carnival while friends cheer' },
   explore: {
-    img: { src: 'img/p5/t26-explore.webp', alt: 'A sleepy boy in school uniform searching a drawer of white and black socks with a torch' },
+    img: { src: 'img/p5/t26-explore-batik.webp', alt: 'A sleepy boy in school uniform searching a drawer of white and black socks with a torch' },
     setup: 'It is early morning and the light in Hendra\'s room is broken. His drawer has <b>5 white</b> and <b>5 black</b> school socks, all mixed up. How many socks must he take out to be <b>sure</b> of getting a matching pair?',
     art: () => socks([[5, '#ffffff'], [5, '#333a48']]),
     steps: [
@@ -88,7 +88,7 @@ const s4 = {
   skills: ['Pigeonhole principle', 'Sharing as evenly as possible', 'Rounding up'],
   img: { src: 'img/p5/s4-banner.webp', alt: 'A busy school canteen at recess with pupils queueing at four stalls' },
   explore: {
-    img: { src: 'img/p5/s4-explore.webp', alt: 'A canteen lady (ibu kantin) putting fried pastries onto three plates while three pupils watch' },
+    img: { src: 'img/p5/s4-explore-batik.webp', alt: 'A canteen lady (ibu kantin) putting fried pastries onto three plates while three pupils watch' },
     setup: 'Bu Siti has <b>8</b> pastel and <b>3</b> plates. Rina claims that <b>however</b> they are placed, some plate gets at least 3. How can she be so sure?',
     art: () => drawers(['● ● ●', '● ● ●', '● ●'], { w: 84, size: 20, label: 'Three plates with 3, 3 and 2 pastel' }),
     steps: [

@@ -177,7 +177,7 @@
  "p6t04|skills.0": "Ikuti aturan baru",
  "p6t04|skills.1": "Anggap kurung sebagai satu blok",
  "p6t04|skills.2": "Periksa setiap kasus",
- "p6t04|img.alt": "Tiga murid mencoba membuka peti harta karun dengan gembok berupa tombol-tombol bangun datar, mencocokkannya dengan kartu petunjuk bangun datar di meja",
+ "p6t04|img.alt": "Tiga murid mengamati peti harta karun besar dengan kunci berupa empat tombol berbentuk bangun datar",
  "p6t04|explore.setup": "Di Klub Koding, salah satu kegiatan ekstrakurikuler, Komo menulis dua aturan baru di papan tulis.<br><b>a ◆ b</b> = 2 × (bilangan yang lebih besar) − (bilangan yang lebih kecil)<br><b>a ● b</b> = 3 × a + 2 × b<br>Lalu ia bertanya: <b>x</b> adalah bilangan cacah positif dan (5 ◆ x) ● 4 = 47. Berapakah x?",
  "p6t04|explore.img.alt": "Hendra menunjuk papan tulis berisi gambar belah ketupat, lingkaran, bintang, dan panah berwarna, sementara Sari, Made, dan Rina berpikir dengan laptop terbuka di meja mereka",
  "p6t04|explore.steps.0.text": "Kita coba saja x = 1, 2, 3, … sampai berhasil?",

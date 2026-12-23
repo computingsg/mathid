@@ -76,7 +76,7 @@ const t21 = {
   title: 'Chickens and Rabbits',
   intro: 'Count the heads, count the legs… then work out how many of each animal there are! The <b>supposition method</b> cracks these puzzles without endless guessing.',
   skills: ['Supposition', 'Reasoning', 'Checking'],
-  img: { src: 'img/p4/t21-banner.webp', alt: 'Chickens and rabbits in a pen at a farm in Lembang, West Java' },
+  img: { src: 'img/p4/t21-banner-batik.webp', alt: 'Chickens and rabbits in a pen at a farm in Lembang, West Java' },
   art: () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" fill="#fff6e4"/>
     <path d="M0 168 q180 -22 360 0 v32 q0 20 -20 20 h-320 q-20 0 -20 -20z" fill="#bde6a8"/>
     <rect x="66" y="14" width="228" height="50" rx="12" fill="#fff" ${S}/>
@@ -86,7 +86,7 @@ const t21 = {
     <text x="180" y="206" text-anchor="middle" ${NF} font-size="15" fill="#2c7a3e">How many of each?</text>`, 'A chicken and a rabbit under a sign saying 10 heads and 28 legs'),
   explore: {
     setup: 'On a school trip to a farm in <b>Lembang</b>, near Bandung, the class stops at a pen of chickens and rabbits. Made counts <b>10 heads</b>. Rina crouches down and counts <b>28 legs</b>.',
-    img: { src: 'img/p4/t21-explore.webp', alt: 'Made and Rina crouching beside a pen of chickens and rabbits on a farm visit' },
+    img: { src: 'img/p4/t21-explore-batik.webp', alt: 'Made and Rina crouching beside a pen of chickens and rabbits on a farm visit' },
     svgArt: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#e8f6ff"/>
       ${A.cloud(14, 16, .7)}${A.cloud(236, 30, .6)}
       <path d="M0 150 q170 -18 340 0 v130 q0 20 -20 20 h-300 q-20 0 -20 -20z" fill="#bde6a8"/>
@@ -181,7 +181,7 @@ const t22 = {
   title: 'Trying Out Specific Numbers',
   intro: 'Some problems never tell you the total: "a tank", "a batch", "her money". The trick? <b>Suppose</b> a friendly number for it, and the problem becomes easy!',
   skills: ['Supposition', 'Common multiples', 'Rates'],
-  img: { src: 'img/p4/t22-banner-id.webp', alt: 'Neighbours folding paper stars at the balai warga (community hall), decorated for Independence Day (17 August)' },
+  img: { src: 'img/p4/t22-banner-batik.webp', alt: 'Neighbours folding paper stars at the balai warga (community hall), decorated for Independence Day (17 August)' },
   art: () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" fill="#e9f7ff"/>
     <rect x="14" y="34" width="132" height="12" rx="5" fill="#b9c3d6" ${S} stroke-width="2.4"/><rect x="128" y="34" width="14" height="30" rx="4" fill="#b9c3d6" ${S} stroke-width="2.4"/>
     <rect x="216" y="34" width="54" height="12" rx="5" fill="#b9c3d6" ${S} stroke-width="2.4"/><rect x="216" y="34" width="14" height="30" rx="4" fill="#b9c3d6" ${S} stroke-width="2.4"/>
@@ -196,7 +196,7 @@ const t22 = {
       <text x="312" y="120" text-anchor="middle" ${HF} font-size="16" fill="#7b61ff">Suppose</text><text x="312" y="140" text-anchor="middle" ${HF} font-size="16" fill="#7b61ff">it holds</text><text x="312" y="162" text-anchor="middle" ${HF} font-size="20" fill="#d6453a">12 L!</text></g>`, 'Two taps filling a tank of unknown size, with a note saying suppose it holds 12 litres'),
   explore: {
     setup: 'For 17 August (Independence Day), the neighbourhood association (RT) needs a batch of paper stars to decorate the lanes of their kampung. <b>Sari</b> can fold the whole batch by herself in <b>3 hours</b>. <b>Made</b> needs <b>6 hours</b>. Nobody has said how many stars are in the batch!',
-    img: { src: 'img/p4/t22-explore-id.webp', alt: 'Sari and Made folding red and white paper stars on the terrace of a kampung house' },
+    img: { src: 'img/p4/t22-explore-batik.webp', alt: 'Sari and Made folding red and white paper stars on the terrace of a kampung house' },
     svgArt: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#eef4fb"/>
       <rect x="0" y="0" width="340" height="40" rx="20" fill="#d9e3f2"/>
       <rect x="18" y="40" width="26" height="250" fill="#f3e3c8" ${S} stroke-width="2.4"/><rect x="296" y="40" width="26" height="250" fill="#f3e3c8" ${S} stroke-width="2.4"/>

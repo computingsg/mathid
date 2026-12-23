@@ -43,10 +43,10 @@ const t01 = {
   title: 'Whole Parts and Decimal Parts',
   intro: 'How many <b>full</b> boxes? How many <b>whole</b> metres? Some questions only care about the whole-number part of an answer. Meet two special brackets that split any number into its whole part and its decimal part.',
   skills: ['Decimals', 'Whole part [x]', 'Decimal part {x}'],
-  img: { src: 'img/p5/t01-banner-id.webp', alt: 'Neighbours pack rice meals into identical boxes for a celebration while children stack the finished boxes.' },
+  img: { src: 'img/p5/t01-banner-batik.webp', alt: 'Neighbours pack rice meals into identical boxes for a celebration while children stack the finished boxes.' },
   explore: {
     setup: 'Lebaran is coming! Sari\'s grandmother, Mbah Sri, has made <b>50 klepon</b> to give away when relatives visit. Each gift box holds exactly <b>6</b>. Sari and Hendra are packing them.',
-    img: { src: 'img/p5/t01-explore.webp', alt: 'A grandmother and two children packing green klepon into boxes of six at a kitchen table, with ketupat decorations' },
+    img: { src: 'img/p5/t01-explore-batik.webp', alt: 'A grandmother and two children packing green klepon into boxes of six at a kitchen table, with ketupat decorations' },
     steps: [
       { who: 'aisyah', text: '50 ÷ 6 = 8.333… So how many boxes can we <b>fill completely</b>?' },
       { who: 'leo', text: 'Only the <b>whole-number part</b> of 8.333… counts: <b>8 full boxes</b>. Mathematicians have a bracket for this. We write ' + W('8.333…') + ' = 8 and say "the whole part of 8.333… is 8".', art: () => kuehBoxes(8, 2) },

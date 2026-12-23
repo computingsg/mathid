@@ -31,9 +31,9 @@ const t25 = {
   title: 'Overlapping Shapes',
   intro: 'When shapes overlap, adding their areas counts the overlap <b>twice</b>. The rule "add everything, then take away what was counted too many times" is called the <b>inclusion–exclusion principle</b>.',
   skills: ['Inclusion–exclusion', 'Covered area', 'Equal-area tricks'],
-  img: { src: 'img/p5/t25-banner.webp', alt: 'See-through coloured paper shapes overlapping on a table, with a ruler and scissors' },
+  img: { src: 'img/p5/t25-banner-batik.webp', alt: 'See-through coloured paper shapes overlapping on a table, with a ruler and scissors' },
   explore: {
-    img: { src: 'img/p5/t25-explore.webp', alt: 'A boy placing overlapping paper cards while a girl measures with a ruler' },
+    img: { src: 'img/p5/t25-explore-batik.webp', alt: 'A boy placing overlapping paper cards while a girl measures with a ruler' },
     setup: 'Made puts two cards on the table: one is <b>8 cm by 5 cm</b>, the other is a <b>6 cm by 6 cm</b> square. They overlap in a <b>3 cm by 2 cm</b> rectangle. How much of the table do the cards cover?',
     art: () => cards([[0, 0, 8, 5, A_, ''], [5, 3, 6, 6, B_, '']]),
     steps: [
@@ -103,9 +103,9 @@ const l3 = {
   title: 'Maths in Life: How Many Kinds of Train Tickets?',
   intro: 'A train line needs a ticket for every pair of stations. How many kinds is that? And how does the booking system know if a seat is still free? It uses counting and the overlapping idea from the last topic.',
   skills: ['Counting pairs', 'Overlapping trips', 'Real-life systems'],
-  img: { src: 'img/p5/l3-banner.webp', alt: 'A train running along the coast past a city skyline' },
+  img: { src: 'img/p5/l3-banner-batik.webp', alt: 'A train running along the coast past fishing boats and a small town' },
   explore: {
-    img: { src: 'img/p5/l3-explore.webp', alt: 'A family buying tickets from a friendly staff member at a station counter, with a train-line map behind' },
+    img: { src: 'img/p5/l3-explore-batik.webp', alt: 'A family buying tickets from a friendly staff member at a station counter, with four dots for the four stations on the wall behind' },
     setup: 'The (make-believe) <b>Coastal Scenic Train</b> runs one way from <b>A</b> Harbour to <b>D</b> Forest, stopping at <b>B</b> Bay and <b>C</b> Garden. A ticket shows where you get on and where you get off. How many kinds of ticket are there?',
     art: () => line(STNS),
     steps: [

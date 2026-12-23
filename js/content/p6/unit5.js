@@ -73,7 +73,7 @@ const t15 = {
   img: { src: 'img/p6/t15-banner-id.webp', alt: 'Children run round the garden of Jam Gadang, the clock tower of Bukittinggi in West Sumatra.' },
   explore: {
     setup: 'Made\'s football training starts at <b>3 o\'clock</b>. Coach says, "We stop for a drink when the two hands of the clock <b>first overlap</b>." At exactly what time is the drink break?',
-    img: { src: 'img/p6/t15-explore.webp', alt: 'Made and his football coach look up at the clock in the sports pavilion; the hour hand points to 3 and the minute hand points straight up.' },
+    img: { src: 'img/p6/t15-explore-batik.webp', alt: 'Made and his football coach look up at the clock in the sports pavilion; the hour hand points to 3 and the minute hand points straight up.' },
     art: () => clock(3, 0, { shade: true, note: '90°' }),
     steps: [
       { who: 'arjun', mood: 'think', text: 'At 3 o\'clock the hands are 90° apart. The minute hand has to catch up 90°. But the hour hand keeps moving too!' },
@@ -143,7 +143,7 @@ const t16 = {
   art: () => workBar(Array.from({ length: 12 }, (_, i) => ({ f: 1 / 12, label: String(i + 1), color: i % 2 ? '#cdeffd' : '#ffd3cc' })), { top: 'whole mural = 1: together, 1/12 of it a day for 12 days', label: 'A bar for the whole mural split into 12 equal parts: working together, the two teams paint 1/12 of it each day' }),
   explore: {
     setup: 'For a gotong-royong day, two teams of volunteers paint a big mural on the wall of the balai desa (village hall). <b>Working together</b>, they would finish in <b>12 days</b>. Instead, Team Blue paints alone for <b>8 days</b>, then Team Red takes over and finishes alone in <b>18 days</b>. How long would Team Red take on its own?',
-    img: { src: 'img/p6/t16-explore-id.webp', alt: 'Volunteers in blue T-shirts have finished painting the left half of a rainforest mural on the wall of a village hall, while volunteers in red T-shirts are still painting the right half.' },
+    img: { src: 'img/p6/t16-explore-batik.webp', alt: 'Volunteers in blue T-shirts have finished painting the left half of a rainforest mural on the wall of a village hall, while volunteers in red T-shirts are still painting the right half.' },
     steps: [
       { who: 'weiming', mood: 'think', text: 'We don\'t know either team\'s speed on its own. Where do we start?' },
       { who: 'leo', mood: 'teach', text: 'Call the whole mural <b>1</b>. Together they do 1/12 of it each day. Now split Red\'s 18 days into 8 + 10, and imagine Blue\'s 8 days and Red\'s first 8 days happened <b>at the same time</b>.',
@@ -209,7 +209,7 @@ const t17 = {
   title: 'Work Done Together, Think Separately',
   intro: 'Now the opposite trick. When someone joins partway through, split the "together" time back into <b>each person\'s own work</b>. Then add up how many days each person worked in total.',
   skills: ['Count each worker\'s days', 'Together → separately', 'What is left?'],
-  img: { src: 'img/p6/t17-banner.webp', alt: 'Pupils in school uniform water vegetables, plant seedlings and paint a long garden fence green in the school eco garden.' },
+  img: { src: 'img/p6/t17-banner-batik.webp', alt: 'Pupils in school uniform water vegetables, plant seedlings and paint a long garden fence green in the school eco garden.' },
   explore: {
     setup: 'For the school\'s Green Week, Made paints a long fence alone for <b>4 days</b>. Then Rina joins him, and together they finish in <b>6 more days</b>. Rina alone would need <b>12 days</b> for the whole fence. How long would Made need alone?',
     img: { src: 'img/p6/t17-explore.webp', alt: 'Made and Rina paint a wooden school garden fence green side by side; part of the fence is already green and the rest is bare wood.' },
@@ -276,10 +276,10 @@ const t18 = {
   title: 'Work Problems with Ratios',
   intro: 'Sometimes we know how much faster one worker is than another: a <b>ratio</b> of their rates. Then we can give each worker a number of <b>units of work per day</b>, and count the whole job in units, often without any fractions.',
   skills: ['Rates as units', 'Total units of work', 'Time ratio is the rate ratio turned round'],
-  img: { src: 'img/p6/t18-banner.webp', alt: 'A Lebaran table set with pineapple tarts (nastar), kue lapis, jars of cookies, a teapot and gift boxes, with ketupat decorations and oil lamps around the room.' },
+  img: { src: 'img/p6/t18-banner-batik.webp', alt: 'A Lebaran table set with pineapple tarts (nastar), kue lapis, jars of cookies, a teapot, gift boxes and an oil lamp, with ketupat decorations hanging above.' },
   explore: {
     setup: 'Sari and her older brother Hakim pack boxes of nastar (pineapple tarts) for Lebaran orders. Hakim packs at a rate of <b>3 boxes</b> for every <b>2</b> that Sari packs. Sari packs alone for <b>2 hours</b>, then Hakim joins, and after <b>4 more hours</b> together, <b>half</b> the order is packed. How long would Hakim take to pack the whole order alone?',
-    img: { src: 'img/p6/t18-explore.webp', alt: 'Sari, in a white jilbab, and her older brother Hakim pack pineapple tarts from a big tray into small green boxes, with a stack of finished boxes beside them.' },
+    img: { src: 'img/p6/t18-explore-batik.webp', alt: 'Sari, in a white jilbab, and her older brother Hakim pack pineapple tarts from a big tray into small green boxes, with a stack of finished boxes beside them.' },
     steps: [
       { who: 'aisyah', mood: 'think', text: 'We don\'t know how many boxes there are. Can we still do it?' },
       { who: 'leo', mood: 'teach', text: 'Yes! Use the ratio. Say Sari packs <b>2 units</b> an hour and Hakim <b>3 units</b> an hour. Together: 2 + 3 = 5 units an hour.' },
@@ -346,7 +346,7 @@ const S3 = {
   img: { src: 'img/p6/s3-banner.webp', alt: 'Pupils and parents look at colourful posters and paintings on display boards at a school art exhibition in the hall.' },
   explore: {
     setup: 'Rina has some sheets of card for her art-exhibition poster. Some look too long and thin, some too square. She asks Komo which shape looks best.',
-    img: { src: 'img/p6/s3-explore.webp', alt: 'Rina sits at an art-room table with a ruler, sheets of coloured card and coloured squares laid out together to make a rectangle.' },
+    img: { src: 'img/p6/s3-explore-batik.webp', alt: 'Rina sits at an art-room table with a ruler, sheets of coloured card and coloured squares laid out together to make a rectangle.' },
     steps: [
       { who: 'chloe', mood: 'think', text: 'This card is 13 cm by 8 cm, and it looks really balanced. What\'s special about it?' },
       { who: 'leo', mood: 'teach', text: 'Cut off the biggest square you can: an 8 by 8 square. What is left is 8 by 5. Cut a square again: 5 by 3 is left. Then 3 by 2, then 2 by 1, then 1 by 1.',

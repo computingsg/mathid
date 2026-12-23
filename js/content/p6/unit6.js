@@ -108,10 +108,10 @@ const L3 = {
   title: 'One Big Pizza or Two Small Ones?',
   intro: 'A pizza deal says "one large or two medium, same price". Which gives more pizza? The answer depends on <b>area</b>, not diameter, and a letter for the diameter shows why doubling the size gives <b>four times</b> as much.',
   skills: ['Area of a circle', 'Scale and area', 'Best value'],
-  img: { src: 'img/p6/l3-banner.webp', alt: 'Families order at a pizza shop counter where pizzas of three different sizes are on display, with a brick pizza oven behind.' },
+  img: { src: 'img/p6/l3-banner-batik.webp', alt: 'Families order at a pizza shop counter where pizzas of three different sizes are on display, with a brick pizza oven behind.' },
   explore: {
     setup: 'For Rina\'s class party, a pizza shop in Pontianak offers a deal: <b>one 30 cm pizza</b> or <b>two 20 cm pizzas</b>, both for <b>Rp24,000</b>. Which gives more pizza?',
-    img: { src: 'img/p6/l3-explore.webp', alt: 'At a class party, Rina looks thoughtfully at one big pizza and two smaller pizzas in their boxes while Made measures across a pizza with a ruler.' },
+    img: { src: 'img/p6/l3-explore-batik.webp', alt: 'At a class party, Rina looks thoughtfully at one big pizza and two smaller pizzas in their boxes while Made measures across a pizza with a ruler.' },
     art: () => pizzas([30, 20, 20], { s: 4 }),
     steps: [
       { who: 'arjun', text: 'Two pizzas: 20 + 20 = 40 cm. That\'s more than 30 cm, so two pizzas win!' },

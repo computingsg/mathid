@@ -84,9 +84,9 @@ const t12 = {
   title: 'Spreading the News Fastest',
   intro: 'When everyone who hears the news passes it on, the number who know <b>doubles</b> every round! Find out how fast news can spread, and how to work out the shortest time.',
   skills: ['Doubling', 'Rounds', 'Patterns in tables'],
-  img: { src: 'img/p5/t12-banner.webp', alt: 'Pupils from the school football club passing on a message to each other by phone' },
+  img: { src: 'img/p5/t12-banner-batik.webp', alt: 'Pupils from the school football club passing on a message to each other by phone' },
   explore: {
-    img: { src: 'img/p5/t12-explore.webp', alt: 'A teacher making a phone call in the staff room with a branching phone-tree chart on the wall' },
+    img: { src: 'img/p5/t12-explore-batik.webp', alt: 'A teacher making a phone call in the staff room with a branching phone-tree chart on the wall' },
     setup: 'The school\'s sports day (class meet) has moved because of heavy rain in the rainy season! Bu Ani must tell <b>30 pupils</b> in her class. Each phone call takes <b>1 minute</b>, and nobody can make two calls at once. What is the <b>shortest</b> time needed for everyone to know?',
     steps: [
       { who: 'chloe', mood: 'think', text: 'If Bu Ani calls everyone herself, that takes 30 minutes. Too slow!' },
@@ -150,7 +150,7 @@ const t13 = {
   title: 'Winning Strategies',
   intro: 'Some games can be won <b>every single time</b>, if you know the secret! Learn to work backwards from the end of a game and always stay in control.',
   skills: ['Working backwards', 'Remainders', 'Key positions'],
-  img: { src: 'img/p5/t13-banner-id.webp', alt: 'A grandfather and grandson play congklak on the veranda of a joglo house while Grandma brings tea.' },
+  img: { src: 'img/p5/t13-banner-batik.webp', alt: 'A grandfather and grandson play congklak on the veranda of a joglo house while Grandma brings tea.' },
   explore: {
     img: { src: 'img/p5/t13-explore.webp', alt: 'Two children playing a take-away game with a pile of sweets at a school carnival booth' },
     setup: 'At the school carnival, Hafiz runs a game stall to raise money for a children\'s charity. There are <b>30 ice-cream sticks</b>. Two players take turns removing <b>1, 2 or 3</b> sticks. Whoever takes the <b>last stick</b> wins a prize. Hafiz always seems to win… what is his secret?',
@@ -215,9 +215,9 @@ const t14 = {
   title: 'Number Patterns in Shapes',
   intro: 'Tables joined in a row, matchstick squares, dot triangles: growing shapes hide number patterns. Find the rule and predict any figure, even the 100th!',
   skills: ['Patterns', 'Rules with n', 'Working backwards'],
-  img: { src: 'img/p5/t14-banner.webp', alt: 'Pupils building growing patterns of squares with ice-cream sticks' },
+  img: { src: 'img/p5/t14-banner-batik.webp', alt: 'Pupils building growing patterns of squares with ice-cream sticks' },
   explore: {
-    img: { src: 'img/p5/t14-explore.webp', alt: 'A long row of tables at a Lebaran open house (halalbihalal) with families seated along both sides' },
+    img: { src: 'img/p5/t14-explore-batik.webp', alt: 'A long row of tables at a Lebaran open house (halalbihalal) with families seated along both sides' },
     setup: 'For a Lebaran open house (halalbihalal) at the community hall (balai warga), square tables are joined in a row. Each side of a table seats <b>2</b> people. How many guests can sit at <b>15</b> tables joined in a row?',
     steps: [
       { who: 'chloe', text: 'Let me draw 1, 2 and 3 tables and count the seats.', art: () => `<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:end">${tables(1)}${tables(2)}${tables(3)}</div>` },
@@ -287,9 +287,9 @@ const L2 = {
   title: 'Maths in Life: Find the Odd One Out',
   intro: 'One packet in a crate is lighter than the rest, and all you have is a two-pan balance. How few weighings can you use? The secret is to split into <b>three</b> groups!',
   skills: ['Logical reasoning', 'Splitting into three', 'Fewest steps'],
-  img: { src: 'img/p5/l2-banner.webp', alt: 'A shopkeeper and two children checking packets of rice with a two-pan balance' },
+  img: { src: 'img/p5/l2-banner-batik.webp', alt: 'A shopkeeper and two children checking packets of rice with a two-pan balance' },
   explore: {
-    img: { src: 'img/p5/l2-explore.webp', alt: 'A girl weighing coins on a two-pan balance while a classmate takes notes' },
+    img: { src: 'img/p5/l2-explore-batik.webp', alt: 'A girl weighing coins on a two-pan balance while a classmate takes notes' },
     setup: 'Om Liem at the toko kelontong (small grocery shop) has <b>9</b> identical-looking packets of rice. One was not filled properly and is <b>lighter</b>. Using a two-pan balance (no weights), what is the fewest number of weighings that is <b>sure</b> to find it?',
     steps: [
       { who: 'arjun', mood: 'think', text: 'Put 4 on each side? If one side goes up, the light packet is among those 4… then I need more weighings. Hmm.' },

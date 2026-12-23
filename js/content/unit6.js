@@ -200,11 +200,11 @@ const t16 = {
   title: 'Average',
   intro: 'Some stacks are tall and some are short. What if we shared everything out so that they were all the <b>same</b>? That fair-share level is called the <b>average</b>.',
   skills: ['Levelling out', 'Total = average × number', 'Rectangle models'],
-  img: { src: 'img/p4/t16-banner.webp', alt: 'Children sorting drink cans into blue recycling bins' },
+  img: { src: 'img/p4/t16-banner-batik.webp', alt: 'Children sorting drink cans into blue recycling bins' },
   art: t16art,
   explore: {
     setup: 'After a morning at the neighbourhood waste bank (bank sampah), four friends count the drink cans each of them collected: Sari <b>12</b>, Made <b>7</b>, Rina <b>9</b> and Felicia <b>8</b>.',
-    img: { src: 'img/p4/t16-explore-id.webp', alt: 'Sari, Made, Rina and Felicia holding sacks of cans at the neighbourhood waste bank (bank sampah)' },
+    img: { src: 'img/p4/t16-explore-batik.webp', alt: 'Sari, Made, Rina and Felicia holding sacks of cans at the neighbourhood waste bank (bank sampah)' },
     svgArt: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#eef3f8"/>
       <path d="M20 0 h300 q20 0 20 20 v24 h-340 v-24 q0 -20 20 -20z" fill="#cdd6e3"/>
       <rect x="70" y="10" width="200" height="28" rx="8" fill="${LEAF}" ${S} stroke-width="2.5"/><text x="170" y="30" text-anchor="middle" ${HEAD} font-size="16" fill="#fff">RECYCLING DRIVE</text>
@@ -306,11 +306,11 @@ const t17 = {
   title: 'Excess and Shortage',
   intro: 'Share things one way and some are left over. Share another way and there aren\'t enough! From just these two clues, a model lets you find how many people <i>and</i> how many things there are.',
   skills: ['Sharing', 'Bar models', 'Checking both plans'],
-  img: { src: 'img/p4/t17-banner.webp', alt: 'A family visiting grandparents at Imlek (Chinese New Year) with lanterns and mandarin oranges' },
+  img: { src: 'img/p4/t17-banner-batik.webp', alt: 'A family visiting grandparents at Imlek (Chinese New Year) with lanterns and mandarin oranges' },
   art: t17art,
   explore: {
     setup: 'On the second day of Imlek (Chinese New Year), Rina visits her neighbour Tante Mei\'s house in Pontianak. She brings a jar of home-made nastar (pineapple tarts) to share with Tante Mei\'s grandchildren. "If each child gets <b>3</b> tarts, there are <b>10</b> left over. If each child gets <b>5</b> tarts, I am <b>6</b> tarts short!"',
-    img: { src: 'img/p4/t17-explore.webp', alt: 'Rina sharing nastar (pineapple tarts) with young children on an Imlek (Chinese New Year) visit' },
+    img: { src: 'img/p4/t17-explore-batik.webp', alt: 'Rina sharing nastar (pineapple tarts) with young children on an Imlek (Chinese New Year) visit' },
     svgArt: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#fff0ea"/>
       <path d="M0 20 q170 34 340 0" fill="none" stroke="#c98b55" stroke-width="3"/>
       ${lantern(70, 52, .9)}${lantern(270, 52, .9)}${lantern(170, 64, .7)}

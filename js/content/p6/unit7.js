@@ -52,7 +52,7 @@ const t20 = {
   img: { src: 'img/p6/t20-banner.webp', alt: 'Pupils browse tables of storybooks and stationery at a school book fair in the hall, with a parent volunteer at the cashier table.' },
   explore: {
     setup: 'At the school book fair, Sari spends ' + F(2, 5) + ' of her money on storybooks. Then she spends ' + F(1, 3) + ' of the <b>remaining</b> money on stationery. She has <b>Rp24,000</b> left. How much money did she have at first?',
-    img: { src: 'img/p6/t20-explore.webp', alt: 'Sari, in a white jilbab, holds some storybooks and takes money from her small purse as she looks at a tray of pens and notebooks.' },
+    img: { src: 'img/p6/t20-explore-batik.webp', alt: 'Sari, in a white jilbab, holds some storybooks and takes money from her small purse as she looks at a tray of pens and notebooks.' },
     steps: [
       { who: 'aisyah', mood: 'think', text: 'Working backwards gets messy. Is there a straighter way?' },
       { who: 'leo', mood: 'teach', text: 'Let her money at first be <b>x</b> rupiah. Storybooks: ' + F(2, 5) + 'x. Remaining: ' + F(3, 5) + 'x. Stationery: ' + F(1, 3) + ' × ' + F(3, 5) + 'x = ' + F(1, 5) + 'x.',
@@ -117,10 +117,10 @@ const L4 = {
   title: 'Measuring Volume with Water',
   intro: 'How do you find the volume of a stone, a toy or a key? You can\'t measure its length, breadth and height. But you can put it in water and measure how much the water <b>rises</b>. This is the <b>displacement</b> method.',
   skills: ['Rise in water level', 'Overflow', 'Objects taller than the water'],
-  img: { src: 'img/p6/l4-banner.webp', alt: 'Pupils in lab coats lower a stone and small toys into a beaker and a clear tank of water with a ruler on its side, while their teacher watches.' },
+  img: { src: 'img/p6/l4-banner-batik.webp', alt: 'Pupils in lab coats lower a stone and small toys into a beaker and a clear tank of water with a ruler on its side, while their teacher watches.' },
   explore: {
     setup: 'For a science project, Made has a glass tank with a base of <b>20 cm by 15 cm</b>. The water is <b>10 cm</b> deep. He drops in a pebble from his fish tank (pebbles and shells are left on the beach for everyone), and the water rises to <b>12.4 cm</b>. What is the volume of the pebble?',
-    img: { src: 'img/p6/l4-explore.webp', alt: 'Made drops a pebble from a bowl of fish-tank pebbles into a clear glass tank of water with a ruler taped to its side.' },
+    img: { src: 'img/p6/l4-explore-batik.webp', alt: 'Made drops a pebble from a bowl of fish-tank pebbles into a clear glass tank of water with a ruler taped to its side.' },
     art: () => tanks({ H: 16, d0: 10, d1: 12.4, W: 20, s: 9 }),
     steps: [
       { who: 'arjun', mood: 'think', text: 'The pebble is a bumpy shape. How can I measure it?' },

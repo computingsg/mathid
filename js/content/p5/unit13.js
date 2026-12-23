@@ -19,7 +19,7 @@ const cz = {
   skills: ['Choosing a strategy', 'Spotting patterns', 'Checking'],
   img: { src: 'img/p5/cz-banner.webp', alt: 'Pupils climbing a colourful staircase towards a golden trophy' },
   explore: {
-    img: { src: 'img/p5/cz-explore-id.webp', alt: 'Sari running up the stone steps of a pendopo, an open Javanese hall' },
+    img: { src: 'img/p5/cz-explore-batik.webp', alt: 'Sari running up the stone steps of a pendopo, an open Javanese hall' },
     title: 'How to Tackle a Tough Problem',
     setup: 'Sari climbs the <b>5</b> steps up to a pendopo (an open Javanese hall) in Yogyakarta, where she is learning to dance. Each time she climbs <b>1</b> step or <b>2</b> steps. In how many different ways can she reach the top?',
     art: () => stairs(5),

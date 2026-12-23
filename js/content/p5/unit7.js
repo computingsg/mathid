@@ -29,9 +29,9 @@ const t18 = {
   title: 'Taking the Whole Job as 1',
   intro: 'One painter takes 6 days, another takes 3 days. How long if they work together? We don\'t know how big the wall is… and we don\'t need to! Call the whole job <b>1</b>.',
   skills: ['Fractions of a job', 'Working together', 'Rates per day'],
-  img: { src: 'img/p5/t18-banner.webp', alt: 'Pupils filling a garden pond with two hoses of different sizes' },
+  img: { src: 'img/p5/t18-banner-batik.webp', alt: 'Pupils filling a garden pond with two hoses of different sizes' },
   explore: {
-    img: { src: 'img/p5/t18-explore-id.webp', alt: 'Two workers painting a long kampung wall from opposite ends while two children watch' },
+    img: { src: 'img/p5/t18-explore-batik.webp', alt: 'Two workers painting a long kampung wall from opposite ends while two children watch' },
     setup: 'The city council (pemkot) is repainting the long wall beside the lane where Sari lives. Pak Hamid alone would take <b>6 days</b>. Bu Sri alone would take <b>3 days</b>. Sari and Hendra bring them es teh manis. If they work together, how many days will it take?',
     steps: [
       { who: 'weiming', mood: 'think', text: 'We don\'t know how long the wall is. How can we work anything out?' },
@@ -94,9 +94,9 @@ const t19 = {
   title: 'Grass That Keeps Growing',
   intro: 'Goats eat the grass, but the grass keeps growing! A queue shrinks at the gantries, but people keep joining. These "growing" problems look impossible until you find the hidden growth.',
   skills: ['Supposition', 'Growth per day', 'Comparing two cases'],
-  img: { src: 'img/p5/t19-banner.webp', alt: 'Commuters tapping through MRT fare gantries while more people join the queue' },
+  img: { src: 'img/p5/t19-banner-batik.webp', alt: 'Commuters tapping through MRT fare gantries while more people join the queue' },
   explore: {
-    img: { src: 'img/p5/t19-explore.webp', alt: 'Goats grazing in a field while a farmer and two children watch from the fence' },
+    img: { src: 'img/p5/t19-explore-batik.webp', alt: 'Goats grazing in a field while a farmer and two children watch from the fence' },
     setup: 'At a goat farm in Boyolali, Central Java, a field of grass grows at a steady rate. <b>10 goats</b> would finish it in <b>20 days</b>. <b>15 goats</b> would finish it in <b>10 days</b>. How long would <b>25 goats</b> take?',
     steps: [
       { who: 'arjun', mood: 'think', text: 'More goats should finish faster… but the grass grows while they eat. How do we deal with that?' },

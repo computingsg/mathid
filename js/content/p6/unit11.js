@@ -104,7 +104,7 @@ const K3 = {
   title: 'One Decimal Place at the Long Jump',
   intro: 'In sport, a tenth of a metre can win a medal. One decimal place tells you how many <b>tenths</b> there are after the whole number.',
   skills: ['Tenths', 'Compare decimals', 'Fractions to decimals'],
-  img: { src: 'img/p6/k3-banner.webp', alt: 'A boy leaps into a sandpit at a school long jump event while friends cheer under coconut palms' },
+  img: { src: 'img/p6/k3-banner-batik.webp', alt: 'A boy leaps into a sandpit at a school long jump event while friends cheer under coconut palms' },
   explore: {
     setup: 'It is the school long jump. Rina jumps <b>3.1 m</b>, Made jumps <b>3.4 m</b>, Sari jumps <b>3.5 m</b> and Hendra jumps [[m:3 3/5]] m. Who jumps the furthest?',
     art: () => numberLine(3, 4, { step: 1, minor: .1, points: [{ v: 3.1, label: '3.1', color: '#ff6b5b' }, { v: 3.4, label: '3.4', color: '#0f9d94' }, { v: 3.5, label: '3.5', color: '#7b61ff', below: true }], label: 'Number line from 3 to 4 in tenths, with 3.1, 3.4 and 3.5 marked' }),
@@ -329,7 +329,7 @@ const K7 = {
   title: 'Data and Chance in the Rain City',
   intro: 'Bogor is famous as <b>Kota Hujan</b>, the Rain City. Collect the data, draw a chart, and then ask: how <b>likely</b> is rain on Sports Day?',
   skills: ['Frequency tables', 'Bar charts', 'More likely, less likely'],
-  img: { src: 'img/p6/k7-banner.webp', alt: 'Pupils with bright umbrellas walk past tall trees in the rain near a botanical garden' },
+  img: { src: 'img/p6/k7-banner-batik.webp', alt: 'Pupils with bright umbrellas walk past tall trees in the rain near a botanical garden' },
   explore: {
     setup: 'Hendra\'s cousin lives in Bogor. She writes down the weather every day for <b>30 days</b> in the rainy season. Her school will have Sports Day soon. Should they plan for rain?',
     art: rainChart,
