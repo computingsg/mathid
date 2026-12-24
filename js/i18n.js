@@ -240,6 +240,9 @@ export const ID = {
   'Clear ALL progress on this device?': 'Hapus SEMUA kemajuan di perangkat ini?',
   // about page title
   'For Parents & Teachers · ID Maths Thinkers': 'Untuk Orang Tua & Guru · ID Maths Thinkers',
+  // lesson.js: links that stay in view on a lesson page
+  'Example': 'Contoh',
+  'Key idea': 'Gagasan pokok',
   // engine.js: questions
   'Question {0}': 'Soal {0}',
   'Question {0}, choices': 'Soal {0}, pilihan jawaban',

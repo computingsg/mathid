@@ -1,5 +1,6 @@
 // Grade 2 Basics: gentle pages inside Fase A (numbers to 100, + and − to 20, halves and quarters,
 // measuring with everyday units, picture graphs). Original content, Indonesian context.
+import { dataTable } from '../../datatable.js';
 import { svg, T, INK } from './draw.js';
 
 const S = `stroke="${INK}" stroke-width="2.4" stroke-linejoin="round"`;
@@ -57,7 +58,8 @@ const ribbons = (rows, n, label) => {
 const FACE = (x, y) => `<circle cx="${x}" cy="${y}" r="11" fill="#ffd27a" ${S}/><circle cx="${x - 4}" cy="${y - 2}" r="1.6" fill="${INK}"/><circle cx="${x + 4}" cy="${y - 2}" r="1.6" fill="${INK}"/><path d="M${x - 4} ${y + 3} q4 4 8 0" fill="none" stroke="${INK}" stroke-width="1.6" stroke-linecap="round"/>`;
 const pictograph = (rows, label) => svg(`0 0 330 ${rows.length * 34 + 12}`, rows.map(([name, n], r) =>
   `<path d="M100 ${6 + r * 34} V${40 + r * 34}" stroke="${INK}" stroke-width="2.4"/>` + T(92, 28 + r * 34, name, { size: 15, anchor: 'end' })
-  + (n === null ? T(120, 30 + r * 34, '?', { size: 20, fill: '#d6453a' }) : Array.from({ length: n }, (_, i) => FACE(120 + i * 28, 23 + r * 34)).join(''))).join(''), label, 'style="max-width:380px"');
+  + (n === null ? T(120, 30 + r * 34, '?', { size: 20, fill: '#d6453a' }) : Array.from({ length: n }, (_, i) => FACE(120 + i * 28, 23 + r * 34)).join(''))).join(''), label, 'style="max-width:380px"')
+  + dataTable(['', 'Faces'], rows, 'One face is one child.');
 const tally = (n, label) => {
   let g = '';
   for (let i = 0; i < n; i++) {

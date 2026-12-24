@@ -1,5 +1,6 @@
 // Grade 6 Core: seven pages inside Fase C (numbers to 1 000 000, fractions, one-place decimals, ratio,
 // polygons, solids and maps, data and chance). Original content, Indonesian context.
+import { dataTable } from '../../datatable.js';
 import { svg, T, INK, fig, numberLine } from './draw.js';
 import { isoCubes, towers } from '../p2/unit5.js';
 
@@ -318,7 +319,7 @@ const chart = (rows, max, step, label) => {
   let g = '';
   for (let v = 0; v <= max; v += step) { const y = y0 - v / max * h; g += `<path d="M36 ${y} H${50 + rows.length * 74}" stroke="${v ? '#d5dde9' : INK}" stroke-width="${v ? 1.4 : 2.6}"/>` + T(30, y + 5, v, { size: 13, anchor: 'end' }); }
   rows.forEach(([name, n, c], i) => { const x = 54 + i * 74, H = n / max * h; g += `<rect x="${x}" y="${y0 - H}" width="${bw}" height="${H}" fill="${c}" ${S}/>` + T(x + bw / 2, y0 + 20, name, { size: 12.5 }); });
-  return svg(`0 0 ${60 + rows.length * 74} ${y0 + 30}`, g, label, 'style="max-width:380px"');
+  return svg(`0 0 ${60 + rows.length * 74} ${y0 + 30}`, g, label, 'style="max-width:380px"') + dataTable(['Weather', 'Number of days'], rows.map(r => r.slice(0, 2)));
 };
 const RAIN = [['Heavy rain', 8, '#3b5fc0'], ['Light rain', 10, '#4aa8ff'], ['Cloudy', 7, '#b8c4d6'], ['Sunny', 5, '#ffc94a']];
 const rainChart = () => chart(RAIN, 10, 2, 'Bar chart of 30 days: Heavy rain 8, Light rain 10, Cloudy 7, Sunny 5');

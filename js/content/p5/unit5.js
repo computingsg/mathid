@@ -1,8 +1,10 @@
 // P5 Unit 5 · Maths Modelling — original content, Indonesian context.
 // Journey graphs are drawn from the same point lists that tools/verify/p5/unit5.py checks.
 import { T, INK, svg } from './draw.js';
+import { dataTable } from '../../datatable.js';
 
-// Line graph: series = [{ pts: [[t, d], ...], color, label }], axes in units
+// Line graph: series = [{ pts: [[t, d], ...], color, label, read }], axes in units.
+// read: other points of the same line for the data table, when a corner of the line would give the answer away.
 export function graph(series, { xmax, ymax, xstep, ystep, xlab = 'Time (min)', ylab = 'Distance (m)', w = 360, h = 240, marks = [], label = 'Journey graph' } = {}) {
   const L = 58, B = 40, R = 16, Tp = 18, W = w, H = h;
   const X = t => L + t / xmax * (W - L - R), Y = d => H - B - d / ymax * (H - B - Tp);
@@ -16,7 +18,9 @@ export function graph(series, { xmax, ymax, xstep, ystep, xlab = 'Time (min)', y
     if (s.label) { const [t, d] = s.pts[s.lp ?? 1]; g += T(X(t) + (s.dx ?? 8), Y(d) + (s.dy ?? -8), s.label, { size: 12, fill: s.color, anchor: 'start' }); }
   });
   marks.forEach(([t, d, txt]) => { g += `<circle cx="${X(t)}" cy="${Y(d)}" r="5" fill="#fff" stroke="${INK}" stroke-width="2"/>` + (txt ? T(X(t) + 8, Y(d) - 8, txt, { size: 11, anchor: 'start' }) : ''); });
-  return svg(`0 0 ${W} ${H}`, g, label, `style="max-width:${W + 20}px"`);
+  const rows = series.flatMap(s => (s.read || s.pts).map(p => (series.length > 1 ? [s.label, ...p] : p)));
+  return svg(`0 0 ${W} ${H}`, g, label, `style="max-width:${W + 20}px"`)
+    + dataTable(series.length > 1 ? ['Who', xlab, ylab] : [xlab, ylab], rows, 'The line is straight from each point to the next.');
 }
 // Circular track picture with two runners
 function track(a, b, la, lb) {
@@ -78,7 +82,7 @@ const t15 = {
       hint: 'Average speed = total distance ÷ total time (including the stop). 30 minutes is half an hour.',
       solution: ['Total distance: 14 km. Total time: 30 min = ½ h.', '14 ÷ ½ = <b>28 km/h</b>.'] },
     { id: 'e', level: 2, type: 'blanks', prompt: 'Hendra walks from school towards the MRT Jakarta station at 60 m/min. His sister leaves school <b>8 minutes later</b> on her bicycle at 180 m/min along the same path. The graph shows both journeys. When and where does she catch up with him?',
-      art: graph([{ pts: WM, color: '#0f9d94', label: 'Hendra', lp: 1, dx: -70, dy: -10 }, { pts: SIS, color: '#ff6b5b', label: 'Sister', lp: 2, dx: -50, dy: -8 }], { xmax: 20, ymax: 1200, xstep: 4, ystep: 200, marks: [[12, 720, '']], label: 'Graph of Hendra and his sister' }),
+      art: graph([{ pts: WM, color: '#0f9d94', label: 'Hendra', lp: 1, dx: -70, dy: -10 }, { pts: SIS, read: [[8, 0], [10, 360], [14, 1080]], color: '#ff6b5b', label: 'Sister', lp: 2, dx: -50, dy: -8 }], { xmax: 20, ymax: 1200, xstep: 4, ystep: 200, marks: [[12, 720, '']], label: 'Graph of Hendra and his sister' }),
       template: 'After {0} minutes (from when Hendra left), {1} m from school', blanks: [{ answer: 12, label: 'time' }, { answer: 720, label: 'distance' }],
       hint: 'When she starts, Hendra is already 8 × 60 m ahead. She gains 180 − 60 m every minute.',
       solution: ['At 8 min Hendra is 480 m ahead.', 'She gains 120 m per minute: 480 ÷ 120 = 4 min.', 'She catches him at 8 + 4 = <b>12 minutes</b>, at 12 × 60 = <b>720 m</b> from school (where the lines cross).'] },

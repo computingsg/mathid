@@ -1,4 +1,4 @@
-import { t } from './i18n.js?v=20261224';
+import { t } from './i18n.js?v=20261224b';
 // Progress kept on this device (localStorage, falls back to memory).
 // The country editions share one web address, so each needs its own key. 'sgctmath:v1' was shared until December 2026:
 // its record is copied once, so nobody loses stars. Question ids are the same in every edition.

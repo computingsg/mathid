@@ -1,4 +1,4 @@
-import { t } from './i18n.js?v=20261224';
+import { t } from './i18n.js?v=20261224b';
 // Units a pupil may type after (or, for money, before) a number.
 // A bare number is always fine. A typed unit must be the one the answer box asks for:
 // the unit is read from the text printed next to the box, or from `unit` on the blank.
@@ -41,7 +41,7 @@ export function splitUnit(raw) {
   return { num: m[1], unit: known || '', word: known ? '' : word };
 }
 
-const plain = s => s.replace(/<sup>([23])<\/sup>/g, (_, p) => (p === '2' ? '²' : '³')).replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&[a-z]+;/g, ' ');
+const plain = s => s.replace(/\s+/g, ' ').replace(/ ?<br *\/?> ?/g, '\n').replace(/<sup>([23])<\/sup>/g, (_, p) => (p === '2' ? '²' : '³')).replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&[a-z]+;/g, ' ');
 // What is printed around each answer box: { before, after, unit, thousands } by blank number.
 // `after` stops at a wide gap or a line break, where the next part begins: in "{0} &nbsp; <b>m</b> = {1}", m is not a unit.
 export function boxContext(q) {

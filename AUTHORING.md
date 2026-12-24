@@ -181,4 +181,9 @@ Gi asked that Sec 1–3 build in MOE's 21st Century Competencies framework (http
 - **Units:** read from the text beside the box in the current language: `{0} cm`, `{0} jam`, `Rp{0}`, `Rp{0},000`. A bare number or that unit is accepted, any other unit is not. If the unit is not printed beside the box, set `unit: 'cm'` on the blank.
 - **Labels:** a screen reader hears the question number, the blank's `label` (or the words before the box) and the unit.
 - **Tries:** only a wrong value uses up a try. An unsimplified fraction, another unit, a zero denominator or an unreadable answer gets its own message.
-- **After changing `engine.js`, `store.js` or `i18n.js`:** change the `?v=` date in every import that has one, and in `index.html`, or returning visitors may get a mix of old and new files.
+- **After changing `engine.js`, `store.js`, `marking.js`, `units.js`, `lesson.js` or `i18n.js`:** change the `?v=` date in every import that has one, and in `index.html`, or returning visitors may get a mix of old and new files.
+
+## Lesson pages: section links and data tables (December 2026)
+- **Section links:** `js/lesson.js` draws the strip that stays in view (example, key idea, current question). They are buttons, not `#` links, because the router uses the part after `#`.
+- **Graphs:** a graph helper ends with `dataTable(...)` from `js/datatable.js`, which adds "Read this graph as a table". Put in it only what the graph shows, never the answer (see `read` in `p5/unit5.js`). Its words are translated in `i18n/id/art.json`.
+- **Narrow phones:** check 320, 360 and 390 px in both languages. Nothing should be wider than the screen.

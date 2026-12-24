@@ -298,7 +298,7 @@ main:focus,main:focus-visible{outline:none}
   body{font-size:17px}
   .topbar{padding:8px 10px}.brand-text{font-size:18px}.brand-logo{width:38px;height:38px}
   .topnav a{padding:6px 8px;font-size:13px}
-  .q{padding:14px}.opts{grid-template-columns:1fr 1fr}
+  .q{padding:14px}.opts{grid-template-columns:repeat(2,minmax(0,1fr))}
   .cmp-row{font-size:18px;gap:6px}.cmp-btn{width:40px;height:40px;font-size:20px}
   .blank{width:4.4em}
 }
@@ -444,3 +444,23 @@ main svg [stroke="#23304a"]{stroke:#3a2417}main svg [stroke="#ff6b5b"]{stroke:#d
 @media (max-width:560px){.brand-text small{display:none}.topbar{gap:6px}.topnav a{white-space:nowrap}}
 /* pictures not yet redrawn as batik (file name without "-batik") get a light sogan wash so that they sit with the rest */
 .art.photo img:not([src*="-batik"]),.trip img:not([src*="-batik"]){filter:sepia(.3) saturate(.95)}
+
+/* Lesson pages: a strip of section links stays in view, and the site header scrolls away to leave room */
+.in-lesson .topbar{position:relative}
+.lesson-nav{position:sticky;top:0;z-index:15;display:flex;gap:6px;overflow-x:auto;margin:0 0 16px;padding:7px 8px;background:var(--paper);border:1px solid var(--line);border-top:4px solid #7a4320;border-radius:0 0 8px 8px;box-shadow:0 4px 10px rgba(58,36,23,.16)}
+.lesson-nav button{flex:none;min-height:44px;padding:6px 12px;border:2px solid transparent;border-radius:8px;background:none;color:var(--ink);font:700 15px var(--font);cursor:pointer}
+.lesson-nav button:hover{background:var(--teal-l)}
+.lesson-nav button[aria-current]{background:var(--teal-l);color:var(--teal-d);border-color:var(--teal)}
+.lesson-nav .now{position:sticky;right:0;margin-left:auto;background:var(--teal);color:#fff;box-shadow:12px 0 0 var(--paper),-6px 0 0 var(--paper)}
+.lesson-nav .now:hover{background:var(--teal-d)}
+.in-lesson .q,.in-lesson .section{scroll-margin-top:80px}
+.q:focus,.section-title h2:focus{outline:3px solid var(--grape);outline-offset:4px;border-radius:8px}
+.data-table{margin-top:8px;font-size:16px;text-align:left}
+.data-table summary::before{content:"▸";margin-right:8px}.data-table[open] summary::before{content:"▾"}
+.data-table summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;color:var(--teal-d)}
+
+/* Very narrow screens: long words wrap, and wide tables scroll inside their own box */
+.opt>span:last-child{min-width:0;overflow-wrap:break-word}
+@media (max-width:560px){.q-art:has(>table),.q-prompt:has(>table){overflow-x:auto}}
+.part-head>div{min-width:0;overflow-wrap:break-word}
+@media (max-width:350px){.part-head{flex-wrap:wrap}main{overflow-x:clip}}
