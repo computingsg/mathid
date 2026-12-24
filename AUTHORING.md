@@ -175,3 +175,10 @@ Gi asked that Sec 1–3 build in MOE's 21st Century Competencies framework (http
 - **Age 13–15.** Contexts teenagers live: NAPFA, CCAs (Robotics, Infocomm, Art, Enterprise Club), phone data plans, screen time, games, class funds, learning journeys, partner schools, family trips across the Causeway. No adult-only settings.
 - **Teachers' notes.** End `adult` with `<b>21st Century Competencies.</b>` and one sentence naming the strands the page's tasks build.
 - **Sec 1** retrofits them from `js/content/s1/think.js` (merged in `s1/index.js`; checks in `tools/verify/s1/think21.py`). **Sec 2 and Sec 3** write them inline in each topic's `practice` and `adult`, together with the §14 features (opening puzzle, try-first, explorers), which already practise the same competencies.
+
+## Marking and saved progress (December 2026)
+- **Where:** `js/marking.js` decides what is wrong with an answer and holds every feedback sentence (`SAY`, Indonesian in `js/i18n.js`). `js/units.js` holds the units, in English and Indonesian. `js/store.js` holds what counts as solved alone, solved with help, or solution opened. `js/engine.js` only draws the question. Ported from mathsg commit 137bb56.
+- **Units:** read from the text beside the box in the current language: `{0} cm`, `{0} jam`, `Rp{0}`, `Rp{0},000`. A bare number or that unit is accepted, any other unit is not. If the unit is not printed beside the box, set `unit: 'cm'` on the blank.
+- **Labels:** a screen reader hears the question number, the blank's `label` (or the words before the box) and the unit.
+- **Tries:** only a wrong value uses up a try. An unsimplified fraction, another unit, a zero denominator or an unreadable answer gets its own message.
+- **After changing `engine.js`, `store.js` or `i18n.js`:** change the `?v=` date in every import that has one, and in `index.html`, or returning visitors may get a mix of old and new files.

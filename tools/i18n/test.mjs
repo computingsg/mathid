@@ -58,7 +58,7 @@ if (fs.existsSync(dir)) for (const f of fs.readdirSync(dir).filter(f => f.endsWi
 
 // 4. UI strings
 const used = new Set();
-for (const f of ['js/app.js', 'js/engine.js', 'js/explorer.js']) {
+for (const f of ['js/app.js', 'js/engine.js', 'js/store.js', 'js/explorer.js']) {
   const src = fs.readFileSync(path.join(ROOT, f), 'utf8');
   // every quoted string inside t( … ) or tr( … ), including both sides of a ternary
   for (const m of src.matchAll(/\b(?:tr|t)\(/g)) {
@@ -70,8 +70,12 @@ for (const f of ['js/app.js', 'js/engine.js', 'js/explorer.js']) {
     }
   }
 }
-const { THINK } = await import(ROOT + '/js/engine.js');
+const { THINK, LEVEL } = await import(ROOT + '/js/engine.js');
+const { SAY } = await import(ROOT + '/js/marking.js');
+const { UNITS, SHOW } = await import(ROOT + '/js/units.js');
 for (const [, label] of Object.values(THINK)) used.add(label);
+for (const s of [...LEVEL, ...Object.values(SAY).flat(), ...Object.values(SHOW)]) if (s) used.add(s);
+for (const u of Object.keys(UNITS)) if (/[a-z]{3}|\//.test(u) && !SHOW[u] && u !== 'cents') fail(`js/units.js: SHOW has no name for ${u}`);
 for (const s of used) if (!(s in ID)) fail(`js/i18n.js has no Indonesian for t('${s}')`);
 
 // 5. words in diagrams
