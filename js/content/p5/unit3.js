@@ -122,7 +122,7 @@ const t10 = {
   skills: ['Same base, same height', 'Parallel lines', 'Half of a rectangle'],
   img: { src: 'img/p5/t10-banner-batik.webp', alt: 'Neighbours hang strings of colourful triangular bunting across a kampung lane.' },
   explore: {
-    img: { src: 'img/p5/t10-explore.webp', alt: 'Two pupils holding up triangular flags they made for Deepavali in a classroom in Medan' },
+    img: { src: 'img/p5/t10-explore-batik.webp', alt: 'Two pupils holding up triangular flags they made for Deepavali, beside a row of small oil lamps and flower garlands' },
     setup: 'For Deepavali, Priya\'s class in Medan (home to many Tamil Indonesians) is making triangular bunting. Every flag must be sewn onto the same string, so every flag\'s base lies along the bottom line, and every tip just touches the same <b>dotted line</b>, which is parallel to it.',
     steps: [
       { who: 'arjun', mood: 'think', text: 'Flag A is a fat triangle and flag B leans over a lot. Surely B uses more cloth?', art: () => parallelFlags() },
@@ -269,7 +269,7 @@ const L1 = {
   skills: ['Surface area', 'Comparing arrangements', 'Real-life saving'],
   img: { src: 'img/p5/l1-banner-batik.webp', alt: 'A delivery rider on a motorbike bringing parcels to a red-roofed house, with two children helping to carry them' },
   explore: {
-    img: { src: 'img/p5/l1-explore.webp', alt: 'A boy and his mother wrapping three stacked gift boxes in brown paper' },
+    img: { src: 'img/p5/l1-explore-batik.webp', alt: 'A boy and his mother wrapping three stacked gift boxes in brown paper' },
     setup: 'Made is sending three identical gift boxes to his cousins in Kupang. Each box is <b>8 cm × 5 cm × 2 cm</b>. He will stack them into one block and wrap it in brown paper. Which way uses the <b>least</b> paper?',
     steps: [
       { who: 'arjun', text: 'There are three ways to stack them: on the 8 × 5 faces, on the 8 × 2 faces, or on the 5 × 2 faces.', art: () => `<div style="display:flex;gap:6px;flex-wrap:wrap;align-items:end">${box(8, 5, 6, { s: 9, label: '8 by 5 by 6 block', maxw: 200 })}${box(8, 15, 2, { s: 9, label: '8 by 15 by 2 block', maxw: 230 })}${box(24, 5, 2, { s: 7, label: '24 by 5 by 2 block', maxw: 260 })}</div>` },

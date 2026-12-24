@@ -338,7 +338,7 @@ const t05 = {
   title: 'Breaking Numbers into Prime Factors',
   intro: 'Every whole number bigger than 1 can be built by multiplying primes, and there is only one way to do it! Learn to draw <b>factor trees</b> and use prime factors to crack puzzles about ages, products and factors.',
   skills: ['Factor trees', 'Prime factors', 'Counting factors'],
-  img: { src: 'img/p5/t05-banner.webp', alt: 'Pupils building a large paper factor tree in a school makerspace with their teacher' },
+  img: { src: 'img/p5/t05-banner-batik.webp', alt: 'Pupils building a large paper factor tree in a school makerspace with their teacher' },
   explore: {
     img: { src: 'img/p5/t05-explore-batik.webp', alt: 'Three cousins of different ages at a family gathering on the veranda of their grandmother\'s house' },
     setup: 'At the family arisan at Grandmother\'s house, Cousin Farah says: "Our three ages multiplied together make <b>1001</b>. We are all older than 1." How old are the cousins?',

@@ -70,7 +70,7 @@ const t15 = {
   title: 'Clock Hands on the Move',
   intro: 'The two hands of a clock are like two runners on a round track. The minute hand is faster, so it keeps <b>catching up</b> with the hour hand. Use speed, distance and time to find exactly when the hands meet, form a right angle or make a straight line.',
   skills: ['Speeds of the hands', 'Catching up', 'Overlap, right angle, straight line'],
-  img: { src: 'img/p6/t15-banner-id.webp', alt: 'Children run round the garden of Jam Gadang, the clock tower of Bukittinggi in West Sumatra.' },
+  img: { src: 'img/p6/t15-banner-batik.webp', alt: 'Children run round the garden of Jam Gadang, the clock tower of Bukittinggi in West Sumatra.' },
   explore: {
     setup: 'Made\'s football training starts at <b>3 o\'clock</b>. Coach says, "We stop for a drink when the two hands of the clock <b>first overlap</b>." At exactly what time is the drink break?',
     img: { src: 'img/p6/t15-explore-batik.webp', alt: 'Made and his football coach look up at the clock in the sports pavilion; the hour hand points to 3 and the minute hand points straight up.' },
@@ -212,7 +212,7 @@ const t17 = {
   img: { src: 'img/p6/t17-banner-batik.webp', alt: 'Pupils in school uniform water vegetables, plant seedlings and paint a long garden fence green in the school eco garden.' },
   explore: {
     setup: 'For the school\'s Green Week, Made paints a long fence alone for <b>4 days</b>. Then Rina joins him, and together they finish in <b>6 more days</b>. Rina alone would need <b>12 days</b> for the whole fence. How long would Made need alone?',
-    img: { src: 'img/p6/t17-explore.webp', alt: 'Made and Rina paint a wooden school garden fence green side by side; part of the fence is already green and the rest is bare wood.' },
+    img: { src: 'img/p6/t17-explore-batik.webp', alt: 'Made and Rina paint a wooden school garden fence green side by side; part of the fence is already green and the rest is bare wood.' },
     steps: [
       { who: 'chloe', mood: 'think', text: 'We know my rate (1/12 a day), but the together part mixes us up.' },
       { who: 'leo', mood: 'teach', text: 'Untangle it. Made painted on <b>all</b> the days: 4 + 6 = 10 days. Rina painted only on the last 6 days.',
@@ -343,7 +343,7 @@ const S3 = {
   title: 'The Golden Rectangle Poster',
   intro: 'Why do some rectangles just look "right"? Rina is designing a poster for the school art exhibition and finds a special shape, connected to a famous number pattern, that artists and architects have used for centuries.',
   skills: ['Fibonacci numbers', 'Ratios close to 1.618', 'Cut off a square'],
-  img: { src: 'img/p6/s3-banner.webp', alt: 'Pupils and parents look at colourful posters and paintings on display boards at a school art exhibition in the hall.' },
+  img: { src: 'img/p6/s3-banner-batik.webp', alt: 'Pupils and parents stand in front of colourful framed paintings at a school art exhibition in the hall.' },
   explore: {
     setup: 'Rina has some sheets of card for her art-exhibition poster. Some look too long and thin, some too square. She asks Komo which shape looks best.',
     img: { src: 'img/p6/s3-explore-batik.webp', alt: 'Rina sits at an art-room table with a ruler, sheets of coloured card and coloured squares laid out together to make a rectangle.' },

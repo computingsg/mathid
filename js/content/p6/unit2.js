@@ -224,7 +224,7 @@ const t05 = {
   title: 'Simple Inequalities',
   intro: '"At most Rp20,000." "At least 150 pupils." Real life is full of limits. An <b>inequality</b> uses &lt;, &gt;, ≤ or ≥ instead of =, and it usually has a whole range of answers.',
   skills: ['Inequality signs', 'Solving step by step', 'Whole-number answers'],
-  img: { src: 'img/p6/t05-banner.webp', alt: 'Pupils queue with coupons between a ring-toss stall and a duck-fishing pool at a school carnival on the field' },
+  img: { src: 'img/p6/t05-banner-batik.webp', alt: 'Six pupils hold coupons between a ring-toss stall and a duck-fishing pool at a school carnival on the field' },
   explore: {
     setup: 'Hendra has <b>Rp20,000</b> to spend at the school carnival, which is raising money for a children\'s home. Entry costs <b>Rp4,000</b> and each game coupon costs <b>Rp3,000</b>. How many coupons can he buy?',
     img: { src: 'img/p6/t05-explore-batik.webp', alt: 'Hendra counts his rupiah notes at a carnival coupon booth while two friends wait and a parent volunteer holds a roll of coupons' },

@@ -99,7 +99,7 @@ const t21 = {
   skills: ['Supposition', 'One unknown', 'Checking both totals'],
   img: { src: 'img/p5/t21-banner-batik.webp', alt: 'A car park beside an Indonesian market with a few cars and neat rows of motorcycles' },
   explore: {
-    img: { src: 'img/p5/t21-explore.webp', alt: 'Three pupils leaning on a fence to count the chickens and rabbits in a farm pen' },
+    img: { src: 'img/p5/t21-explore-batik.webp', alt: 'Three pupils in a farm pen counting the chickens and rabbits' },
     setup: 'At a farm in Lembang, West Java, a pen holds chickens and rabbits. Sari counts <b>20 heads</b>. Made counts <b>56 legs</b>. How many of each animal are there?',
     steps: [
       { who: 'aisyah', mood: 'think', text: 'Every animal has one head, but chickens have 2 legs and rabbits have 4.' },
@@ -164,7 +164,7 @@ const s3 = {
   skills: ['Giving and taking', 'Ages', 'Two unknowns'],
   img: { src: 'img/p5/s3-batik.webp', alt: 'Two groups of children wave to each other across the river in Surabaya, with a footbridge between them and colourful kampung houses along the water.' },
   explore: {
-    img: { src: 'img/p5/s3-explore.webp', alt: 'Two groups of children waving to each other from opposite banks of a park river, with a footbridge behind' },
+    img: { src: 'img/p5/s3-explore-batik.webp', alt: 'Two groups of children waving to each other from opposite banks of a park river, with a footbridge behind' },
     setup: 'Ketut\'s group and Nona\'s group are on opposite banks. Ketut calls: "If one of you crosses the bridge to us, our groups will be <b>equal</b>!" Nona replies: "If one of <i>you</i> crosses to us, we\'ll have <b>twice as many</b> as you!" How many are in each group?',
     steps: [
       { who: 'arjun', mood: 'think', text: 'Two unknowns again. Where do we start?' },

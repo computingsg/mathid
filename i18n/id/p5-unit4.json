@@ -79,7 +79,7 @@
  "p5t13|skills.1": "Sisa pembagian",
  "p5t13|skills.2": "Posisi kunci",
  "p5t13|img.alt": "Kakek dan cucunya bermain congklak di teras rumah joglo sementara Nenek membawa teh.",
- "p5t13|explore.img.alt": "Dua anak memainkan permainan mengambil benda dari tumpukan permen di stan bazar sekolah",
+ "p5t13|explore.img.alt": "Dua anak bermain permainan mengambil dengan setumpuk stik es krim di stan bazar sekolah",
  "p5t13|explore.setup": "Di bazar sekolah, Hafiz membuka stan permainan untuk menggalang dana bagi panti asuhan anak. Ada <b>30 stik es krim</b>. Dua pemain bergantian mengambil <b>1, 2, atau 3</b> stik. Siapa yang mengambil <b>stik terakhir</b> mendapat hadiah. Hafiz sepertinya selalu menang… apa rahasianya?",
  "p5t13|explore.steps.0.text": "Ayo kita bekerja mundur. Kalau giliranku dan tersisa 1, 2, atau 3 stik, aku ambil semuanya dan menang. Tetapi kalau tersisa <b>4</b>, berapa pun yang kuambil (1, 2, atau 3), lawanku mengambil sisanya. 4 adalah bilangan <b>kalah</b> bagi siapa pun yang harus bergerak!",
  "p5t13|explore.steps.1.text": "Ini triknya. Berapa pun yang diambil lawanmu, ambillah sebanyak yang membuat satu putaran berjumlah <b>4</b>: dia ambil 1, kamu ambil 3; dia ambil 2, kamu ambil 2; dia ambil 3, kamu ambil 1. Setiap putaran mengambil tepat 4 stik.",

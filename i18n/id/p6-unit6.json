@@ -4,7 +4,7 @@
  "p6t19|skills.0": "Temukan bagian yang berulang",
  "p6t19|skills.1": "Bilangan yang hampir sama",
  "p6t19|skills.2": "Pecahan di dalam pecahan",
- "p6t19|img.alt": "Murid-murid di kelas melihat papan tulis putih penuh hitungan panjang, dengan beberapa kelompok angka dilingkari warna; seorang anak laki-laki memegang kalkulator.",
+ "p6t19|img.alt": "Murid-murid di kelas berdiri di dekat papan tulis penuh deretan bangun berwarna, beberapa kelompok dilingkari; seorang anak laki-laki memegang kalkulator.",
  "p6t19|explore.setup": "Kalkulator Hendra menampilkan \"Error\" ketika ia mencoba membandingkan<br><b>A</b> = 123 456 789 × 987 654 322 dan <b>B</b> = 123 456 790 × 987 654 321.<br>Mana yang lebih besar, dan selisihnya berapa?",
  "p6t19|explore.steps.0.text": "Bilangannya terlalu panjang untuk kalkulatorku. Dan kelihatannya hampir sama!",
  "p6t19|explore.steps.1.text": "Itulah petunjuknya. Misalkan <b>a</b> = 123 456 789 dan <b>b</b> = 987 654 321. Maka 123 456 790 adalah a + 1, dan 987 654 322 adalah b + 1.",

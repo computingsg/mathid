@@ -245,7 +245,7 @@
  "p6t05|skills.0": "Tanda pertidaksamaan",
  "p6t05|skills.1": "Menyelesaikan langkah demi langkah",
  "p6t05|skills.2": "Jawaban bilangan cacah",
- "p6t05|img.alt": "Murid-murid mengantre dengan kupon di antara stan lempar gelang dan kolam pancing bebek di karnaval sekolah di lapangan",
+ "p6t05|img.alt": "Enam murid memegang kupon di antara stan lempar gelang dan kolam pancing bebek di bazar sekolah di lapangan",
  "p6t05|explore.setup": "Hendra punya <b>Rp20.000</b> untuk dibelanjakan di karnaval sekolah, yang mengumpulkan dana untuk panti asuhan. Tiket masuk <b>Rp4.000</b> dan setiap kupon permainan <b>Rp3.000</b>. Berapa kupon yang bisa ia beli?",
  "p6t05|explore.img.alt": "Hendra menghitung uang kertas rupiahnya di stan kupon karnaval, sementara dua temannya menunggu dan seorang orang tua relawan memegang gulungan kupon",
  "p6t05|explore.steps.0.text": "Kalau uangku habis tepat Rp20.000: 4.000 + 3.000 × x = 20.000. Dalam ribuan rupiah, itu 4 + 3 × x = 20, jadi 3 × x = 16 dan x = 5⅓. Tetapi aku tidak bisa membeli sepertiga kupon!",

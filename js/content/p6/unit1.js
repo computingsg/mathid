@@ -106,7 +106,7 @@ const S1 = {
   title: 'The Quiz Bee Scoreboard',
   intro: 'In the Grade 6 Quiz Bee, a wrong answer costs points, and a team can sink <b>below zero</b>! Follow Class 6A as they climb back, and discover the rules for adding and subtracting negative numbers.',
   skills: ['Adding negatives', 'Subtracting negatives', 'Number machines'],
-  img: { src: 'img/p6/s1-banner.webp', alt: 'Teams of pupils at tables in a decorated school hall raise blank answer boards while a teacher at a lectern runs the quiz' },
+  img: { src: 'img/p6/s1-banner-batik.webp', alt: 'Three teams of pupils sit at tables in a decorated school hall while a teacher at a lectern runs the quiz' },
   explore: {
     setup: 'It is the Grade 6 inter-class Quiz Bee (lomba cerdas cermat) in the school hall. A correct answer scores <b>+10</b>, a wrong answer scores <b>−5</b> and a pass scores 0. Every team starts at 0. Class 6A (Made, Sari, Hendra and Rina) has a shaky start, but they stay calm and keep going.',
     img: { src: 'img/p6/s1-explore-batik.webp', alt: 'Hendra, Sari, Made and Rina at their team table; Made nervously holds up the answer board while Bu Rohani reads a question at the microphone' },

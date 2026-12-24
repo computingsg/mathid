@@ -48,7 +48,7 @@ const t24 = {
   skills: ['Multiplication principle', 'Order of colouring', 'Splitting into cases'],
   img: { src: 'img/p5/t24-banner-batik.webp', alt: 'Pupils colouring a large map with crayons at a table' },
   explore: {
-    img: { src: 'img/p5/t24-explore.webp', alt: 'Pupils and their teacher by four flower beds, each with flowers of a different colour' },
+    img: { src: 'img/p5/t24-explore-batik.webp', alt: 'Pupils and their teacher by four flower beds, each with flowers of a different colour' },
     setup: 'The school\'s nature club (an extracurricular group) is planting the school garden in a gotong royong morning. It has four beds, A, B, C and D. Beds that share a border must have <b>different</b> flower colours. There are <b>4</b> colours to choose from. In how many ways can the club choose the colours?',
     art: garden,
     steps: [

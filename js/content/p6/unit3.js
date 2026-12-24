@@ -624,7 +624,7 @@ const L1 = {
   title: 'Sprinklers on the Shallot Farm',
   intro: 'Almost every Indonesian dish starts with bawang merah (shallots), and Brebes in Central Java is famous for growing them. Some farmers water them with sprinklers. Each sprinkler waters a circle. Where should they go, and how much ground stays dry?',
   skills: ['Circle areas in real life', 'Overlaps and gaps', 'Quarter circles at corners'],
-  img: { src: 'img/p6/l1-banner-id.webp', alt: 'Long green rows of shallots in Brebes with spinning sprinklers and farmers in wide hats' },
+  img: { src: 'img/p6/l1-banner-batik.webp', alt: 'Long green rows of shallots in Brebes with spinning sprinklers and farmers in wide hats' },
   explore: {
     setup: 'A shallot farm in Brebes is a <b>20 m</b> by <b>10 m</b> rectangle. Pak Tarno has two sprinklers that each water a circle of radius <b>5 m</b>. (π = 3.14)',
     img: { src: 'img/p6/l1-explore-batik.webp', alt: 'Pak Tarno in a woven hat adjusts a sprinkler between rows of shallots while Hendra and Sari watch' },

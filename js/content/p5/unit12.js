@@ -86,7 +86,7 @@ const s4 = {
   title: 'Maths Story: The Pigeonhole Principle at Recess',
   intro: 'At recess, Bu Siti at the school canteen (kantin) puts <b>8</b> pastel (fried pastries) onto <b>3</b> plates. Rina says: "However you do it, one plate will have at least 3!" Is she right?',
   skills: ['Pigeonhole principle', 'Sharing as evenly as possible', 'Rounding up'],
-  img: { src: 'img/p5/s4-banner.webp', alt: 'A busy school canteen at recess with pupils queueing at four stalls' },
+  img: { src: 'img/p5/s4-banner-batik.webp', alt: 'A busy school canteen at recess, with pupils standing in front of four stalls' },
   explore: {
     img: { src: 'img/p5/s4-explore-batik.webp', alt: 'A canteen lady (ibu kantin) putting fried pastries onto three plates while three pupils watch' },
     setup: 'Bu Siti has <b>8</b> pastel and <b>3</b> plates. Rina claims that <b>however</b> they are placed, some plate gets at least 3. How can she be so sure?',

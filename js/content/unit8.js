@@ -392,7 +392,7 @@ const S3 = {
   title: 'Two Numbers, One Place',
   intro: 'This year Made\'s family celebrates Galungan in Jakarta, at his uncle\'s flat: Block B of a tall rusun, unit <b>B-05-12</b>. His cousin went to <b>B-12-05</b> instead and knocked on a stranger\'s door! Find out why one place needs <b>two numbers</b>, and why their <b>order</b> matters so much.',
   skills: ['Order matters', 'Grids and coordinates', 'Area on a grid'],
-  img: { src: 'img/p4/s3-banner.webp', alt: 'A tall block of flats with many floors of corridors and a playground' },
+  img: { src: 'img/p4/s3-banner-batik.webp', alt: 'A tall block of flats with many floors of open corridors and a small playground in front' },
   art: () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" fill="#dff1ff"/>
     ${A.cloud(250, 70, .55)}${A.cloud(150, 2, .45)}
     <path d="M0 196 h360 v4 q0 20 -20 20 h-320 q-20 0 -20 -20z" fill="#9edcaa"/>
@@ -407,7 +407,7 @@ const S3 = {
   explore: {
     title: 'The Story: The Wrong Door',
     setup: 'Made\'s cousin <b>Kadek</b> studies in Jakarta. She is coming to the family\'s Galungan gathering at their uncle\'s new flat for the first time. Made texts her the address: Block B, unit <b>B-05-12</b>. A few minutes later, she calls him… from <b>Level 12</b>!',
-    img: { src: 'img/p4/s3-explore-id.webp', alt: 'Kadek, in a white kebaya and batik sarong for Galungan, holds a basket of cakes and talks on her phone, puzzled, in a high corridor of a Jakarta rusun.' },
+    img: { src: 'img/p4/s3-explore-batik.webp', alt: 'Kadek, in a white kebaya and batik sarong for Galungan, holds a basket of cakes and talks on her phone, puzzled, in a high corridor of a Jakarta rusun.' },
     art: corridorScene,
     steps: [
       { who: 'arjun', mood: 'think', text: 'Kadek remembered the numbers 5 and 12, but she went to <b>B-12-05</b> and rang a stranger\'s doorbell! The ibu there was very kind and sent her down to Level 5.' },

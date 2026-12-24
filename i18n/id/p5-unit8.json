@@ -76,7 +76,7 @@
  "p5t21|skills.1": "Satu yang belum diketahui",
  "p5t21|skills.2": "Memeriksa kedua jumlah",
  "p5t21|img.alt": "Tempat parkir di samping pasar dengan beberapa mobil dan deretan rapi sepeda motor",
- "p5t21|explore.img.alt": "Tiga murid bersandar di pagar untuk menghitung ayam dan kelinci di kandang peternakan",
+ "p5t21|explore.img.alt": "Tiga murid di kandang peternakan menghitung ayam dan kelinci",
  "p5t21|explore.setup": "Di sebuah peternakan di Lembang, Jawa Barat, sebuah kandang berisi ayam dan kelinci. Sari menghitung <b>20 kepala</b>. Made menghitung <b>56 kaki</b>. Berapa banyak masing-masing hewan?",
  "p5t21|explore.steps.0.text": "Setiap hewan punya satu kepala, tetapi ayam berkaki 2 dan kelinci berkaki 4.",
  "p5t21|explore.steps.1.text": "Cara 1, pengandaian: jika ke-20 hewan itu ayam semua, akan ada 40 kaki. Kita punya 16 lebih banyak. Setiap kelinci menambah 2 kaki, jadi 16 ÷ 2 = <b>8 kelinci</b>.",
