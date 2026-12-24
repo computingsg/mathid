@@ -36,6 +36,13 @@ const cake = (x, widths, shaded, name = '') => {
 const cakes = (list, label) => svg(`0 0 ${list.length * 100 + 4} ${list[0][2] ? 106 : 86}`, list.map(([w, s, n], i) => cake(12 + i * 100, w, s, n)).join(''), label, `style="max-width:${list.length * 100}px"`);
 const fruit = (n, perRow, label) => svg(`0 0 ${perRow * 34 + 12} ${Math.ceil(n / perRow) * 34 + 12}`,
   Array.from({ length: n }, (_, i) => `<circle cx="${23 + (i % perRow) * 34}" cy="${23 + Math.floor(i / perRow) * 34}" r="12" fill="#e1484b" ${S}/>`).join(''), label, `style="max-width:${perRow * 34 + 12}px"`);
+// n equal groups in a row, the first one circled
+const groups = (n, each, label) => svg(`0 0 ${n * 78 + 8} ${each * 32 + 24}`, Array.from({ length: n }, (_, i) =>
+  `<rect x="${10 + i * 78}" y="6" width="62" height="${each * 32 + 12}" rx="16" fill="${i ? 'none' : '#fff3d6'}" stroke="${INK}" stroke-width="${i ? 1.4 : 3.4}" ${i ? 'stroke-dasharray="4 5"' : ''}/>`
+  + Array.from({ length: each }, (_, k) => `<circle cx="${41 + i * 78}" cy="${28 + k * 32}" r="12" fill="${i ? '#ffe2b0' : '#ffb347'}" ${S}/>`).join('')).join(''), label, `style="max-width:${n * 78 + 8}px"`);
+// two halves of a bag: n things to see on the left, the same number hidden on the right
+const halves = (n, label) => svg('0 0 300 124', `<rect x="8" y="8" width="138" height="108" rx="14" fill="#fff3d6" ${S}/><rect x="154" y="8" width="138" height="108" rx="14" fill="#a5673f" ${S}/>`
+  + Array.from({ length: n }, (_, i) => `<circle cx="${29 + (i % 4) * 32}" cy="${44 + Math.floor(i / 4) * 36}" r="12" fill="#8a4b2a" ${S}/>`).join('') + T(223, 76, '?', { size: 38, fill: '#fff' }), label, 'style="max-width:300px"');
 
 // coloured ribbons over a strip of equal blocks; rows: [name, length, colour]
 const ribbons = (rows, n, label) => {
@@ -168,35 +175,38 @@ const K3 = {
       { who: 'leo', mood: 'teach', text: 'Each part is one <b>quarter</b>. We write one half as [[f:1/2]] and one quarter as [[f:1/4]].' },
       { who: 'arjun', mood: 'think', text: '4 is more than 2. So is a quarter more than a half?' },
       { who: 'leo', mood: 'happy', text: 'No! More people sharing means a <b>smaller</b> piece each. A quarter is smaller than a half.' },
+      { who: 'arjun', mood: 'think', text: 'What about <b>12</b> kue lapis on a plate? Can we find a quarter of those?' },
+      { who: 'leo', mood: 'teach', text: 'Yes! Now the <b>whole</b> is all 12 cakes. Make <b>4 equal groups</b>. One group is one quarter: 3 cakes.', art: () => groups(4, 3, '12 pieces in 4 equal groups of 3, with one group circled') },
     ],
   },
   keys: [
     { title: 'Equal parts', text: 'Halves and quarters must all be the same size.' },
     { title: 'One half', text: '2 equal parts. Each part is [[f:1/2]].' },
     { title: 'One quarter', text: '4 equal parts. Each part is [[f:1/4]].' },
-    { title: 'Groups too', text: 'Half of 6 sweets is 3 sweets: share them into 2 equal groups.' },
+    { title: 'Groups too', text: 'The whole can be a group of things. Half of 6 sweets is 3 sweets: share all 6 into 2 equal groups.' },
   ],
   practice: [
     { id: 'a', level: 1, type: 'mcq', prompt: 'Which martabak has exactly <b>one half</b> shaded?',
       art: cakes([[[1, 1, 1, 1], [1], 'A'], [[1, 3], [0], 'B'], [[2, 2], [1], 'C'], [[3, 1], [0], 'D']], 'Four martabak: A has 1 of 4 equal parts shaded, B has a small part shaded, C has 1 of 2 equal parts shaded, D has a big part shaded'),
       options: ['A', 'B', 'C', 'D'], answer: 2, hint: 'Look for 2 equal parts.', solution: ['B and D have 2 parts, but the parts are not equal.', 'A has 4 equal parts.', '<b>C</b> has 2 equal parts and 1 is shaded.'] },
-    { id: 'b', level: 1, type: 'blanks', prompt: 'Here are <b>12</b> rambutans. Sari takes <b>half</b> of them. How many does she take?', art: fruit(12, 6, '12 rambutans in 2 rows of 6'),
-      template: '{0} rambutans', blanks: [{ answer: 6 }], hint: 'Share them into 2 equal groups.', solution: ['12 shared into 2 equal groups is 6 and 6.', 'Half of 12 is <b>6</b>.'] },
     { id: 'c', level: 1, type: 'mcq', prompt: 'Two martabak are the same size. Which piece is bigger?', options: ['one half', 'one quarter', 'They are the same'], answer: 0,
       hint: 'Is it better to share with 1 friend or with 3 friends?', solution: ['A half is 1 of 2 equal parts. A quarter is 1 of 4 equal parts.', 'Fewer parts means bigger pieces: <b>one half</b>.'] },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'A martabak is cut into quarters. Made eats <b>1 quarter</b>. How many quarters are left?',
-      template: '{0} quarters', blanks: [{ answer: 3 }], hint: 'How many quarters are there at the start?', solution: ['There are 4 quarters.', '4 − 1 = <b>3</b> quarters.'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'Bu Sri has <b>8</b> kue lapis. She gives <b>one quarter</b> of them to Rina. How many does Rina get?', art: fruit(8, 2, '8 pieces in 4 rows of 2'),
-      template: '{0} kue lapis', blanks: [{ answer: 2 }], hint: 'Share 8 into 4 equal groups.', solution: ['8 shared into 4 equal groups is 2, 2, 2 and 2.', 'One quarter of 8 is <b>2</b>.'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: 'Rina folds a banana leaf in <b>half</b>. Then she folds it in <b>half again</b>. She opens it. How many equal parts can she see?',
-      template: '{0} parts', blanks: [{ answer: 4 }], hint: 'Try it with a sheet of paper!', solution: ['One fold makes 2 equal parts.', 'The next fold cuts each part in two: <b>4</b> parts.'] },
-    { id: 'g', level: 3, type: 'mcq', prompt: 'Hendra cuts a cake into <b>2 pieces</b>. One is big and one is small. He says, "Each piece is a half." Is he right?',
+    { id: 'g', level: 2, type: 'mcq', prompt: 'Hendra cuts a cake into <b>2 pieces</b>. One is big and one is small. He says, "Each piece is a half." Is he right?',
       options: ['Yes, because there are 2 pieces', 'No, because the pieces are not equal', 'No, because a half needs 4 pieces', 'Yes, because the big piece is a half'], answer: 1,
       hint: 'What must be true about the parts?', solution: ['Halves are 2 <b>equal</b> parts.', 'His pieces are different sizes, so they are not halves.'] },
+    { id: 'd', level: 2, type: 'blanks', prompt: 'A martabak is cut into quarters. Made eats <b>1 quarter</b>. How many quarters are left?',
+      template: '{0} quarters', blanks: [{ answer: 3 }], hint: 'How many quarters are there at the start?', solution: ['There are 4 quarters.', '4 − 1 = <b>3</b> quarters.'] },
+    { id: 'f', level: 2, type: 'blanks', prompt: 'Rina folds a banana leaf in <b>half</b>. Then she folds it in <b>half again</b>. She opens it. How many equal parts can she see?',
+      template: '{0} parts', blanks: [{ answer: 4 }], hint: 'Try it with a sheet of paper!', solution: ['One fold makes 2 equal parts.', 'The next fold cuts each part in two: <b>4</b> parts.'] },
+    { id: 'b', level: 1, type: 'blanks', prompt: 'Here are <b>12</b> rambutans. Sari takes <b>half</b> of them. How many does she take?', art: fruit(12, 6, '12 rambutans in 2 rows of 6'),
+      template: '{0} rambutans', blanks: [{ answer: 6 }], hint: 'Share them into 2 equal groups.', solution: ['12 shared into 2 equal groups is 6 and 6.', 'Half of 12 is <b>6</b>.'] },
+    { id: 'e', level: 2, type: 'blanks', prompt: 'Bu Sri has <b>8</b> kue lapis. She gives <b>one quarter</b> of them to Rina. How many does Rina get?', art: fruit(8, 2, '8 pieces in 4 rows of 2'),
+      template: '{0} kue lapis', blanks: [{ answer: 2 }], hint: 'The whole is all 8 cakes. Share them into 4 equal groups.', solution: ['8 shared into 4 equal groups is 2, 2, 2 and 2.', 'One quarter of 8 is <b>2</b>.'] },
     { id: 'h', level: 3, type: 'blanks', prompt: '<b>Half</b> of the salak in a bag is <b>7</b>. How many salak are in the whole bag?',
-      template: '{0} salak', blanks: [{ answer: 14 }], hint: 'The other half is 7 too.', solution: ['Two halves make the whole bag.', '7 + 7 = <b>14</b>.'] },
+      art: halves(7, 'One half shows 7 salak. The other half is covered.'),
+      template: '{0} salak', blanks: [{ answer: 14 }], hint: 'You can see one half. How many are in the covered half?', solution: ['The two halves are equal, so the covered half is 7 too.', 'Two halves make the whole bag.', '7 + 7 = <b>14</b>.'] },
   ],
-  adult: '<b>Kurikulum Merdeka link:</b> Fase A (Grades 1–2), Bilangan: fractions as parts of a whole, met by sharing one thing or a group of things equally. Only a half and a quarter are introduced. This page is <b>Core</b>.<br><b>Common mistakes:</b> calling any 2 pieces "halves"; thinking a quarter is bigger because 4 is bigger than 2.<br><b>Tip:</b> let your child cut and choose last. It is a good reason to cut equal pieces!',
+  adult: '<b>Kurikulum Merdeka link:</b> Fase A (Grades 1–2), Bilangan: fractions as parts of a whole, met by sharing one thing or a group of things equally. Only a half and a quarter are introduced. This page is <b>Core</b>.<br><b>Common mistakes:</b> calling any 2 pieces "halves"; thinking a quarter is bigger because 4 is bigger than 2.<br><b>Tip:</b> let your child cut and choose last. It is a good reason to cut equal pieces! For a group, put out 8 counters, make 4 equal groups, circle one and ask, "What is the whole now?" Let your child tell you or draw the answer before typing it.',
 };
 
 const K4 = {

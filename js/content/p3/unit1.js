@@ -47,7 +47,7 @@ function bulbs(bits, { label = '', places = true } = {}) {
 const t01 = {
   id: 'p3t01',
   title: 'Meet Decimals',
-  intro: 'Race times like <b>18.5 s</b> and heights like <b>1.35 m</b> use a <b>decimal point</b>. The digits after the point are <b>tenths</b> and <b>hundredths</b>. To compare decimals, line them up in a place-value table and compare from the left.',
+  intro: 'Race times like <b>18.5 s</b> and heights like <b>1.35 m</b> use a <b>decimal point</b>. (In Indonesian, the same numbers have a comma: <b>18,5</b> and <b>1,35</b>.) The digits after the point are <b>tenths</b> and <b>hundredths</b>. To compare decimals, line them up in a place-value table and compare from the left.',
   skills: ['Tenths and hundredths', 'Place-value table', 'Compare from the left'],
   img: { src: 'img/p3/t01-banner-batik.webp', alt: 'Four pupils racing on a school running track while classmates cheer from the stands and a scoreboard stands beside the track' },
   explore: {
